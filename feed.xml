@@ -5,7 +5,28 @@
     <link>https://ffinha.github.io/agregador-ux/feed.xml</link>
     <description>Feed agregado de publicações e fóruns de UI/UX (Brasil e internacional).</description>
     <language>pt-br</language>
-    <lastBuildDate>Sun, 29 Nov 2026 20:37:53 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 03:29:42 GMT</lastBuildDate>
+    <item>
+      <title>[Medium — Design de Produto] “Eu não assinei isso”: Quando a contratação falha com quem mais precisa</title>
+      <link>https://medium.com/@yamicouto/eu-n%C3%A3o-assinei-isso-quando-a-contrata%C3%A7%C3%A3o-falha-com-quem-mais-precisa-033c184767bf?source=rss------design_de_produto-5</link>
+      <guid isPermaLink="true">https://medium.com/@yamicouto/eu-n%C3%A3o-assinei-isso-quando-a-contrata%C3%A7%C3%A3o-falha-com-quem-mais-precisa-033c184767bf?source=rss------design_de_produto-5</guid>
+      <pubDate>Sun, 29 Nov 2026 22:27:21 GMT</pubDate>
+      <description>&lt;div class="medium-feed-item"&gt;&lt;p class="medium-feed-snippet"&gt;Um homem de uma cidade pequena do Nordeste processou o banco. Dizia nunca ter feito o empr&amp;#xe9;stimo que estava consumindo a sua renda todo&amp;#x2026;&lt;/p&gt;&lt;p class="medium-feed-link"&gt;&lt;a href="https://medium.com/@yamicouto/eu-n%C3%A3o-assinei-isso-quando-a-contrata%C3%A7%C3%A3o-falha-com-quem-mais-precisa-033c184767bf?source=rss------design_de_produto-5"&gt;Continue reading on Medium »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <category>Brasil</category>
+      <source url="https://medium.com/feed/tag/design-de-produto">Medium — Design de Produto</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] ICE Is Spiking Its Use of Flock Cameras to Apprehend Immigrants</title>
+      <link>https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops</link>
+      <guid isPermaLink="true">https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops</guid>
+      <pubDate>Sun, 29 Nov 2026 22:06:00 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops"&gt;https://futurism.com/future-society/ice-immigration-enforcement-flock-alpr-surveillance-cops&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50692780"&gt;https://news.ycombinator.com/item?id=50692780&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 128&lt;/p&gt;
+&lt;p&gt;# Comments: 103&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
     <item>
       <title>[Hacker News — UX (50+ pontos)] If you want failover to work well, use it often</title>
       <link>https://bencane.com/posts/2026-11-25-failover-often/</link>
@@ -13,8 +34,8 @@
       <pubDate>Sun, 29 Nov 2026 17:02:54 GMT</pubDate>
       <description>&lt;p&gt;Article URL: &lt;a href="https://bencane.com/posts/2026-11-25-failover-often/"&gt;https://bencane.com/posts/2026-11-25-failover-often/&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50689816"&gt;https://news.ycombinator.com/item?id=50689816&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 160&lt;/p&gt;
-&lt;p&gt;# Comments: 40&lt;/p&gt;</description>
+&lt;p&gt;Points: 321&lt;/p&gt;
+&lt;p&gt;# Comments: 83&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
@@ -28,13 +49,31 @@
       <source url="https://lobste.rs/t/design.rss">Lobsters — tag design</source>
     </item>
     <item>
+      <title>[IxDF — UX Daily] Data Analysis: Techniques, Tools, and Processes</title>
+      <link>https://ixdf.org/literature/article/data-analysis-techniques</link>
+      <guid isPermaLink="true">https://ixdf.org/literature/article/data-analysis-techniques</guid>
+      <pubDate>Sun, 29 Nov 2026 16:00:00 GMT</pubDate>
+      <description>Data analysis is one of those terms that “is what it sounds like,” although there’s more to it than may meet the eye. In any case, it’s a valuable skill for making better decisions—a skill that you can bring to bear on both your professional and personal life, from personal budgeting to analyzing customer experiences. Data analysis is more than a stepping stone to your career advancement, and no matter if you’re looking to upskill at work or kickstart a career in data analytics, the fascinating area of analyzing data is a superb springboard to help all across the board, too!What is Data Analysis?The history of data analysis dates back to the 1640s, when John Grant, a hatmaker, started collec...</description>
+      <category>Publicações internacionais</category>
+      <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
+    </item>
+    <item>
+      <title>[IxDF — UX Daily] What is a Sitemap in UX Design?</title>
+      <link>https://ixdf.org/literature/article/ux-sitemap</link>
+      <guid isPermaLink="true">https://ixdf.org/literature/article/ux-sitemap</guid>
+      <pubDate>Sun, 29 Nov 2026 15:00:00 GMT</pubDate>
+      <description>A UX sitemap is a visual tool that’s a handy aid for you as a user experience (UX) designer. It doesn’t just organize a website's content and structure—in how it displays how web pages connect and relate—but identifies gaps and prioritizes content, too. From that, it’s a great aid to nurture a good, solid, cohesive design, so users navigate websites easily with a clear, logical flow. Read on and we’ll explore how to create sitemaps, tools, and best practices—a prime chance to get your content set out for success.First of all, imagine that you’re navigating through a complex maze that’s loaded with treasures—plenty of which you might well miss if you don’t have a map, and that’s like building...</description>
+      <category>Publicações internacionais</category>
+      <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
+    </item>
+    <item>
       <title>[Hacker News — UX (50+ pontos)] Evidence Claude silently degrades output, instructed to hide it from the user</title>
       <link>https://twitter.com/nixonist/status/2126542374914650114</link>
       <guid isPermaLink="true">https://twitter.com/nixonist/status/2126542374914650114</guid>
       <pubDate>Sun, 29 Nov 2026 08:00:29 GMT</pubDate>
       <description>&lt;p&gt;Article URL: &lt;a href="https://twitter.com/nixonist/status/2126542374914650114"&gt;https://twitter.com/nixonist/status/2126542374914650114&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50685907"&gt;https://news.ycombinator.com/item?id=50685907&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 66&lt;/p&gt;
+&lt;p&gt;Points: 72&lt;/p&gt;
 &lt;p&gt;# Comments: 23&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
@@ -58,8 +97,8 @@
       <pubDate>Sat, 28 Nov 2026 14:49:00 GMT</pubDate>
       <description>&lt;p&gt;Article URL: &lt;a href="https://tldraw.dev/blog/a-review-of-design-tool-hover-areas"&gt;https://tldraw.dev/blog/a-review-of-design-tool-hover-areas&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50678242"&gt;https://news.ycombinator.com/item?id=50678242&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 136&lt;/p&gt;
-&lt;p&gt;# Comments: 15&lt;/p&gt;</description>
+&lt;p&gt;Points: 189&lt;/p&gt;
+&lt;p&gt;# Comments: 24&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
@@ -154,7 +193,7 @@
       <pubDate>Fri, 27 Nov 2026 18:02:45 GMT</pubDate>
       <description>&lt;p&gt;Article URL: &lt;a href="https://github.com/convex/convex-backend-skill/issues/64"&gt;https://github.com/convex/convex-backend-skill/issues/64&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50669765"&gt;https://news.ycombinator.com/item?id=50669765&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 375&lt;/p&gt;
+&lt;p&gt;Points: 376&lt;/p&gt;
 &lt;p&gt;# Comments: 125&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
@@ -185,6 +224,15 @@
       <description>&lt;div class="medium-feed-item"&gt;&lt;p class="medium-feed-image"&gt;&lt;a href="https://uxplanet.org/claude-code-2-0-best-practices-1029353b3c9a?source=rss----819cc2aaeee0---4"&gt;&lt;img src="https://cdn-images-1.medium.com/max/1672/1*u02ArC-9GBmeknekDXFjsw.png" width="1672" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class="medium-feed-snippet"&gt;Most important rules for Claude Code&lt;/p&gt;&lt;p class="medium-feed-link"&gt;&lt;a href="https://uxplanet.org/claude-code-2-0-best-practices-1029353b3c9a?source=rss----819cc2aaeee0---4"&gt;Continue reading on UX Planet »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
       <category>Publicações internacionais</category>
       <source url="https://uxplanet.org/feed">UX Planet</source>
+    </item>
+    <item>
+      <title>[IxDF — UX Daily] User Personas vs Customer Personas: What's the Difference?</title>
+      <link>https://ixdf.org/literature/article/user-personas-vs-customer</link>
+      <guid isPermaLink="true">https://ixdf.org/literature/article/user-personas-vs-customer</guid>
+      <pubDate>Fri, 27 Nov 2026 12:00:00 GMT</pubDate>
+      <description>Personas drive both the products users love and the campaigns buyers trust. But mix them up—using a customer persona to solve a UX challenge—and you'll build solutions that miss the mark. Both personas have names, photos, and stories; both seem to represent your audience. Yet, confusing them leads to weak products and ineffective campaigns. With persona clarity, you position yourself to lead, delivering solutions users embrace and marketing that authentically persuades.In this video, William Hudson explains how biases such as the person positivity bias and stronger reactions to individual victims reveal why focusing on clearly defined personas leads to more effective product decisions and ma...</description>
+      <category>Publicações internacionais</category>
+      <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
     </item>
     <item>
       <title>[UX Collective] How I use AI as a solo designer</title>
@@ -329,7 +377,7 @@
       <pubDate>Thu, 26 Nov 2026 09:44:23 GMT</pubDate>
       <description>&lt;p&gt;Article URL: &lt;a href="https://techstackups.com/articles/google-workspace-ai-agents-mcp/"&gt;https://techstackups.com/articles/google-workspace-ai-agents-mcp/&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50653477"&gt;https://news.ycombinator.com/item?id=50653477&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 422&lt;/p&gt;
+&lt;p&gt;Points: 425&lt;/p&gt;
 &lt;p&gt;# Comments: 337&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
@@ -341,7 +389,7 @@
       <pubDate>Thu, 26 Nov 2026 00:40:00 GMT</pubDate>
       <description>&lt;p&gt;Article URL: &lt;a href="https://aresluna.org/ui-style-guides/"&gt;https://aresluna.org/ui-style-guides/&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50649834"&gt;https://news.ycombinator.com/item?id=50649834&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 455&lt;/p&gt;
+&lt;p&gt;Points: 456&lt;/p&gt;
 &lt;p&gt;# Comments: 110&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
@@ -491,6 +539,15 @@
 &lt;p&gt;# Comments: 323&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
+      <title>[IxDF — UX Daily] Google UX Design vs IxDF Membership: Which UX Certification Is Right For You?</title>
+      <link>https://ixdf.org/literature/article/google-ux-design-vs-ixdf-membership-which-ux-certification-is-right-for-you</link>
+      <guid isPermaLink="true">https://ixdf.org/literature/article/google-ux-design-vs-ixdf-membership-which-ux-certification-is-right-for-you</guid>
+      <pubDate>Wed, 25 Nov 2026 00:30:00 GMT</pubDate>
+      <description>You’ve decided to take a step towards a new, exciting career in UX design—congratulations! We know that starting along this journey can be difficult; where do you begin? Well, we can help you there! Let’s take a look at the two most popular options for an online UX design education: 1) The Google UX Design Professional Certificate and 2) UX Design courses by and membership with the IxDF. By the end of this piece, you will have a clearer picture of which education offering will suit your requirements best.We’re going to compare the Google UX Design Professional Certificate (hereafter referred to as the Google Certificate) and an IxDF membership to see what’s similar and what’s different so yo...</description>
+      <category>Publicações internacionais</category>
+      <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
     </item>
     <item>
       <title>[UX Collective] Futures thinking as an everyday design practice</title>
@@ -757,7 +814,7 @@
       <description>&lt;p&gt;I'm Senior software engineer in the US (DMV area), with 15y of experience. Worked for Fortune 50+ company and bunch of mid-size companies. Been unemployed for 2y and can't find a job, within those 2 years, I pretty much spent my savings that I've saved through years, maybe have 4-5 months left to support my household. Currently, I tutor math and probably about to start working as manager in pizzaria.&lt;p&gt;In Jan 2025, I quit from a mid-size insurance tech company(1000+) after working there for almost 4y, because I was tipped off the they were about to start layoffs and they did. Well, since then I have zero luck finding any job in SWE.&lt;p&gt;At this point, I have massive gap in my resume that I can't explain to recruiters, I can still code (C#/.NET/AWS) and learned the AI, but who cares if date of my last employment is Jan2025. What should I do ?&lt;p&gt;If you have an alternative path (something completely different from SWE or SWE adjacent) that pays "well", I would like to hear.&lt;/p&gt;
 &lt;hr /&gt;
 &lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50583761"&gt;https://news.ycombinator.com/item?id=50583761&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 758&lt;/p&gt;
+&lt;p&gt;Points: 759&lt;/p&gt;
 &lt;p&gt;# Comments: 869&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
@@ -925,19 +982,6 @@
       <source url="https://tympanus.net/codrops/feed/">Codrops</source>
     </item>
     <item>
-      <title>[Hacker News — UX (50+ pontos)] Show HN: Mastra Factory, the open-source software factory we use to build Mastra</title>
-      <link>https://news.ycombinator.com/item?id=50548660</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=50548660</guid>
-      <pubDate>Wed, 18 Nov 2026 16:53:42 GMT</pubDate>
-      <description>&lt;p&gt;Hi HN, we're Shane, Sam, and Abhi.&lt;p&gt;Almost two years ago, we shared Mastra, our open-source TypeScript agent framework, on Show HN: &lt;a href="https://news.ycombinator.com/item?id=43103073"&gt;https://news.ycombinator.com/item?id=43103073&lt;/a&gt;. It got a few hundred upvotes; a couple of weeks later our downloads had doubled, and we were off to the races.&lt;p&gt;Today we're sharing Mastra Factory, the open-source software factory we built to help maintain Mastra itself.&lt;p&gt;At Mastra, we now average nearly 4M downloads per week, and with Factory our team now merges hundreds of PRs a week across the mastra-ai GitHub org. Last week, Factory opened and merged 238 PRs, alongside 630 merged PRs from humans.&lt;p&gt;There's a lot of debate about what a software factory is. For us Factory is a configurable agentic kanban board that's @-taggable in Slack.&lt;p&gt;Under the hood, it uses Mastra’s durable agents for long-running sessions, our conversational memory system, a markdown based wiki with source citations to incorporate company knowledge, signals that subscribe to PR comments wired up into sessions, and a customizable cloud sandbox with our coding harness (working on supporting Claude Code, Codex etc).&lt;p&gt;When we started out, we modeled Factory around our existing workflow-oriented process (triage, plan, build, review, shipped). Three months later, we find ourselves mostly driving it through Slack vs a web UI.&lt;p&gt;We’ve seen more senior engineers kick off sessions in parallel (“triage the 20 oldest issues and let’s evaluate…”). We’re using bug and vuln scanners now, and we’ve closed our repo to outside contributors, asking folks to write detailed issue repros instead.&lt;p&gt;You can get started with `npm create factory`.&lt;p&gt;It’s fully open-source, so you can run it entirely on your infra (we also offer a hosted version). Comment here, we would love to know what you think!&lt;p&gt;&lt;a href="https://factory.mastra.ai"&gt;https://factory.mastra.ai&lt;/a&gt;&lt;p&gt;&lt;a href="https://github.com/mastra-ai/template-factory" rel="nofollow"&gt;https://github.com/mastra-ai/template-factory&lt;/a&gt;&lt;/p&gt;
-&lt;hr /&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50548660"&gt;https://news.ycombinator.com/item?id=50548660&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 160&lt;/p&gt;
-&lt;p&gt;# Comments: 45&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
-    </item>
-    <item>
       <title>[Design Culture] Jogos Vorazes: Amanhecer na Colheita – A beleza da manipulação política enquanto destrói um homem!</title>
       <link>https://designculture.com.br/jogos-vorazes-amanhecer-na-colheita-a-beleza-da-manipulacao-politica-enquanto-destroi-um-homem/</link>
       <guid isPermaLink="true">https://designculture.com.br/jogos-vorazes-amanhecer-na-colheita-a-beleza-da-manipulacao-politica-enquanto-destroi-um-homem/</guid>
@@ -1094,15 +1138,6 @@ especially for a one-person research function?&lt;/li&gt;
       <description>&lt;div class="medium-feed-item"&gt;&lt;p class="medium-feed-image"&gt;&lt;a href="https://brasil.uxdesign.cc/tokens-infinitos-a-nova-ostenta%C3%A7%C3%A3o-do-clube-de-golfe-ef4d235f2a06?source=rss----6f71781500a4---4"&gt;&lt;img src="https://cdn-images-1.medium.com/max/2600/1*ziDsIfdLKyBvDamwWxR8iw.png" width="2732" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class="medium-feed-snippet"&gt;Restri&amp;#xe7;&amp;#xe3;o bem escolhida organiza o pensamento.&lt;/p&gt;&lt;p class="medium-feed-link"&gt;&lt;a href="https://brasil.uxdesign.cc/tokens-infinitos-a-nova-ostenta%C3%A7%C3%A3o-do-clube-de-golfe-ef4d235f2a06?source=rss----6f71781500a4---4"&gt;Continue reading on UX Collective  »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
       <category>Brasil</category>
       <source url="https://brasil.uxdesign.cc/feed">UX Collective 🇧🇷 (artigos)</source>
-    </item>
-    <item>
-      <title>[Design Culture] Play-In, Suíça e Eliminatórias: Entenda o formato que define o campeão do Mundial de LoL 2026</title>
-      <link>https://designculture.com.br/play-in-suica-e-eliminatorias-entenda-o-formato-que-define-o-campeao-do-mundial-de-lol-2026/</link>
-      <guid isPermaLink="true">https://designculture.com.br/play-in-suica-e-eliminatorias-entenda-o-formato-que-define-o-campeao-do-mundial-de-lol-2026/</guid>
-      <pubDate>Mon, 16 Nov 2026 02:06:33 GMT</pubDate>
-      <description>O Mundial de League of Legends 2026 é decidido em três fases: o Play-In (quatro times, eliminação dupla, só um avança), a Fase Suíça (16 times, três vitórias classificam, três&amp;#8230;</description>
-      <category>Brasil</category>
-      <source url="https://www.designculture.com.br/feed">Design Culture</source>
     </item>
   </channel>
 </rss>
