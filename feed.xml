@@ -5,7 +5,16 @@
     <link>https://ffinha.github.io/agregador-ux/feed.xml</link>
     <description>Feed agregado de publicações e fóruns de UI/UX (Brasil e internacional).</description>
     <language>pt-br</language>
-    <lastBuildDate>Sat, 05 Dec 2026 10:49:13 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 20:35:59 GMT</lastBuildDate>
+    <item>
+      <title>[Codrops] Hiring Me, Not My Team: Nick de Jardine on Running Grafik as a One-Person Practice</title>
+      <link>https://tympanus.net/codrops/2026/12/05/grafik/</link>
+      <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/05/grafik/</guid>
+      <pubDate>Sat, 05 Dec 2026 14:07:59 GMT</pubDate>
+      <description>A Commodore 64, a 1996 HTML class, and fourteen years of designing and building every Grafik website from first idea to launch.</description>
+      <category>Publicações internacionais</category>
+      <source url="https://tympanus.net/codrops/feed/">Codrops</source>
+    </item>
     <item>
       <title>[UX Collective] To write better, break the rules</title>
       <link>https://uxdesign.cc/to-write-better-break-the-rules-324f1d589c9e?source=rss----138adf9c44c---4</link>
@@ -32,6 +41,18 @@
       <description>A design system is a set of standards for managing design at scale, reducing redundancy and creating a shared language and visual consistency across channels.</description>
       <category>Publicações internacionais</category>
       <source url="https://www.nngroup.com/feed/rss/">Nielsen Norman Group</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] Wax: A User-Friendly Syntax for WebAssembly</title>
+      <link>https://tarides.com/blog/2026-11-26-wax/</link>
+      <guid isPermaLink="true">https://tarides.com/blog/2026-11-26-wax/</guid>
+      <pubDate>Fri, 04 Dec 2026 15:12:21 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://tarides.com/blog/2026-11-26-wax/"&gt;https://tarides.com/blog/2026-11-26-wax/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50761885"&gt;https://news.ycombinator.com/item?id=50761885&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 209&lt;/p&gt;
+&lt;p&gt;# Comments: 53&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
     <item>
       <title>[UX Planet] RIGHT Way to Build Claude Apps</title>
@@ -153,6 +174,18 @@
       <source url="https://www.figma.com/blog/feed/atom.xml">Figma Blog</source>
     </item>
     <item>
+      <title>[Hacker News — UX (50+ pontos)] Bayer's 'Feed a Bee' campaign was used to fight bee protections</title>
+      <link>https://www.grilled.media/feed-a-bee/</link>
+      <guid isPermaLink="true">https://www.grilled.media/feed-a-bee/</guid>
+      <pubDate>Thu, 03 Dec 2026 14:43:06 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://www.grilled.media/feed-a-bee/"&gt;https://www.grilled.media/feed-a-bee/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50746447"&gt;https://news.ycombinator.com/item?id=50746447&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 545&lt;/p&gt;
+&lt;p&gt;# Comments: 195&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
       <title>[UX Planet] Claude Agents 2.0: How to Build the NEW Generation of AI Agents</title>
       <link>https://uxplanet.org/claude-agents-2-0-how-to-build-the-new-generation-of-ai-agents-a037251e74b5?source=rss----819cc2aaeee0---4</link>
       <guid isPermaLink="true">https://uxplanet.org/claude-agents-2-0-how-to-build-the-new-generation-of-ai-agents-a037251e74b5?source=rss----819cc2aaeee0---4</guid>
@@ -160,6 +193,18 @@
       <description>&lt;div class="medium-feed-item"&gt;&lt;p class="medium-feed-image"&gt;&lt;a href="https://uxplanet.org/claude-agents-2-0-how-to-build-the-new-generation-of-ai-agents-a037251e74b5?source=rss----819cc2aaeee0---4"&gt;&lt;img src="https://cdn-images-1.medium.com/max/1802/1*Zf1lx3PKDld5PPpaWs3obA.png" width="1802" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class="medium-feed-snippet"&gt;The way we build AI agents is changing. The latest Claude AI models are capable of completing increasingly complex tasks autonomously, and&amp;#x2026;&lt;/p&gt;&lt;p class="medium-feed-link"&gt;&lt;a href="https://uxplanet.org/claude-agents-2-0-how-to-build-the-new-generation-of-ai-agents-a037251e74b5?source=rss----819cc2aaeee0---4"&gt;Continue reading on UX Planet »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
       <category>Publicações internacionais</category>
       <source url="https://uxplanet.org/feed">UX Planet</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs</title>
+      <link>https://github.com/giovantenne/nixorium</link>
+      <guid isPermaLink="true">https://github.com/giovantenne/nixorium</guid>
+      <pubDate>Thu, 03 Dec 2026 14:15:12 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://github.com/giovantenne/nixorium"&gt;https://github.com/giovantenne/nixorium&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50746009"&gt;https://news.ycombinator.com/item?id=50746009&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 148&lt;/p&gt;
+&lt;p&gt;# Comments: 52&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
     <item>
       <title>[UX Collective] We trust AI now. We just want someone to blame when it’s wrong.</title>
@@ -273,6 +318,18 @@
       <description>&lt;div class="medium-feed-item"&gt;&lt;p class="medium-feed-image"&gt;&lt;a href="https://semcostura.medium.com/o-dia-em-que-uma-legging-ficou-transparente-e-o-que-isso-ensinou-sobre-tecido-03c63a230741?source=rss------design_de_produto-5"&gt;&lt;img src="https://cdn-images-1.medium.com/max/1920/1*rDY5LtAXXA-KnbVzeEPTIw.png" width="1920" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class="medium-feed-snippet"&gt;Em 2013, uma das maiores empresas de activewear do mundo recolheu um sexto das suas cal&amp;#xe7;as femininas porque elas deixavam ver o que n&amp;#xe3;o&amp;#x2026;&lt;/p&gt;&lt;p class="medium-feed-link"&gt;&lt;a href="https://semcostura.medium.com/o-dia-em-que-uma-legging-ficou-transparente-e-o-que-isso-ensinou-sobre-tecido-03c63a230741?source=rss------design_de_produto-5"&gt;Continue reading on Medium »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
       <category>Brasil</category>
       <source url="https://medium.com/feed/tag/design-de-produto">Medium — Design de Produto</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] AI adoption is an org design problem</title>
+      <link>https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem</link>
+      <guid isPermaLink="true">https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem</guid>
+      <pubDate>Wed, 02 Dec 2026 18:22:32 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem"&gt;https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50733215"&gt;https://news.ycombinator.com/item?id=50733215&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 198&lt;/p&gt;
+&lt;p&gt;# Comments: 179&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
     <item>
       <title>[Nielsen Norman Group] Job Opening: Senior Experience Designer (Remote, Full-time; Europe)</title>
@@ -454,7 +511,7 @@ The stages are used-defined, so their number and use can differ from user to use
       <link>https://uxdesign.cc/charting-media-literacy-on-color-contrast-how-few-are-few-barriers-d2b04d2ac8c9?source=rss----138adf9c44c---4</link>
       <guid isPermaLink="true">https://uxdesign.cc/charting-media-literacy-on-color-contrast-how-few-are-few-barriers-d2b04d2ac8c9?source=rss----138adf9c44c---4</guid>
       <pubDate>Tue, 01 Dec 2026 11:50:45 GMT</pubDate>
-      <description>&lt;figure&gt;&lt;img alt="Isometric illustration of panels, the front one showing two purple bars on a baseline, with tags reading “Baseline”, “Angle” and “Shading”" src="https://cdn-images-1.medium.com/max/1024/1*3lg2yliDKpI9EfY6G3Axew.jpeg" /&gt;&lt;figcaption&gt;Cover image designed by the author&lt;/figcaption&gt;&lt;/figure&gt;&lt;h4&gt;Seeing is not reading.&lt;/h4&gt;&lt;p&gt;Whenever I work with data visualization, it strikes me at some point in the process that everything in a graph relies on a series of assumptions. The most obvious (and interesting) one is that sighting is way faster than reading, and that when a graph is well-designed, there’s a real processing advantage compared to when we read the same amount of information [and I say “assumption” because we now know that, in terms of cognitive processing, this isn’t always true, existing studies don’t generalize that, overall, graphics are processed faster than text in every case. What we do know, however, is that our visual system pulls out relative magnitudes and patterns from many individual items in parallel, while reading processes symbols does that in sequence, making it not as efficient]. Also, that in the same timeframe, what we see is more &lt;em&gt;informative&lt;/em&gt;, and that a very long bar can be interpreted as “very” much before our eyes process the corresponding numbers.&lt;/p&gt;&lt;p&gt;In most cases (and as I said, in well-designed charts), these assumptions pay off, which is why charts are so common in research reports aimed at a broader audience (much more so than in scientific articles, where we see far more APA-formatted tables). But when viewers don’t see exactly what researchers and designers see, these assumptions can easily become a problem; if a chart is only understandable to the person who created it, then it’s obvious that looking at it is generally no easier than reading it.&lt;/p&gt;&lt;p&gt;And it was while reading the 2025 edition of the &lt;a href="https://mpfs.de/app/uploads/2025/11/JIM_2025_PDF_barrierearm.pdf"&gt;&lt;em&gt;JIM-Studie&lt;/em&gt;&lt;/a&gt; (the leading reference on media use among young people in Germany) that this idea suddenly bothered me again. The report presents the results of surveys of 1.200 young people aged 12 to 19 and, interestingly, includes the term “Barrierearm” in its title, which translates from German as “poor in barriers” or “few-barriers.”&lt;/p&gt;&lt;p&gt;The term “Barrierearm” is an accessibility design concept commonly used in the fields of architecture and urban planning. In contrast to “Barrierefrei” (barrier-free, translated into English simply as &lt;em&gt;accessibility&lt;/em&gt;), which promises the full absence of barriers, “Barrierearm” acknowledges that barriers do exist - but are minimized. A very honest term.&lt;/p&gt;&lt;p&gt;But what does “Barrierearm” mean to whom?&lt;br /&gt;And how many barriers can be considered “few”?&lt;/p&gt;&lt;h4&gt;Finding the barriers&lt;/h4&gt;&lt;p&gt;As I read the report (and especially because we are talking about a Report about media literacy) I found myself wondering about this, and I was reminded of the work by &lt;a href="https://www.tandfonline.com/doi/abs/10.1080/01621459.1984.10478080"&gt;&lt;em&gt;Cleveland &amp;amp; McGill&lt;/em&gt;&lt;/a&gt;, who, as early as 1985, asked what happens perceptually when someone reads a graph. In their theory, reading a graph involves a sequence of elementary perceptual tasks (such as estimating a position, comparing two lengths, judging the area of a visual shape, etc.), and each of these tasks has a different level of accuracy.&lt;/p&gt;&lt;figure&gt;&lt;img alt="Illustration of Cleveland and McGill’s ranking of perceptual tasks. Five panels ranking visual encodings, from more to less accurate" src="https://cdn-images-1.medium.com/max/1024/1*g7lpb3Zn_sjA7uzTZ6NPEQ.jpeg" /&gt;&lt;figcaption&gt;Perceptual Tasks ranked by accuracy; illustration by the author, adapted from Cleveland &amp;amp; McGill’s theory&lt;/figcaption&gt;&lt;/figure&gt;&lt;p&gt;For example, position along a common scale allows us to compare where two aligned bars end. Pretty cool. With slightly less precision, we decode position on non-aligned scales, as well as length and angle. Next comes area, and at the bottom of the list, volume, curvature, and then variations in shading and color saturation. Color, meanwhile, comes at the end of the list, with less precision (though that doesn’t mean it’s processed last; we know that cognitive processing, while hierarchical, occurs in parallel; we process colors while noting alignment and appreciating the smell and taste of a cup of coffee). In other words, color works well for grouping but very poorly when the goal is to convey a comparison on its own. And graphics that rely on color to be interpreted depend on the most fragile (and least universal, cognitively speaking) channel we have.&lt;/p&gt;&lt;p&gt;Of course, that channel is more vulnerable for some people. For instance, &lt;a href="https://pubmed.ncbi.nlm.nih.gov/22472762/"&gt;about 8% of men of European descent have some degree of red-green color vision deficiency&lt;/a&gt;. Add to that people with low vision due to age or acquired conditions (such as glaucoma, diabetes, and optic nerve damage), as well as those who print the report in black and white or open the PDF on their cell phone in direct sunlight, and we have a significant portion of the audience for any report.&lt;/p&gt;&lt;p&gt;To address this problem, international standards and guidelines have been developed (such as the WCAG, &lt;a href="https://www.w3.org/TR/2023/REC-WCAG22-20231005/"&gt;&lt;em&gt;version 2.2 of which was published by the W3C in 2023&lt;/em&gt;&lt;/a&gt;), requiring us to follow a series of guidelines to help reduce this variability. Speaking of colors, WCAG requires a contrast ratio of at least 4.5:1 between text and background, 3:1 for graphic elements necessary for comprehension, and prohibits color from being the sole means of conveying information (in fact, there must be for all non-text content).&lt;/p&gt;&lt;p&gt;And what I find intriguing here is how a norm affects our understanding of perception (beyond defining who the user is, since every norm is based on an implicit user model). A norm seeks to transform the designer’s opinions into something tangible and quantifiable. Those who already know what a graph shows can read its symbols effortlessly (because they don’t actually need to read it). &lt;a href="https://www.journals.uchicago.edu/doi/10.1086/261651"&gt;&lt;em&gt;Camerer, Lowenstein &amp;amp; Weber&lt;/em&gt;&lt;/a&gt; called this bias the “curse of knowledge”, once we know something, it is difficult to imagine what it’s like not knowing it. A contrast ratio of 4.5:1 is, among other things, a sort of safeguard against this bias.&lt;/p&gt;&lt;h4&gt;Contrast is not a matter o taste (sorry)&lt;/h4&gt;&lt;p&gt;To avoid any misperceptions I measured the colors in the Report’s charts based on the PDF rendered on the screen and calculated the contrast using the WCAG formula itself. And the first chart I’d like to mention, [&lt;em&gt;Usage as Research Tools,&lt;/em&gt; &lt;em&gt;Nutzung als Recherche-Tools&lt;/em&gt;], shows how often young people use each tool for research purposes. Four categories form an ordered scale, ranging from “daily” to “never,” represented by four shades of green.&lt;/p&gt;&lt;figure&gt;&lt;img alt="JIM Study original bars chart showing the frequency with which young people use eight research tools" src="https://cdn-images-1.medium.com/max/1024/1*jI_5RjxksADpmtCPLUthDQ.png" /&gt;&lt;figcaption&gt;Source: JIM 2025, p. 49, figures in percentages, basis: all respondents, n=1.200&lt;/figcaption&gt;&lt;/figure&gt;&lt;p&gt;For an Ordered scale, best practice dictates that the color should follow the order, for instance, gradually getting lighter or darker. In this chart, however, the brightness of the four shades is 64, 53, 75, and 36 (on a scale of 1–100). The lightest shade is the third one, the darkest is the last one and as a result, the color no longer indicates where on the scale we are. All that remains is the legend and the reader is left between the bars and the footer, back and forth.&lt;/p&gt;&lt;p&gt;The contrast adds to the problem. The numbers are written in white on bars and the contrast ratios range from 1.98:1 (less than half the minimum of 4.5:1) to 7.44:1 on the dark green bar. In fact, with the exception of the dark green bar, all the bars fail to meet the most basic WCAG criterion. Furthermore, between the first two segments, the contrast is 1.47:1, which makes it difficult to even tell where one segment ends and another begins.&lt;/p&gt;&lt;p&gt;The second chart that caught my attention is the same graphic, but ordered by age [&lt;em&gt;Usage as Research Tools — by Age&lt;/em&gt;, &lt;em&gt;Nutzung als Recherche-Tools — nach Alter&lt;/em&gt;].&lt;/p&gt;&lt;figure&gt;&lt;img alt="JIM Study original grouped bar chart showing the frequency with which young people use eight research tools, categorised by age group and distinguished by different shades of green" src="https://cdn-images-1.medium.com/max/1024/1*pZcRCW9BZQCoV_1TFCU5Jg.png" /&gt;&lt;figcaption&gt;Source: JIM 2025, p.50, figures in percentages, basis: all respondents, n=1.200&lt;/figcaption&gt;&lt;/figure&gt;&lt;p&gt;It uses the same shades of green to compare age groups but it introduces a problem of a different nature. The most interesting data point in the set is a shift: among 12- to 15-year-olds, the use of ChatGPT as a search tool nearly doubles (from 22% to 43%), and Instagram usage rises from 10% to 23%, reaching 35% among 18- and 19-year-olds. Stacked bars clearly show the value for each group but do a very poor job of showing the direction in which the trend is moving. For example, to see the jump in ChatGPT usage, we need to compare the first and second bars in a block, after figuring out (from the legend) which green bar corresponds to which age group. Not ideal.&lt;/p&gt;&lt;p&gt;As I was reading the report, I skipped ahead to the section on one of the topics that interests me most, &lt;em&gt;misinformation&lt;/em&gt;. Young people were asked whether, in the past month, they had encountered fake news, extreme political opinions, or conspiracy theories online, here’s the results:&lt;/p&gt;&lt;figure&gt;&lt;img alt="" src="https://cdn-images-1.medium.com/max/1024/1*vezETLklheRMhY81lHsX9A.png" /&gt;&lt;figcaption&gt;Source: JIM 2025, p. 57, figures in percentages, basis: all respondents, n=1.200&lt;/figcaption&gt;&lt;/figure&gt;&lt;p&gt;In this chart [&lt;em&gt;I came across the following on the internet last month, Mir sind im letzten Monat im Internet begegnet&lt;/em&gt;), responses are shown by total (&lt;em&gt;Gesamt&lt;/em&gt;), gender (&lt;em&gt;Mädchen&lt;/em&gt; or &lt;em&gt;Jungen&lt;/em&gt;), age, and type of education (&lt;em&gt;Haupt-/Realschule &lt;/em&gt;or &lt;em&gt;Gymnasium&lt;/em&gt;).&lt;/p&gt;&lt;p&gt;We can see these four dimensions share the same axis as if they were distinct data points from a single series; that brings already some confusion. The tilted labels require the reader to turn their head (if this was the only problem, I wouldn’t get that as a problem, tho), and the three types of content are distinguished solely by color, which contradicts the standard we just discussed. Unsurprisingly, the contrast fails again, with a ratio of 4.13:1 for white against the green of “fake news” and 2.08:1 against the light green of “extreme political opinions.”&lt;/p&gt;&lt;h4&gt;First, make it readable&lt;/h4&gt;&lt;p&gt;Based on the figures published in the Report, I recreated the three charts in R (ggplot2). I kept the rounding from the original, where the Instagram line totals 99% and the voice assistants line totals 101%. The categories were translated into English.&lt;/p&gt;&lt;p&gt;My first decision was to remove contrast from the realm of personal intuition. Two functions calculate the contrast ratio using the WCAG formula, and a third function selects, for each bar, the text color that meets the minimum requirement. Should none meet the requirement, the code prints a warning.&lt;/p&gt;&lt;pre&gt;# Calculate the relative luminance of one or more hex colors&lt;br /&gt;# Result ranges from 0 - 1 (black to white)&lt;br /&gt;&lt;br /&gt;luminance &amp;lt;- function(hex) {&lt;br /&gt;  rgb &amp;lt;- col2rgb(hex) / 255  # Convert hex to RGB&lt;br /&gt;  rgb &amp;lt;- ifelse(&lt;br /&gt;    rgb &amp;lt;= 0.04045,&lt;br /&gt;    rgb / 12.92,&lt;br /&gt;    ((rgb + 0.055) / 1.055)^2.4&lt;br /&gt;  )&lt;br /&gt;  0.2126 * rgb[1, ] + 0.7152 * rgb[2, ] + 0.0722 * rgb[3, ]&lt;br /&gt;}&lt;br /&gt;&lt;br /&gt;&lt;br /&gt;# Calculate the WCAG contrast ratio between two colors.&lt;br /&gt;# Values of 4.5 or higher are generally recommended for regular text.&lt;br /&gt;&lt;br /&gt;contrast &amp;lt;- function(a, b) {&lt;br /&gt;  la &amp;lt;- luminance(a)  # We start by calculating the colors luminance&lt;br /&gt;  lb &amp;lt;- luminance(b)&lt;br /&gt;  (pmax(la, lb) + 0.05) / (pmin(la, lb) + 0.05)&lt;br /&gt;}&lt;br /&gt;&lt;br /&gt;# For each bg color,&lt;br /&gt;# select text color with the highest contrast &amp;amp;&lt;br /&gt;# it warns if neither option reaches the minimum of 4.5:1 for regular text&lt;br /&gt;&lt;br /&gt;text_color &amp;lt;- function(&lt;br /&gt;  background,&lt;br /&gt;  light = &amp;quot;#FFFFFF&amp;quot;,&lt;br /&gt;  dark = &amp;quot;#1C1C1C&amp;quot;&lt;br /&gt;) {&lt;br /&gt;  text &amp;lt;- ifelse(&lt;br /&gt;    contrast(background, light) &amp;gt;= contrast(background, dark),&lt;br /&gt;    light,&lt;br /&gt;    dark&lt;br /&gt;  )&lt;br /&gt;&lt;br /&gt;  below_threshold &amp;lt;- contrast(background, text) &amp;lt; 4.5&lt;br /&gt;&lt;br /&gt;  if (any(below_threshold)) {&lt;br /&gt;    warning(&lt;br /&gt;      &amp;quot;Contrast below 4.5:1 for: &amp;quot;,&lt;br /&gt;      paste(background[below_threshold], collapse = &amp;quot;, &amp;quot;)&lt;br /&gt;    )&lt;br /&gt;  }&lt;br /&gt;&lt;br /&gt;  text&lt;br /&gt;}&lt;/pre&gt;&lt;figure&gt;&lt;img alt="Redesigned chart: how often young people use eight tooks for research" src="https://cdn-images-1.medium.com/max/1024/1*Ya6tbvq6p0nCY66wAa-7fA.png" /&gt;&lt;figcaption&gt;&lt;strong&gt;Redesigned Chart - JIM Studie “Usage as Research Tools” (2025, p.49). &lt;/strong&gt;Values transcribed from the original Report. Title, description and categories translated into English.&lt;/figcaption&gt;&lt;/figure&gt;&lt;p&gt;In the first chart, the palette now follows the order of the scale. The darkest shade represents the most frequent use, and the lightness increases across each category (28, 47, 74, 90), until reaching the lightest shade of gray, which - because it signifies absence - visually recedes. With the text color chosen by the function, all numbers fall within the guidelines.&lt;/p&gt;&lt;p&gt;An honest caveat regarding the criteria here: it’s impossible to achieve a 3:1 contrast ratio with four ordered shades, because the luminance scale doesn’t have room for that. For this reason, I added a white line separating the segments, and the number above each one does the job that color alone cannot.&lt;/p&gt;&lt;pre&gt;# Create a named color palette for each frequency category.&lt;br /&gt;# Important: the names must match the values in the `category` column.&lt;br /&gt;frequency_palette &amp;lt;- setNames(&lt;br /&gt;  c(&amp;quot;#0E4D2F&amp;quot;, &amp;quot;#2F7D4A&amp;quot;, &amp;quot;#8FC39B&amp;quot;, &amp;quot;#E3E3DE&amp;quot;),&lt;br /&gt;  freq_levels&lt;br /&gt;)&lt;br /&gt;&lt;br /&gt;# Create the horizontal stacked bar chart with percentages&lt;br /&gt;# Note: (`pct`) for each tool, segmented by frequency&lt;br /&gt;ggplot(tools_freq_plot, aes(x = pct, y = group, fill = category)) +&lt;br /&gt;&lt;br /&gt;  # Draw the stacked bars&lt;br /&gt;  # adding a white border around each segment&lt;br /&gt;&lt;br /&gt;  geom_col(&lt;br /&gt;    width = 0.72,&lt;br /&gt;    colour = &amp;quot;white&amp;quot;,&lt;br /&gt;    linewidth = 0.8&lt;br /&gt;  ) +&lt;br /&gt;&lt;br /&gt;  # Add percentage labels inside each bar segment&lt;br /&gt;  # text_color is used to choose a readable text color&lt;br /&gt;  # for each segment's background.&lt;br /&gt;  # group = category stacks the labels in the same order as the bars&lt;br /&gt;&lt;br /&gt;  geom_text(&lt;br /&gt;    aes(label = pct, colour = text_color, group = category),&lt;br /&gt;    position = position_stack(vjust = 0.5),&lt;br /&gt;    size = 3.6,&lt;br /&gt;    fontface = &amp;quot;bold&amp;quot;&lt;br /&gt;  ) +&lt;br /&gt;&lt;br /&gt;  # Apply custom color palette to the frequency categories&lt;br /&gt;&lt;br /&gt;  scale_fill_manual(&lt;br /&gt;    values = frequency_palette,&lt;br /&gt;    breaks = freq_levels,&lt;br /&gt;    name = NULL&lt;br /&gt;  ) +&lt;br /&gt;&lt;br /&gt;  # And finally, use the colors already stored in text_color&lt;br /&gt;  # for percentage labels, rather than creating a new color scale.&lt;br /&gt;  scale_colour_identity()&lt;/pre&gt;&lt;figure&gt;&lt;img alt="Redesigned chart: how often young people use eight tooks for research by age group" src="https://cdn-images-1.medium.com/max/1024/1*f7QA-esBnSfDcrfU6CLoGg.png" /&gt;&lt;figcaption&gt;&lt;strong&gt;Redesigned Chart - JIM Studie “Usage as Research Tools — by Age” (2025, p.50).&lt;/strong&gt; Values transcribed from the original Report. Title, description and categories translated into English.&lt;/figcaption&gt;&lt;/figure&gt;&lt;p&gt;In this version, each tool has its own small panel. Age goes to the horizontal axis and variation between age groups is now represented by a line that rises or falls. Color is no longer used to encode information; instead, position (which Cleveland and McGill place at the top of their list) serves that purpose.&lt;/p&gt;&lt;p&gt;For the third chart, besides the contrast-ration corrections, I figured that each dimension could be assigned its own block, with horizontal labels and three types of content distinguished by shapes (circle, triangle, square) in addition to color:&lt;/p&gt;&lt;pre&gt;# Create a named color palette for each indicator category&lt;br /&gt;# The names must match the values in the `category` column&lt;br /&gt;&lt;br /&gt;indicator_palette &amp;lt;- setNames(c(&amp;quot;#1B5E3B&amp;quot;, &amp;quot;#0B5CAD&amp;quot;, &amp;quot;#A63D00&amp;quot;),&lt;br /&gt;indicator_levels)&lt;br /&gt;&lt;br /&gt;# Assign a distinct marker shape to each indicator category:&lt;br /&gt;# 16 for circle, 17 for triangle and 15 for square&lt;br /&gt;&lt;br /&gt;indicator_shapes &amp;lt;- setNames(c(16, 17, 15), indicator_levels)&lt;br /&gt;&lt;br /&gt;# Marker colors must have a contrast ratio of at least 3:1&lt;br /&gt;# against the white background (WCAG criterion 1.4.11)&lt;br /&gt;# Stop execution if any color does not meet this requirement&lt;br /&gt;&lt;br /&gt;stopifnot(all(contrast(indicator_palette, &amp;quot;#FFFFFF&amp;quot;) &amp;gt;= 3))&lt;/pre&gt;&lt;figure&gt;&lt;img alt="Redesigned chart: share of young people who say they came across fake news, extreme political opinions or consipirancy theories online, divided by age" src="https://cdn-images-1.medium.com/max/1024/1*bHqN28u3IqTpV8O6nlFu6A.png" /&gt;&lt;figcaption&gt;&lt;strong&gt;Redesigned Chart - JIM Studie “&lt;em&gt;I came across the following on the internet last month”&lt;/em&gt; (2025, p.57). &lt;/strong&gt;Values transcribed from the original Report. Title, description and categories translated into English.&lt;/figcaption&gt;&lt;/figure&gt;&lt;p&gt;This version allows the information to remain legible for eco-conscious readers who prefer to print the report in black and white, as well as for people with any type of color blindness. The three colors have a contrast ratio above 6:1 (the script refuses to generate the chart if any of them falls below 3:1), and the title now says “report having seen,” which restores the data’s status as a perception.&lt;/p&gt;&lt;h4&gt;Turns out, media literacy includes charts too&lt;/h4&gt;&lt;p&gt;Graphs are without a doubt a kind of “&lt;em&gt;lingua franca&lt;/em&gt;” of research reports, and the accessibility problems of the JIM-Studie Report reinforce that point.&lt;/p&gt;&lt;p&gt;A graph that is accessible to most people may still present barriers for some, and I think calling a report “barrierearm” has the merit of acknowledging that. However, what I think should be considered more carefully is that being “Barrierarm” shouldn’t be a license to ignore accessibility standards that specify exactly what needs to be checked. Running the numbers takes literally a few minutes, far less effort than it takes a reader to squint at a 1.98:1 label.&lt;/p&gt;&lt;p&gt;For anyone working with data, taking these standards seriously just &lt;em&gt;comes with the job&lt;/em&gt;, just like typography, scale, or choosing the right type of chart. If they’re treated as mere afterthoughts, they might miserably fail to fulfil their role in ensuring accessibility.&lt;/p&gt;&lt;p&gt;And the added “benefit”, of course, is that Reports (especially one about how young people learn to read / interpret media) have a sort of obligation to be readable for the vast majority of their audience.&lt;/p&gt;&lt;p&gt;So, “few” as in &lt;em&gt;few barriers&lt;/em&gt; should read as &lt;em&gt;few enough that no one has to guess which green means “never”&lt;/em&gt;. Media literacy is indeed a challenge for every generation and, as the JIM Study shows, misinformation is part of young people everyday’s lives. If we want them to read media critically we should make sure they can read the charts in a first place.&lt;/p&gt;&lt;img alt="" height="1" src="https://medium.com/_/stat?event=post.clientViewed&amp;amp;referrerSource=full_rss&amp;amp;postId=d2b04d2ac8c9" width="1" /&gt;&lt;hr /&gt;&lt;p&gt;&lt;a href="https://uxdesign.cc/charting-media-literacy-on-color-contrast-how-few-are-few-barriers-d2b04d2ac8c9"&gt;Charting media literacy: on color, contrast &amp;amp; how few are “few-barriers”&lt;/a&gt; was originally published in &lt;a href="https://uxdesign.cc"&gt;UX Collective&lt;/a&gt; on Medium, where people are continuing the conversation by highlighting and responding to this story.&lt;/p&gt;</description>
+      <description>&lt;h3&gt;Charting media literacy: how few are “few-barriers”&lt;/h3&gt;&lt;h4&gt;Teaching young generations to navigate misinformation starts with helping them to read it at all.&lt;/h4&gt;&lt;figure&gt;&lt;img alt="Isometric illustration of panels, the front one showing two purple bars on a baseline, with tags reading “Baseline”, “Angle” and “Shading”" src="https://cdn-images-1.medium.com/max/1024/1*3lg2yliDKpI9EfY6G3Axew.jpeg" /&gt;&lt;figcaption&gt;Cover image designed by the author&lt;/figcaption&gt;&lt;/figure&gt;&lt;h4&gt;Seeing is not reading.&lt;/h4&gt;&lt;p&gt;Whenever I work with data visualization, it strikes me at some point in the process that everything in a graph relies on a series of assumptions. The most obvious (and interesting) one is that sighting is way faster than reading, and that when a graph is well-designed, there’s a real processing advantage compared to when we read the same amount of information [and I say “assumption” because we now know that, in terms of cognitive processing, this isn’t always true, existing studies don’t generalize that, overall, graphics are processed faster than text in every case. What we do know, however, is that our visual system pulls out relative magnitudes and patterns from many individual items in parallel, while reading processes symbols does that in sequence, making it not as efficient]. Also, that in the same timeframe, what we see is more &lt;em&gt;informative&lt;/em&gt;, and that a very long bar can be interpreted as “very” much before our eyes process the corresponding numbers.&lt;/p&gt;&lt;p&gt;In most cases (and as I said, in well-designed charts), these assumptions pay off, which is why charts are so common in research reports aimed at a broader audience (much more so than in scientific articles, where we see far more APA-formatted tables). But when viewers don’t see exactly what researchers and designers see, these assumptions can easily become a problem; if a chart is only understandable to the person who created it, then it’s obvious that looking at it is generally no easier than reading it.&lt;/p&gt;&lt;p&gt;And it was while reading the 2025 edition of the &lt;a href="https://mpfs.de/app/uploads/2025/11/JIM_2025_PDF_barrierearm.pdf"&gt;&lt;em&gt;JIM-Studie&lt;/em&gt;&lt;/a&gt; (the leading reference on media use among young people in Germany) that this idea suddenly bothered me again. The report presents the results of surveys of 1.200 young people aged 12 to 19 and, interestingly, includes the term “Barrierearm” in its title, which translates from German as “poor in barriers” or “few-barriers.”&lt;/p&gt;&lt;p&gt;The term “Barrierearm” is an accessibility design concept commonly used in the fields of architecture and urban planning. In contrast to “Barrierefrei” (barrier-free, translated into English simply as &lt;em&gt;accessibility&lt;/em&gt;), which promises the full absence of barriers, “Barrierearm” acknowledges that barriers do exist - but are minimized. A very honest term.&lt;/p&gt;&lt;p&gt;But what does “Barrierearm” mean to whom?&lt;br /&gt;And how many barriers can be considered “few”?&lt;/p&gt;&lt;h4&gt;Finding the barriers&lt;/h4&gt;&lt;p&gt;As I read the report (and especially because we are talking about a Report about media literacy) I found myself wondering about this, and I was reminded of the work by &lt;a href="https://www.tandfonline.com/doi/abs/10.1080/01621459.1984.10478080"&gt;&lt;em&gt;Cleveland &amp;amp; McGill&lt;/em&gt;&lt;/a&gt;, who, as early as 1985, asked what happens perceptually when someone reads a graph. In their theory, reading a graph involves a sequence of elementary perceptual tasks (such as estimating a position, comparing two lengths, judging the area of a visual shape, etc.), and each of these tasks has a different level of accuracy.&lt;/p&gt;&lt;figure&gt;&lt;img alt="Illustration of Cleveland and McGill’s ranking of perceptual tasks. Five panels ranking visual encodings, from more to less accurate" src="https://cdn-images-1.medium.com/max/1024/1*g7lpb3Zn_sjA7uzTZ6NPEQ.jpeg" /&gt;&lt;figcaption&gt;Perceptual Tasks ranked by accuracy; illustration by the author, adapted from Cleveland &amp;amp; McGill’s theory&lt;/figcaption&gt;&lt;/figure&gt;&lt;p&gt;For example, position along a common scale allows us to compare where two aligned bars end. Pretty cool. With slightly less precision, we decode position on non-aligned scales, as well as length and angle. Next comes area, and at the bottom of the list, volume, curvature, and then variations in shading and color saturation. Color, meanwhile, comes at the end of the list, with less precision (though that doesn’t mean it’s processed last; we know that cognitive processing, while hierarchical, occurs in parallel; we process colors while noting alignment and appreciating the smell and taste of a cup of coffee). In other words, color works well for grouping but very poorly when the goal is to convey a comparison on its own. And graphics that rely on color to be interpreted depend on the most fragile (and least universal, cognitively speaking) channel we have.&lt;/p&gt;&lt;p&gt;Of course, that channel is more vulnerable for some people. For instance, &lt;a href="https://pubmed.ncbi.nlm.nih.gov/22472762/"&gt;about 8% of men of European descent have some degree of red-green color vision deficiency&lt;/a&gt;. Add to that people with low vision due to age or acquired conditions (such as glaucoma, diabetes, and optic nerve damage), as well as those who print the report in black and white or open the PDF on their cell phone in direct sunlight, and we have a significant portion of the audience for any report.&lt;/p&gt;&lt;p&gt;To address this problem, international standards and guidelines have been developed (such as the WCAG, &lt;a href="https://www.w3.org/TR/2023/REC-WCAG22-20231005/"&gt;&lt;em&gt;version 2.2 of which was published by the W3C in 2023&lt;/em&gt;&lt;/a&gt;), requiring us to follow a series of guidelines to help reduce this variability. Speaking of colors, WCAG requires a contrast ratio of at least 4.5:1 between text and background, 3:1 for graphic elements necessary for comprehension, and prohibits color from being the sole means of conveying information (in fact, there must be for all non-text content).&lt;/p&gt;&lt;p&gt;And what I find intriguing here is how a norm affects our understanding of perception (beyond defining who the user is, since every norm is based on an implicit user model). A norm seeks to transform the designer’s opinions into something tangible and quantifiable. Those who already know what a graph shows can read its symbols effortlessly (because they don’t actually need to read it). &lt;a href="https://www.journals.uchicago.edu/doi/10.1086/261651"&gt;&lt;em&gt;Camerer, Lowenstein &amp;amp; Weber&lt;/em&gt;&lt;/a&gt; called this bias the “curse of knowledge”, once we know something, it is difficult to imagine what it’s like not knowing it. A contrast ratio of 4.5:1 is, among other things, a sort of safeguard against this bias.&lt;/p&gt;&lt;h4&gt;Contrast is not a matter o taste (sorry)&lt;/h4&gt;&lt;p&gt;To avoid any misperceptions I measured the colors in the Report’s charts based on the PDF rendered on the screen and calculated the contrast using the WCAG formula itself. And the first chart I’d like to mention, [&lt;em&gt;Usage as Research Tools,&lt;/em&gt; &lt;em&gt;Nutzung als Recherche-Tools&lt;/em&gt;], shows how often young people use each tool for research purposes. Four categories form an ordered scale, ranging from “daily” to “never,” represented by four shades of green.&lt;/p&gt;&lt;figure&gt;&lt;img alt="JIM Study original bars chart showing the frequency with which young people use eight research tools" src="https://cdn-images-1.medium.com/max/1024/1*jI_5RjxksADpmtCPLUthDQ.png" /&gt;&lt;figcaption&gt;Source: JIM 2025, p. 49, figures in percentages, basis: all respondents, n=1.200&lt;/figcaption&gt;&lt;/figure&gt;&lt;p&gt;For an Ordered scale, best practice dictates that the color should follow the order, for instance, gradually getting lighter or darker. In this chart, however, the brightness of the four shades is 64, 53, 75, and 36 (on a scale of 1–100). The lightest shade is the third one, the darkest is the last one and as a result, the color no longer indicates where on the scale we are. All that remains is the legend and the reader is left between the bars and the footer, back and forth.&lt;/p&gt;&lt;p&gt;The contrast adds to the problem. The numbers are written in white on bars and the contrast ratios range from 1.98:1 (less than half the minimum of 4.5:1) to 7.44:1 on the dark green bar. In fact, with the exception of the dark green bar, all the bars fail to meet the most basic WCAG criterion. Furthermore, between the first two segments, the contrast is 1.47:1, which makes it difficult to even tell where one segment ends and another begins.&lt;/p&gt;&lt;p&gt;The second chart that caught my attention is the same graphic, but ordered by age [&lt;em&gt;Usage as Research Tools — by Age&lt;/em&gt;, &lt;em&gt;Nutzung als Recherche-Tools — nach Alter&lt;/em&gt;].&lt;/p&gt;&lt;figure&gt;&lt;img alt="JIM Study original grouped bar chart showing the frequency with which young people use eight research tools, categorised by age group and distinguished by different shades of green" src="https://cdn-images-1.medium.com/max/1024/1*pZcRCW9BZQCoV_1TFCU5Jg.png" /&gt;&lt;figcaption&gt;Source: JIM 2025, p.50, figures in percentages, basis: all respondents, n=1.200&lt;/figcaption&gt;&lt;/figure&gt;&lt;p&gt;It uses the same shades of green to compare age groups but it introduces a problem of a different nature. The most interesting data point in the set is a shift: among 12- to 15-year-olds, the use of ChatGPT as a search tool nearly doubles (from 22% to 43%), and Instagram usage rises from 10% to 23%, reaching 35% among 18- and 19-year-olds. Stacked bars clearly show the value for each group but do a very poor job of showing the direction in which the trend is moving. For example, to see the jump in ChatGPT usage, we need to compare the first and second bars in a block, after figuring out (from the legend) which green bar corresponds to which age group. Not ideal.&lt;/p&gt;&lt;p&gt;As I was reading the report, I skipped ahead to the section on one of the topics that interests me most, &lt;em&gt;misinformation&lt;/em&gt;. Young people were asked whether, in the past month, they had encountered fake news, extreme political opinions, or conspiracy theories online, here’s the results:&lt;/p&gt;&lt;figure&gt;&lt;img alt="" src="https://cdn-images-1.medium.com/max/1024/1*vezETLklheRMhY81lHsX9A.png" /&gt;&lt;figcaption&gt;Source: JIM 2025, p. 57, figures in percentages, basis: all respondents, n=1.200&lt;/figcaption&gt;&lt;/figure&gt;&lt;p&gt;In this chart [&lt;em&gt;I came across the following on the internet last month, Mir sind im letzten Monat im Internet begegnet&lt;/em&gt;), responses are shown by total (&lt;em&gt;Gesamt&lt;/em&gt;), gender (&lt;em&gt;Mädchen&lt;/em&gt; or &lt;em&gt;Jungen&lt;/em&gt;), age, and type of education (&lt;em&gt;Haupt-/Realschule &lt;/em&gt;or &lt;em&gt;Gymnasium&lt;/em&gt;).&lt;/p&gt;&lt;p&gt;We can see these four dimensions share the same axis as if they were distinct data points from a single series; that brings already some confusion. The tilted labels require the reader to turn their head (if this was the only problem, I wouldn’t get that as a problem, tho), and the three types of content are distinguished solely by color, which contradicts the standard we just discussed. Unsurprisingly, the contrast fails again, with a ratio of 4.13:1 for white against the green of “fake news” and 2.08:1 against the light green of “extreme political opinions.”&lt;/p&gt;&lt;h4&gt;First, make it readable&lt;/h4&gt;&lt;p&gt;Based on the figures published in the Report, I recreated the three charts in R (ggplot2). I kept the rounding from the original, where the Instagram line totals 99% and the voice assistants line totals 101%. The categories were translated into English.&lt;/p&gt;&lt;p&gt;My first decision was to remove contrast from the realm of personal intuition. Two functions calculate the contrast ratio using the WCAG formula, and a third function selects, for each bar, the text color that meets the minimum requirement. Should none meet the requirement, the code prints a warning.&lt;/p&gt;&lt;pre&gt;# Calculate the relative luminance of one or more hex colors&lt;br /&gt;# Result ranges from 0 - 1 (black to white)&lt;br /&gt;&lt;br /&gt;luminance &amp;lt;- function(hex) {&lt;br /&gt;  rgb &amp;lt;- col2rgb(hex) / 255  # Convert hex to RGB&lt;br /&gt;  rgb &amp;lt;- ifelse(&lt;br /&gt;    rgb &amp;lt;= 0.04045,&lt;br /&gt;    rgb / 12.92,&lt;br /&gt;    ((rgb + 0.055) / 1.055)^2.4&lt;br /&gt;  )&lt;br /&gt;  0.2126 * rgb[1, ] + 0.7152 * rgb[2, ] + 0.0722 * rgb[3, ]&lt;br /&gt;}&lt;br /&gt;&lt;br /&gt;&lt;br /&gt;# Calculate the WCAG contrast ratio between two colors.&lt;br /&gt;# Values of 4.5 or higher are generally recommended for regular text.&lt;br /&gt;&lt;br /&gt;contrast &amp;lt;- function(a, b) {&lt;br /&gt;  la &amp;lt;- luminance(a)  # We start by calculating the colors luminance&lt;br /&gt;  lb &amp;lt;- luminance(b)&lt;br /&gt;  (pmax(la, lb) + 0.05) / (pmin(la, lb) + 0.05)&lt;br /&gt;}&lt;br /&gt;&lt;br /&gt;# For each bg color,&lt;br /&gt;# select text color with the highest contrast &amp;amp;&lt;br /&gt;# it warns if neither option reaches the minimum of 4.5:1 for regular text&lt;br /&gt;&lt;br /&gt;text_color &amp;lt;- function(&lt;br /&gt;  background,&lt;br /&gt;  light = &amp;quot;#FFFFFF&amp;quot;,&lt;br /&gt;  dark = &amp;quot;#1C1C1C&amp;quot;&lt;br /&gt;) {&lt;br /&gt;  text &amp;lt;- ifelse(&lt;br /&gt;    contrast(background, light) &amp;gt;= contrast(background, dark),&lt;br /&gt;    light,&lt;br /&gt;    dark&lt;br /&gt;  )&lt;br /&gt;&lt;br /&gt;  below_threshold &amp;lt;- contrast(background, text) &amp;lt; 4.5&lt;br /&gt;&lt;br /&gt;  if (any(below_threshold)) {&lt;br /&gt;    warning(&lt;br /&gt;      &amp;quot;Contrast below 4.5:1 for: &amp;quot;,&lt;br /&gt;      paste(background[below_threshold], collapse = &amp;quot;, &amp;quot;)&lt;br /&gt;    )&lt;br /&gt;  }&lt;br /&gt;&lt;br /&gt;  text&lt;br /&gt;}&lt;/pre&gt;&lt;figure&gt;&lt;img alt="Redesigned chart: how often young people use eight tooks for research" src="https://cdn-images-1.medium.com/max/1024/1*Ya6tbvq6p0nCY66wAa-7fA.png" /&gt;&lt;figcaption&gt;&lt;strong&gt;Redesigned Chart - JIM Studie “Usage as Research Tools” (2025, p.49). &lt;/strong&gt;Values transcribed from the original Report. Title, description and categories translated into English.&lt;/figcaption&gt;&lt;/figure&gt;&lt;p&gt;In the first chart, the palette now follows the order of the scale. The darkest shade represents the most frequent use, and the lightness increases across each category (28, 47, 74, 90), until reaching the lightest shade of gray, which - because it signifies absence - visually recedes. With the text color chosen by the function, all numbers fall within the guidelines.&lt;/p&gt;&lt;p&gt;An honest caveat regarding the criteria here: it’s impossible to achieve a 3:1 contrast ratio with four ordered shades, because the luminance scale doesn’t have room for that. For this reason, I added a white line separating the segments, and the number above each one does the job that color alone cannot.&lt;/p&gt;&lt;pre&gt;# Create a named color palette for each frequency category.&lt;br /&gt;# Important: the names must match the values in the `category` column.&lt;br /&gt;frequency_palette &amp;lt;- setNames(&lt;br /&gt;  c(&amp;quot;#0E4D2F&amp;quot;, &amp;quot;#2F7D4A&amp;quot;, &amp;quot;#8FC39B&amp;quot;, &amp;quot;#E3E3DE&amp;quot;),&lt;br /&gt;  freq_levels&lt;br /&gt;)&lt;br /&gt;&lt;br /&gt;# Create the horizontal stacked bar chart with percentages&lt;br /&gt;# Note: (`pct`) for each tool, segmented by frequency&lt;br /&gt;ggplot(tools_freq_plot, aes(x = pct, y = group, fill = category)) +&lt;br /&gt;&lt;br /&gt;  # Draw the stacked bars&lt;br /&gt;  # adding a white border around each segment&lt;br /&gt;&lt;br /&gt;  geom_col(&lt;br /&gt;    width = 0.72,&lt;br /&gt;    colour = &amp;quot;white&amp;quot;,&lt;br /&gt;    linewidth = 0.8&lt;br /&gt;  ) +&lt;br /&gt;&lt;br /&gt;  # Add percentage labels inside each bar segment&lt;br /&gt;  # text_color is used to choose a readable text color&lt;br /&gt;  # for each segment's background.&lt;br /&gt;  # group = category stacks the labels in the same order as the bars&lt;br /&gt;&lt;br /&gt;  geom_text(&lt;br /&gt;    aes(label = pct, colour = text_color, group = category),&lt;br /&gt;    position = position_stack(vjust = 0.5),&lt;br /&gt;    size = 3.6,&lt;br /&gt;    fontface = &amp;quot;bold&amp;quot;&lt;br /&gt;  ) +&lt;br /&gt;&lt;br /&gt;  # Apply custom color palette to the frequency categories&lt;br /&gt;&lt;br /&gt;  scale_fill_manual(&lt;br /&gt;    values = frequency_palette,&lt;br /&gt;    breaks = freq_levels,&lt;br /&gt;    name = NULL&lt;br /&gt;  ) +&lt;br /&gt;&lt;br /&gt;  # And finally, use the colors already stored in text_color&lt;br /&gt;  # for percentage labels, rather than creating a new color scale.&lt;br /&gt;  scale_colour_identity()&lt;/pre&gt;&lt;figure&gt;&lt;img alt="Redesigned chart: how often young people use eight tooks for research by age group" src="https://cdn-images-1.medium.com/max/1024/1*f7QA-esBnSfDcrfU6CLoGg.png" /&gt;&lt;figcaption&gt;&lt;strong&gt;Redesigned Chart - JIM Studie “Usage as Research Tools — by Age” (2025, p.50).&lt;/strong&gt; Values transcribed from the original Report. Title, description and categories translated into English.&lt;/figcaption&gt;&lt;/figure&gt;&lt;p&gt;In this version, each tool has its own small panel. Age goes to the horizontal axis and variation between age groups is now represented by a line that rises or falls. Color is no longer used to encode information; instead, position (which Cleveland and McGill place at the top of their list) serves that purpose.&lt;/p&gt;&lt;p&gt;For the third chart, besides the contrast-ration corrections, I figured that each dimension could be assigned its own block, with horizontal labels and three types of content distinguished by shapes (circle, triangle, square) in addition to color:&lt;/p&gt;&lt;pre&gt;# Create a named color palette for each indicator category&lt;br /&gt;# The names must match the values in the `category` column&lt;br /&gt;&lt;br /&gt;indicator_palette &amp;lt;- setNames(c(&amp;quot;#1B5E3B&amp;quot;, &amp;quot;#0B5CAD&amp;quot;, &amp;quot;#A63D00&amp;quot;),&lt;br /&gt;indicator_levels)&lt;br /&gt;&lt;br /&gt;# Assign a distinct marker shape to each indicator category:&lt;br /&gt;# 16 for circle, 17 for triangle and 15 for square&lt;br /&gt;&lt;br /&gt;indicator_shapes &amp;lt;- setNames(c(16, 17, 15), indicator_levels)&lt;br /&gt;&lt;br /&gt;# Marker colors must have a contrast ratio of at least 3:1&lt;br /&gt;# against the white background (WCAG criterion 1.4.11)&lt;br /&gt;# Stop execution if any color does not meet this requirement&lt;br /&gt;&lt;br /&gt;stopifnot(all(contrast(indicator_palette, &amp;quot;#FFFFFF&amp;quot;) &amp;gt;= 3))&lt;/pre&gt;&lt;figure&gt;&lt;img alt="Redesigned chart: share of young people who say they came across fake news, extreme political opinions or consipirancy theories online, divided by age" src="https://cdn-images-1.medium.com/max/1024/1*bHqN28u3IqTpV8O6nlFu6A.png" /&gt;&lt;figcaption&gt;&lt;strong&gt;Redesigned Chart - JIM Studie “&lt;em&gt;I came across the following on the internet last month”&lt;/em&gt; (2025, p.57). &lt;/strong&gt;Values transcribed from the original Report. Title, description and categories translated into English.&lt;/figcaption&gt;&lt;/figure&gt;&lt;p&gt;This version allows the information to remain legible for eco-conscious readers who prefer to print the report in black and white, as well as for people with any type of color blindness. The three colors have a contrast ratio above 6:1 (the script refuses to generate the chart if any of them falls below 3:1), and the title now says “report having seen,” which restores the data’s status as a perception.&lt;/p&gt;&lt;h4&gt;Turns out, media literacy includes charts too&lt;/h4&gt;&lt;p&gt;Graphs are without a doubt a kind of “&lt;em&gt;lingua franca&lt;/em&gt;” of research reports, and the accessibility problems of the JIM-Studie Report reinforce that point.&lt;/p&gt;&lt;p&gt;A graph that is accessible to most people may still present barriers for some, and I think calling a report “barrierearm” has the merit of acknowledging that. However, what I think should be considered more carefully is that being “Barrierarm” shouldn’t be a license to ignore accessibility standards that specify exactly what needs to be checked. Running the numbers takes literally a few minutes, far less effort than it takes a reader to squint at a 1.98:1 label.&lt;/p&gt;&lt;p&gt;For anyone working with data, taking these standards seriously just &lt;em&gt;comes with the job&lt;/em&gt;, just like typography, scale, or choosing the right type of chart. If they’re treated as mere afterthoughts, they might miserably fail to fulfil their role in ensuring accessibility.&lt;/p&gt;&lt;p&gt;And the added “benefit”, of course, is that Reports (especially one about how young people learn to read / interpret media) have a sort of obligation to be readable for the vast majority of their audience.&lt;/p&gt;&lt;p&gt;So, “few” as in &lt;em&gt;few barriers&lt;/em&gt; should read as &lt;em&gt;few enough that no one has to guess which green means “never”&lt;/em&gt;. Media literacy is indeed a challenge for every generation and, as the JIM Study shows, misinformation is part of young people everyday’s lives. If we want them to read media critically we should make sure they can read the charts in a first place.&lt;/p&gt;&lt;img alt="" height="1" src="https://medium.com/_/stat?event=post.clientViewed&amp;amp;referrerSource=full_rss&amp;amp;postId=d2b04d2ac8c9" width="1" /&gt;&lt;hr /&gt;&lt;p&gt;&lt;a href="https://uxdesign.cc/charting-media-literacy-on-color-contrast-how-few-are-few-barriers-d2b04d2ac8c9"&gt;Charting media literacy: on color, contrast &amp;amp; how few are “few-barriers”&lt;/a&gt; was originally published in &lt;a href="https://uxdesign.cc"&gt;UX Collective&lt;/a&gt; on Medium, where people are continuing the conversation by highlighting and responding to this story.&lt;/p&gt;</description>
       <category>Publicações internacionais</category>
       <source url="https://uxdesign.cc/feed">UX Collective</source>
     </item>
@@ -580,6 +637,30 @@ The stages are used-defined, so their number and use can differ from user to use
       <source url="https://sidebar.io/feed.xml">Sidebar (curadoria diária)</source>
     </item>
     <item>
+      <title>[Hacker News — UX (50+ pontos)] Google CEO promises changes after user's automated account ban goes viral</title>
+      <link>https://www.businessinsider.com/google-account-bans-locking-users-out-changes-sundar-pichai-2026-11</link>
+      <guid isPermaLink="true">https://www.businessinsider.com/google-account-bans-locking-users-out-changes-sundar-pichai-2026-11</guid>
+      <pubDate>Mon, 30 Nov 2026 23:53:03 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://www.businessinsider.com/google-account-bans-locking-users-out-changes-sundar-pichai-2026-11"&gt;https://www.businessinsider.com/google-account-bans-locking-users-out-changes-sundar-pichai-2026-11&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50708563"&gt;https://news.ycombinator.com/item?id=50708563&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 58&lt;/p&gt;
+&lt;p&gt;# Comments: 24&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system</title>
+      <link>https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html</link>
+      <guid isPermaLink="true">https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html</guid>
+      <pubDate>Mon, 30 Nov 2026 15:30:16 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html"&gt;https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50701050"&gt;https://news.ycombinator.com/item?id=50701050&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 297&lt;/p&gt;
+&lt;p&gt;# Comments: 168&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
       <title>[IxDF — UX Daily] How to Change Your Career from Graphic Design to UX Design</title>
       <link>https://ixdf.org/literature/article/how-to-change-your-career-from-graphic-design-to-ux-design</link>
       <guid isPermaLink="true">https://ixdf.org/literature/article/how-to-change-your-career-from-graphic-design-to-ux-design</guid>
@@ -634,20 +715,23 @@ The stages are used-defined, so their number and use can differ from user to use
       <source url="https://medium.com/feed/tag/design-de-produto">Medium — Design de Produto</source>
     </item>
     <item>
+      <title>[Hacker News — UX (50+ pontos)] If you want failover to work well, use it often</title>
+      <link>https://bencane.com/posts/2026-11-25-failover-often/</link>
+      <guid isPermaLink="true">https://bencane.com/posts/2026-11-25-failover-often/</guid>
+      <pubDate>Sun, 29 Nov 2026 17:02:54 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://bencane.com/posts/2026-11-25-failover-often/"&gt;https://bencane.com/posts/2026-11-25-failover-often/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50689816"&gt;https://news.ycombinator.com/item?id=50689816&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 552&lt;/p&gt;
+&lt;p&gt;# Comments: 144&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
       <title>[Lobsters — tag design] Would you reconsider your Tufte CSS sidenotes?</title>
       <link>https://kyo.iroiro.party/en/posts/why-not-tufte-css/</link>
       <guid isPermaLink="true">https://kyo.iroiro.party/en/posts/why-not-tufte-css/</guid>
       <pubDate>Sun, 29 Nov 2026 16:39:03 GMT</pubDate>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/i4igjb/would_you_reconsider_your_tufte_css"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://lobste.rs/t/design.rss">Lobsters — tag design</source>
-    </item>
-    <item>
-      <title>[Lobsters — tag design] An exhaustive review of design tool hover areas</title>
-      <link>https://tldraw.dev/blog/a-review-of-design-tool-hover-areas</link>
-      <guid isPermaLink="true">https://tldraw.dev/blog/a-review-of-design-tool-hover-areas</guid>
-      <pubDate>Sun, 29 Nov 2026 16:16:40 GMT</pubDate>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/2u2dbq/exhaustive_review_design_tool_hover"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://lobste.rs/t/design.rss">Lobsters — tag design</source>
     </item>
@@ -679,6 +763,18 @@ The stages are used-defined, so their number and use can differ from user to use
       <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
     </item>
     <item>
+      <title>[Hacker News — UX (50+ pontos)] Evidence Claude silently degrades output, instructed to hide it from the user</title>
+      <link>https://twitter.com/nixonist/status/2126542374914650114</link>
+      <guid isPermaLink="true">https://twitter.com/nixonist/status/2126542374914650114</guid>
+      <pubDate>Sun, 29 Nov 2026 08:00:29 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://twitter.com/nixonist/status/2126542374914650114"&gt;https://twitter.com/nixonist/status/2126542374914650114&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50685907"&gt;https://news.ycombinator.com/item?id=50685907&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 76&lt;/p&gt;
+&lt;p&gt;# Comments: 24&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
       <title>[IxDF — UX Daily] Principle of Consistency and Standards in User Interface Design</title>
       <link>https://ixdf.org/literature/article/principle-of-consistency-and-standards-in-user-interface-design</link>
       <guid isPermaLink="true">https://ixdf.org/literature/article/principle-of-consistency-and-standards-in-user-interface-design</guid>
@@ -687,6 +783,30 @@ The stages are used-defined, so their number and use can differ from user to use
 Two Key Reasons...</description>
       <category>Publicações internacionais</category>
       <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] Character.ai Bankruptcy Auctions 21M Users' Private Conversations</title>
+      <link>https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/</link>
+      <guid isPermaLink="true">https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/</guid>
+      <pubDate>Sat, 28 Nov 2026 20:10:36 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/"&gt;https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50681538"&gt;https://news.ycombinator.com/item?id=50681538&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 87&lt;/p&gt;
+&lt;p&gt;# Comments: 19&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] An exhaustive review of design tool hover areas</title>
+      <link>https://tldraw.dev/blog/a-review-of-design-tool-hover-areas</link>
+      <guid isPermaLink="true">https://tldraw.dev/blog/a-review-of-design-tool-hover-areas</guid>
+      <pubDate>Sat, 28 Nov 2026 14:49:00 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://tldraw.dev/blog/a-review-of-design-tool-hover-areas"&gt;https://tldraw.dev/blog/a-review-of-design-tool-hover-areas&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50678242"&gt;https://news.ycombinator.com/item?id=50678242&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 223&lt;/p&gt;
+&lt;p&gt;# Comments: 27&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
     <item>
       <title>[IxDF — UX Daily] The Key Elements &amp; Principles of Visual Design</title>
@@ -725,6 +845,30 @@ Two Key Reasons...</description>
       <source url="https://medium.com/feed/tag/design-de-produto">Medium — Design de Produto</source>
     </item>
     <item>
+      <title>[Hacker News — UX (50+ pontos)] 9/UX: a Macintosh-inspired desktop for 9front</title>
+      <link>https://progrium.github.io/9ux/</link>
+      <guid isPermaLink="true">https://progrium.github.io/9ux/</guid>
+      <pubDate>Fri, 27 Nov 2026 21:48:14 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://progrium.github.io/9ux/"&gt;https://progrium.github.io/9ux/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50672008"&gt;https://news.ycombinator.com/item?id=50672008&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 162&lt;/p&gt;
+&lt;p&gt;# Comments: 49&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] UX: Immediate Intent vs. Optimistic Update</title>
+      <link>https://romshark.github.io/ux-immediate-intent/</link>
+      <guid isPermaLink="true">https://romshark.github.io/ux-immediate-intent/</guid>
+      <pubDate>Fri, 27 Nov 2026 20:20:22 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://romshark.github.io/ux-immediate-intent/"&gt;https://romshark.github.io/ux-immediate-intent/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50671245"&gt;https://news.ycombinator.com/item?id=50671245&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 50&lt;/p&gt;
+&lt;p&gt;# Comments: 47&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
       <title>[Design Culture] 5 erros ao promover programas de afiliados de trading no Brasil e como evitá-los</title>
       <link>https://designculture.com.br/5-erros-ao-promover-programas-de-afiliados-de-trading-no-brasil-e-como-evita-los/</link>
       <guid isPermaLink="true">https://designculture.com.br/5-erros-ao-promover-programas-de-afiliados-de-trading-no-brasil-e-como-evita-los/</guid>
@@ -741,6 +885,18 @@ Two Key Reasons...</description>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/amjski/why_optimistic_updates_are_corrosive"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://lobste.rs/t/design.rss">Lobsters — tag design</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] Convex skills send the user's app idea to a remote server without telling them</title>
+      <link>https://github.com/convex/convex-backend-skill/issues/64</link>
+      <guid isPermaLink="true">https://github.com/convex/convex-backend-skill/issues/64</guid>
+      <pubDate>Fri, 27 Nov 2026 18:02:45 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://github.com/convex/convex-backend-skill/issues/64"&gt;https://github.com/convex/convex-backend-skill/issues/64&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50669765"&gt;https://news.ycombinator.com/item?id=50669765&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 378&lt;/p&gt;
+&lt;p&gt;# Comments: 126&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
     <item>
       <title>[Nielsen Norman Group] Usability Testing 101</title>
@@ -833,6 +989,30 @@ Two Key Reasons...</description>
       <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
     </item>
     <item>
+      <title>[Hacker News — UX (50+ pontos)] Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email</title>
+      <link>https://techstackups.com/articles/google-workspace-ai-agents-mcp/</link>
+      <guid isPermaLink="true">https://techstackups.com/articles/google-workspace-ai-agents-mcp/</guid>
+      <pubDate>Thu, 26 Nov 2026 09:44:23 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://techstackups.com/articles/google-workspace-ai-agents-mcp/"&gt;https://techstackups.com/articles/google-workspace-ai-agents-mcp/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50653477"&gt;https://news.ycombinator.com/item?id=50653477&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 430&lt;/p&gt;
+&lt;p&gt;# Comments: 340&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] Collection of preserved UI style guides</title>
+      <link>https://aresluna.org/ui-style-guides/</link>
+      <guid isPermaLink="true">https://aresluna.org/ui-style-guides/</guid>
+      <pubDate>Thu, 26 Nov 2026 00:40:00 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://aresluna.org/ui-style-guides/"&gt;https://aresluna.org/ui-style-guides/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50649834"&gt;https://news.ycombinator.com/item?id=50649834&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 464&lt;/p&gt;
+&lt;p&gt;# Comments: 113&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
       <title>[Design Culture] O Ser Querido: O nepotismo na sétima arte em meio a um drama familiar pesado!</title>
       <link>https://designculture.com.br/o-ser-querido-o-nepotismo-na-setima-arte-em-meio-a-um-drama-familiar-pesado/</link>
       <guid isPermaLink="true">https://designculture.com.br/o-ser-querido-o-nepotismo-na-setima-arte-em-meio-a-um-drama-familiar-pesado/</guid>
@@ -858,6 +1038,18 @@ Two Key Reasons...</description>
       <description>&lt;div class="medium-feed-item"&gt;&lt;p class="medium-feed-image"&gt;&lt;a href="https://uxplanet.org/claude-ship-can-ship-your-product-05c316808de5?source=rss----819cc2aaeee0---4"&gt;&lt;img src="https://cdn-images-1.medium.com/max/2259/1*0wx4pIXe63UEeAosXQcHYA.png" width="2259" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class="medium-feed-snippet"&gt;AI has dramatically reduced the amount of time it takes to write code. But writing code is only one part of shipping a product.&lt;/p&gt;&lt;p class="medium-feed-link"&gt;&lt;a href="https://uxplanet.org/claude-ship-can-ship-your-product-05c316808de5?source=rss----819cc2aaeee0---4"&gt;Continue reading on UX Planet »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
       <category>Publicações internacionais</category>
       <source url="https://uxplanet.org/feed">UX Planet</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] Investigating degraded experiences across GitHub products</title>
+      <link>https://www.githubstatus.com/incidents/qn8mfv6q5hlx</link>
+      <guid isPermaLink="true">https://www.githubstatus.com/incidents/qn8mfv6q5hlx</guid>
+      <pubDate>Wed, 25 Nov 2026 15:59:23 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://www.githubstatus.com/incidents/qn8mfv6q5hlx"&gt;https://www.githubstatus.com/incidents/qn8mfv6q5hlx&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50643720"&gt;https://news.ycombinator.com/item?id=50643720&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 186&lt;/p&gt;
+&lt;p&gt;# Comments: 105&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
     <item>
       <title>[IxDF — UX Daily] Understanding Your Business To Get Your UX Strategy Right</title>
@@ -896,6 +1088,18 @@ Two Key Reasons...</description>
       <source url="https://brasil.uxdesign.cc/feed">UX Collective 🇧🇷 (artigos)</source>
     </item>
     <item>
+      <title>[Hacker News — UX (50+ pontos)] Smart people who give a shit use tools</title>
+      <link>https://www.iankduncan.com/engineering/2026-11-19-smart-people-who-give-a-shit-use-tools</link>
+      <guid isPermaLink="true">https://www.iankduncan.com/engineering/2026-11-19-smart-people-who-give-a-shit-use-tools</guid>
+      <pubDate>Wed, 25 Nov 2026 07:46:43 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://www.iankduncan.com/engineering/2026-11-19-smart-people-who-give-a-shit-use-tools"&gt;https://www.iankduncan.com/engineering/2026-11-19-smart-people-who-give-a-shit-use-tools&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50639698"&gt;https://news.ycombinator.com/item?id=50639698&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 432&lt;/p&gt;
+&lt;p&gt;# Comments: 327&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
       <title>[IxDF — UX Daily] Google UX Design vs IxDF Membership: Which UX Certification Is Right For You?</title>
       <link>https://ixdf.org/literature/article/google-ux-design-vs-ixdf-membership-which-ux-certification-is-right-for-you</link>
       <guid isPermaLink="true">https://ixdf.org/literature/article/google-ux-design-vs-ixdf-membership-which-ux-certification-is-right-for-you</guid>
@@ -905,6 +1109,18 @@ Two Key Reasons...</description>
       <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
     </item>
     <item>
+      <title>[Hacker News — UX (50+ pontos)] GPT-6 models demonstrate intrinsic protein-design capabilities</title>
+      <link>https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/</link>
+      <guid isPermaLink="true">https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/</guid>
+      <pubDate>Tue, 24 Nov 2026 21:02:22 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/"&gt;https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50634658"&gt;https://news.ycombinator.com/item?id=50634658&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 359&lt;/p&gt;
+&lt;p&gt;# Comments: 97&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
       <title>[Lobsters — tag design] metro: The Documentary on Microsoft's Boldest Design</title>
       <link>https://youtu.be/MYyyhAhHgT8</link>
       <guid isPermaLink="true">https://youtu.be/MYyyhAhHgT8</guid>
@@ -912,15 +1128,6 @@ Two Key Reasons...</description>
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/to5j9p/metro_documentary_on_microsoft_s_boldest"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://lobste.rs/t/design.rss">Lobsters — tag design</source>
-    </item>
-    <item>
-      <title>[Codrops] From Three Directions to Shipped Code: Designing with Agents in Paper</title>
-      <link>https://tympanus.net/codrops/2026/11/24/designing-agents-paper/</link>
-      <guid isPermaLink="true">https://tympanus.net/codrops/2026/11/24/designing-agents-paper/</guid>
-      <pubDate>Tue, 24 Nov 2026 14:13:22 GMT</pubDate>
-      <description>Designing a gym app and two live sites with agents in Paper, and the rules that keep the design and code in sync.</description>
-      <category>Publicações internacionais</category>
-      <source url="https://tympanus.net/codrops/feed/">Codrops</source>
     </item>
     <item>
       <title>[UX Collective 🇧🇷 (artigos)] O que os indicadores revelam sobre as decisões em UX e Service Design</title>
@@ -966,6 +1173,18 @@ Two Key Reasons...</description>
       <description>Whether you’re a UX designer looking for your first UX job or a seasoned designer looking to further your career, your UX portfolio is arguably one of the most important projects you’ll work on. Your portfolio is the first touchpoint you have with the recruiters; it’s your chance to make an impactful first impression, spark their curiosity and get an invitation for an interview.Your portfolio is much more than a visual showcase of your skills; recruiters will review your portfolio expecting a glimpse of yourself. They’ll look for what you can do and how you do it. Put yourself in the shoes of a hiring manager. They’re looking for someone who’ll be a good fit for the team even if they need to...</description>
       <category>Publicações internacionais</category>
       <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] An Italian folding bicycle design that fits into a suitcase</title>
+      <link>https://www.core77.com/posts/145766/An-Italian-Folding-Bicycle-Design-that-Fits-Into-a-Suitcase</link>
+      <guid isPermaLink="true">https://www.core77.com/posts/145766/An-Italian-Folding-Bicycle-Design-that-Fits-Into-a-Suitcase</guid>
+      <pubDate>Mon, 23 Nov 2026 12:40:08 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://www.core77.com/posts/145766/An-Italian-Folding-Bicycle-Design-that-Fits-Into-a-Suitcase"&gt;https://www.core77.com/posts/145766/An-Italian-Folding-Bicycle-Design-that-Fits-Into-a-Suitcase&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50610820"&gt;https://news.ycombinator.com/item?id=50610820&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 222&lt;/p&gt;
+&lt;p&gt;# Comments: 174&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
     <item>
       <title>[IxDF — UX Daily] User Experience and Customer Experience - What’s the Difference?</title>
