@@ -5,7 +5,7 @@
     <link>https://ffinha.github.io/agregador-ux/feed.xml</link>
     <description>Feed agregado de publicações e fóruns de UI/UX (Brasil e internacional).</description>
     <language>pt-br</language>
-    <lastBuildDate>Sun, 06 Dec 2026 21:55:20 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 03:33:01 GMT</lastBuildDate>
     <item>
       <title>[UX Stack Exchange] How do you uncover real AI opportunities in discovery without users just asking for a chatbot?</title>
       <link>https://ux.stackexchange.com/questions/155819/how-do-you-uncover-real-ai-opportunities-in-discovery-without-users-just-asking</link>
@@ -35,16 +35,52 @@ For other researchers who’ve run generative research specifically aimed at AI 
       <source url="https://uxdesign.cc/feed">UX Collective</source>
     </item>
     <item>
-      <title>[Hacker News — UX (50+ pontos)] LLM UI Smells and How to Avoid Them</title>
+      <title>[IxDF — UX Daily] How We Use Long-Term Memory and How it Informs Us Who We Are</title>
+      <link>https://ixdf.org/literature/article/how-long-term-memory-informs-us-who-we-are</link>
+      <guid isPermaLink="true">https://ixdf.org/literature/article/how-long-term-memory-informs-us-who-we-are</guid>
+      <pubDate>Sun, 06 Dec 2026 14:00:00 GMT</pubDate>
+      <description>The sensory, short-term, and long-term components of memory come from the well-established multi-store model of memory, first proposed by Atkinson and Shiffrin in the late 1960s (see below for the original paper). While not without its detractors, it is still the most commonly accepted description of how our memories work. The diagram shows the relationships between the three stores and the activities or events that “progress” memories from shorter-term stores, eventually to long-term memory, while considering factors such as color blindness to ensure accessibility in visual representations.In this clip Professor of HCI, Alan Dix discusses long-term memory and some of the transitions between...</description>
+      <category>Publicações internacionais</category>
+      <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] LLM UI smells and how to avoid them</title>
       <link>https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</link>
       <guid isPermaLink="true">https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</guid>
       <pubDate>Sun, 06 Dec 2026 13:36:11 GMT</pubDate>
       <description>&lt;p&gt;Article URL: &lt;a href="https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"&gt;https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50783703"&gt;https://news.ycombinator.com/item?id=50783703&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 522&lt;/p&gt;
-&lt;p&gt;# Comments: 242&lt;/p&gt;</description>
+&lt;p&gt;Points: 800&lt;/p&gt;
+&lt;p&gt;# Comments: 286&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
+      <title>[IxDF — UX Daily] What is Sensory Memory and How Does it Work?</title>
+      <link>https://ixdf.org/literature/article/what-is-sensory-memory-and-how-does-it-work</link>
+      <guid isPermaLink="true">https://ixdf.org/literature/article/what-is-sensory-memory-and-how-does-it-work</guid>
+      <pubDate>Sun, 06 Dec 2026 13:00:00 GMT</pubDate>
+      <description>Sensory memory isn’t a “true” type of memory because it doesn’t involve the hippocampus, which is the part of the brain where most conscious memory is stored. However, we’d be a bit lost without sensory memory since, without it, we wouldn’t be able to use our senses in a meaningful way.For example, a flat panel display, like those used with most modern technology, can show around 60 frames (separate full-screen images) per second. Imagine not being able to remember what you were looking at from one frame to the next. Designers must consider  factors like low vision and color blindness to ensure all users can interpret the information effectively.Hearing is even more temporal (time-related) s...</description>
+      <category>Publicações internacionais</category>
+      <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
+    </item>
+    <item>
+      <title>[IxDF — UX Daily] What Types of Memory do we Have?</title>
+      <link>https://ixdf.org/literature/article/what-types-of-memory</link>
+      <guid isPermaLink="true">https://ixdf.org/literature/article/what-types-of-memory</guid>
+      <pubDate>Sun, 06 Dec 2026 12:00:00 GMT</pubDate>
+      <description>Our focus here will be on how human memory is organized, along with a brief look at how it works. Our main goal is that you come away with a better understanding of how memory functions and some of its limitations so that we can be more effective as designers.The main topics are:Sensory memoryPerceptionShort-term memory and the magical number sevenLong-term memory and who we areHow reliable are our memories?In keeping with the theme of understanding how humans work – so that we can better design for them – we start by exploring the different types of human memory. In our increasingly security-conscious environment, we’ve become familiar with checks that we are not robots and that we are who...</description>
+      <category>Publicações internacionais</category>
+      <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
+    </item>
+    <item>
+      <title>[IxDF — UX Daily] Start Your UX Journey: Essential Insights for Success</title>
+      <link>https://ixdf.org/literature/article/top-insights-ixdf-user-experience-course</link>
+      <guid isPermaLink="true">https://ixdf.org/literature/article/top-insights-ixdf-user-experience-course</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 GMT</pubDate>
+      <description>One in three consumers (32%) will abandon a brand they love after a single poor experience—yes, all it takes is just one bad experience. It’s a statistic that drives home the point that designers can’t afford to gamble against user feedback. What users think is a reality that’s total for you as a designer, and so you’ve got to deliver the best user experience from the outset, and that’s why we’ve got the principles of UX design in the IxDF User Experience: The Beginner's Guide course all ready for you to discover—and you’ll get the practical methods from that which you can shine in your design work to provide a better experience for users.First off, let’s use a little analogy—think of your f...</description>
+      <category>Publicações internacionais</category>
+      <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
     </item>
     <item>
       <title>[Codrops] Look Harder: Anton Sokolov on Memory, Tokyo and the Worlds He Builds</title>
@@ -98,7 +134,7 @@ Improved response rates slightly, but mostly attracted users looking for quick p
       <pubDate>Sun, 06 Dec 2026 02:30:00 GMT</pubDate>
       <description>&lt;p&gt;Article URL: &lt;a href="https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key"&gt;https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50780294"&gt;https://news.ycombinator.com/item?id=50780294&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 108&lt;/p&gt;
+&lt;p&gt;Points: 109&lt;/p&gt;
 &lt;p&gt;# Comments: 35&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
@@ -111,6 +147,15 @@ Improved response rates slightly, but mostly attracted users looking for quick p
       <description>A Commodore 64, a 1996 HTML class, and fourteen years of designing and building websites at Grafik.</description>
       <category>Publicações internacionais</category>
       <source url="https://tympanus.net/codrops/feed/">Codrops</source>
+    </item>
+    <item>
+      <title>[IxDF — UX Daily] The Role of Micro-interactions in Modern UX</title>
+      <link>https://ixdf.org/literature/article/micro-interactions-ux</link>
+      <guid isPermaLink="true">https://ixdf.org/literature/article/micro-interactions-ux</guid>
+      <pubDate>Sat, 05 Dec 2026 06:00:00 GMT</pubDate>
+      <description>Micro-interactions are small but crucial elements that enhance user experience (UX). They offer intuitive cues and turn routine tasks into enjoyable moments. Learn about their significance in modern UX design through examples and best practices. Understand how these subtle interactions contribute to more engaging and intuitive digital environments.When you want to create a delightful user experience, the emphasis lies mainly on information architecture, seamless navigation and engaging content. These aspects form the backbone of any digital product. They ensure users find what they need without hassle. What’s more, they help users connect with the content on a deeper level.Even so, the essen...</description>
+      <category>Publicações internacionais</category>
+      <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
     </item>
     <item>
       <title>[UX Collective] To write better, break the rules</title>
@@ -304,6 +349,15 @@ Improved response rates slightly, but mostly attracted users looking for quick p
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
     <item>
+      <title>[IxDF — UX Daily] Common UX Research Interview Questions</title>
+      <link>https://ixdf.org/literature/article/common-ux-research-interview-questions</link>
+      <guid isPermaLink="true">https://ixdf.org/literature/article/common-ux-research-interview-questions</guid>
+      <pubDate>Thu, 03 Dec 2026 13:00:00 GMT</pubDate>
+      <description>If you’ve got an interview invitation for the role of UX (user experience) researcher at the organization you want to get into, well done! Your UX portfolio—one major part of why they’re interested in you—may have done the trick, but what about the UX research interview questions the hirers are going to have for you? Read on to learn how to prepare for a UX research job interview so well that you can walk into that interview with an extra spring in your step (or buzz of confidence if it’s a virtual one)!You’re at a threshold moment with your work life. But you know this one’s something that calls for a deep understanding of the field and a mastery of research methodologies and techniques—and...</description>
+      <category>Publicações internacionais</category>
+      <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
+    </item>
+    <item>
       <title>[UX Collective] We trust AI now. We just want someone to blame when it’s wrong.</title>
       <link>https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8?source=rss----138adf9c44c---4</link>
       <guid isPermaLink="true">https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8?source=rss----138adf9c44c---4</guid>
@@ -424,7 +478,7 @@ Improved response rates slightly, but mostly attracted users looking for quick p
       <description>&lt;p&gt;Article URL: &lt;a href="https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem"&gt;https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50733215"&gt;https://news.ycombinator.com/item?id=50733215&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Points: 199&lt;/p&gt;
-&lt;p&gt;# Comments: 181&lt;/p&gt;</description>
+&lt;p&gt;# Comments: 182&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
@@ -463,6 +517,15 @@ Improved response rates slightly, but mostly attracted users looking for quick p
       <description>How one frozen second let a real-time oil painting hold steady in motion, built with Three.js and GLSL.</description>
       <category>Publicações internacionais</category>
       <source url="https://tympanus.net/codrops/feed/">Codrops</source>
+    </item>
+    <item>
+      <title>[IxDF — UX Daily] Learn the Language of Service Design</title>
+      <link>https://ixdf.org/literature/article/learn-the-language-of-service-design</link>
+      <guid isPermaLink="true">https://ixdf.org/literature/article/learn-the-language-of-service-design</guid>
+      <pubDate>Wed, 02 Dec 2026 13:00:00 GMT</pubDate>
+      <description>It’s important to know the terminology of service design so we can fully understand what it is, and so we are able to talk about it in an effective way. Here we’ll hear from different service designers about how they define service design and why a theater is such a fitting metaphor for staging a service experience.[[video:148]]How do the concepts of 'front' and 'back' help you understand the staging of Service Design?In this interview, David Bill, Service Designer at Booz Allen Hamilton, explains which terminology he uses to differentiate between aspects of a service design that are customer-facing and those that happen behind the scenes. We’ll also learn why the aspects of a service design...</description>
+      <category>Publicações internacionais</category>
+      <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
     </item>
     <item>
       <title>[UX Collective 🇧🇷 (artigos)] O que a curadoria, as métricas e o UX Writing revelaram em uma IA de consórcio</title>
@@ -767,6 +830,15 @@ The stages are used-defined, so their number and use can differ from user to use
       <source url="https://uxplanet.org/feed">UX Planet</source>
     </item>
     <item>
+      <title>[IxDF — UX Daily] How to use Sensation and Perception when we design</title>
+      <link>https://ixdf.org/literature/article/sensation-and-perception</link>
+      <guid isPermaLink="true">https://ixdf.org/literature/article/sensation-and-perception</guid>
+      <pubDate>Mon, 30 Nov 2026 13:00:00 GMT</pubDate>
+      <description>Although the terms sensation and perception are often used interchangeably, they have quite specific meanings. Sensations are the raw data from our senses, while perception is how the brain interprets them. If we understand how perception works, and how it can sometimes fool us, we can make better design decisions.This sounds pretty straightforward but often isn’t because of complicating factors in the real world, like interactions between our various sensory systems, haptic interfaces, and our past experiences. With the complexity of processing visual information added to the mix, it’s a wonder that any two observers of the same stimuli can ever agree on what they just experienced, illustra...</description>
+      <category>Publicações internacionais</category>
+      <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
+    </item>
+    <item>
       <title>[UX Collective 🇧🇷 (artigos)] Design também é tela e preciso dizer isso</title>
       <link>https://brasil.uxdesign.cc/design-tamb%C3%A9m-%C3%A9-tela-e-preciso-dizer-isso-c8bdc7778eb8?source=rss----6f71781500a4---4</link>
       <guid isPermaLink="true">https://brasil.uxdesign.cc/design-tamb%C3%A9m-%C3%A9-tela-e-preciso-dizer-isso-c8bdc7778eb8?source=rss----6f71781500a4---4</guid>
@@ -1020,15 +1092,6 @@ Two Key Reasons...</description>
       <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
     </item>
     <item>
-      <title>[IxDF — UX Daily] Stage 4 in the Design Thinking Process: Prototype</title>
-      <link>https://ixdf.org/literature/article/stage-4-in-the-design-thinking-process-prototype</link>
-      <guid isPermaLink="true">https://ixdf.org/literature/article/stage-4-in-the-design-thinking-process-prototype</guid>
-      <pubDate>Fri, 27 Nov 2026 03:00:00 GMT</pubDate>
-      <description>One of the best ways to gain insights in a Design Thinking process is to carry out some form of prototyping. This method involves producing an early, inexpensive, and scaled down version of the product in order to reveal any problems with the current design. Prototyping offers designers the opportunity to bring their ideas to life, test the practicability of the current design, and to potentially investigate how a sample of users think and feel about a product.Prototypes are often used in the final, testing phase in a Design Thinking process in order to determine how users behave with the prototype, to reveal new solutions to problems, or to find out whether or not the implemented solutions...</description>
-      <category>Publicações internacionais</category>
-      <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
-    </item>
-    <item>
       <title>[Codrops] A Year, One Sphere, Many Shapes: Houmahani Kane’s Portfolio</title>
       <link>https://tympanus.net/codrops/2026/11/26/houmahani-kane-portfolio/</link>
       <guid isPermaLink="true">https://tympanus.net/codrops/2026/11/26/houmahani-kane-portfolio/</guid>
@@ -1045,24 +1108,6 @@ Two Key Reasons...</description>
       <description>&lt;div class="medium-feed-item"&gt;&lt;p class="medium-feed-image"&gt;&lt;a href="https://uxplanet.org/mcp-2-0-the-biggest-mcp-upgrade-yet-just-dropped-e295e32b687a?source=rss----819cc2aaeee0---4"&gt;&lt;img src="https://cdn-images-1.medium.com/max/1565/1*ny0V1Pt22RSPFq9K4FXsFQ.png" width="1565" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class="medium-feed-snippet"&gt;Model Context Protocol (MCP) just got a major upgrade, more than two years after its original release.&lt;/p&gt;&lt;p class="medium-feed-link"&gt;&lt;a href="https://uxplanet.org/mcp-2-0-the-biggest-mcp-upgrade-yet-just-dropped-e295e32b687a?source=rss----819cc2aaeee0---4"&gt;Continue reading on UX Planet »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
       <category>Publicações internacionais</category>
       <source url="https://uxplanet.org/feed">UX Planet</source>
-    </item>
-    <item>
-      <title>[IxDF — UX Daily] Keep These Goals in Mind to Create Successful Service Designs</title>
-      <link>https://ixdf.org/literature/article/keep-these-goals-in-mind-to-create-successful-service-designs</link>
-      <guid isPermaLink="true">https://ixdf.org/literature/article/keep-these-goals-in-mind-to-create-successful-service-designs</guid>
-      <pubDate>Thu, 26 Nov 2026 12:00:00 GMT</pubDate>
-      <description>It’s important to have a good understanding of the ideal goals of service design—we need to know what to reach for if we want to create great service experiences! Here Frank explains the origins and goals of service design, so we know what to strive for in our own designs.[[video:138]]Download our Tips for Creating Successful Service DesignsIt’s important not to get lost in the details when we design services. To avoid this, we need to know what goals to strive for. We can use a cheat sheet listing the goals of service design together with tips for achieving a first-class standard.[[widget__template:create-successful-service-designs-template]]References and Where to Learn MoreSee how Nielsen...</description>
-      <category>Publicações internacionais</category>
-      <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
-    </item>
-    <item>
-      <title>[IxDF — UX Daily] Increase Competitiveness in Users with Leader Boards</title>
-      <link>https://ixdf.org/literature/article/increase-competitiveness-in-users-with-leader-boards</link>
-      <guid isPermaLink="true">https://ixdf.org/literature/article/increase-competitiveness-in-users-with-leader-boards</guid>
-      <pubDate>Thu, 26 Nov 2026 12:00:00 GMT</pubDate>
-      <description>We humans are competitive creatures, and creators of successful online games and sports applications use this knowledge to egg us on with leader boards. However, as a designer, you can apply leader boards in so many other situations to encourage users to engage more, or produce better output. Trust that no-one wants to finish last, however fun or ‘non-competitive’ your subject matter may seem, and implement this simple design pattern to boost user interaction with your designs. Do it well, and you’ll find yourself driving increased user traffic and your product becoming the centerpiece of an entire network of communities.The Design ProblemYou have a highly competitive community where current...</description>
-      <category>Publicações internacionais</category>
-      <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
     </item>
     <item>
       <title>[Hacker News — UX (50+ pontos)] Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email</title>
@@ -1083,7 +1128,7 @@ Two Key Reasons...</description>
       <pubDate>Thu, 26 Nov 2026 00:40:00 GMT</pubDate>
       <description>&lt;p&gt;Article URL: &lt;a href="https://aresluna.org/ui-style-guides/"&gt;https://aresluna.org/ui-style-guides/&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50649834"&gt;https://news.ycombinator.com/item?id=50649834&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 464&lt;/p&gt;
+&lt;p&gt;Points: 465&lt;/p&gt;
 &lt;p&gt;# Comments: 113&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
@@ -1128,15 +1173,6 @@ Two Key Reasons...</description>
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
     <item>
-      <title>[IxDF — UX Daily] Understanding Your Business To Get Your UX Strategy Right</title>
-      <link>https://ixdf.org/literature/article/understanding-your-business-to-get-your-ux-strategy-right</link>
-      <guid isPermaLink="true">https://ixdf.org/literature/article/understanding-your-business-to-get-your-ux-strategy-right</guid>
-      <pubDate>Wed, 25 Nov 2026 15:00:00 GMT</pubDate>
-      <description>In order to get your UX strategy right, you need to dig a little deeper than just into your user’s wants, needs, dreams and desires. One of the key elements, for getting your UX strategy just right, is understanding the business itself.You must deliver on the overall business strategy to succeed. You cannot be a “user champion” without being a “corporate champion” too. It’s easy to get carried away with the former and neglect the latter – so how do we better understand the business we work for in order to develop our UX strategy holistically.A Question or TwoWhat does your company do to earn profits?You make/design products and services and sell them, right?Then why is it that so many UX des...</description>
-      <category>Publicações internacionais</category>
-      <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
-    </item>
-    <item>
       <title>[UX Planet] RIGHT Way to Create a New Skill for Claude Code</title>
       <link>https://uxplanet.org/right-way-to-create-a-new-skill-for-claude-code-0bbd93e40082?source=rss----819cc2aaeee0---4</link>
       <guid isPermaLink="true">https://uxplanet.org/right-way-to-create-a-new-skill-for-claude-code-0bbd93e40082?source=rss----819cc2aaeee0---4</guid>
@@ -1165,15 +1201,6 @@ Two Key Reasons...</description>
 &lt;p&gt;# Comments: 327&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
-    </item>
-    <item>
-      <title>[IxDF — UX Daily] Google UX Design vs IxDF Membership: Which UX Certification Is Right For You?</title>
-      <link>https://ixdf.org/literature/article/google-ux-design-vs-ixdf-membership-which-ux-certification-is-right-for-you</link>
-      <guid isPermaLink="true">https://ixdf.org/literature/article/google-ux-design-vs-ixdf-membership-which-ux-certification-is-right-for-you</guid>
-      <pubDate>Wed, 25 Nov 2026 00:30:00 GMT</pubDate>
-      <description>You’ve decided to take a step towards a new, exciting career in UX design—congratulations! We know that starting along this journey can be difficult; where do you begin? Well, we can help you there! Let’s take a look at the two most popular options for an online UX design education: 1) The Google UX Design Professional Certificate and 2) UX Design courses by and membership with the IxDF. By the end of this piece, you will have a clearer picture of which education offering will suit your requirements best.We’re going to compare the Google UX Design Professional Certificate (hereafter referred to as the Google Certificate) and an IxDF membership to see what’s similar and what’s different so yo...</description>
-      <category>Publicações internacionais</category>
-      <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
     </item>
     <item>
       <title>[Hacker News — UX (50+ pontos)] GPT-6 models demonstrate intrinsic protein-design capabilities</title>
@@ -1206,15 +1233,6 @@ Two Key Reasons...</description>
       <source url="https://brasil.uxdesign.cc/feed">UX Collective 🇧🇷 (artigos)</source>
     </item>
     <item>
-      <title>[IxDF — UX Daily] Bartle’s Player Types for Gamification</title>
-      <link>https://ixdf.org/literature/article/bartle-s-player-types-for-gamification</link>
-      <guid isPermaLink="true">https://ixdf.org/literature/article/bartle-s-player-types-for-gamification</guid>
-      <pubDate>Tue, 24 Nov 2026 13:00:00 GMT</pubDate>
-      <description>Gamification is not the same as game design, because it adds game-like elements to non-gaming environments. However, there is some overlap between game design and gamification design, and one area in which this is the case is with player types. The better you understand your players, the better you can cater to their needs.The Psychology of the PlayerWhen you’re using gamification in the enterprise world, it’s a good idea to understand how your players like to approach playing games. Good news - there is a simple measure designed by Richard Bartle, the Bartle Test of Psychology, which breaks up the way people play games into four simple categories. These categories are the Achiever, the Expl...</description>
-      <category>Publicações internacionais</category>
-      <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
-    </item>
-    <item>
       <title>[Figma Blog] The Figma agent is now available in FigJam and Slides</title>
       <link>https://www.figma.com/blog/introducing-figma-agent-in-figjam-and-slides/</link>
       <guid isPermaLink="true">https://www.figma.com/blog/introducing-figma-agent-in-figjam-and-slides/</guid>
@@ -1231,24 +1249,6 @@ Two Key Reasons...</description>
       <description>A evolução dos esportes eletrônicos transformou a forma como dados de desempenho e eventos de partidas são consumidos. Diferente dos esportes tradicionais, onde as atualizações pontuais atendem às necessidades de&amp;#8230;</description>
       <category>Brasil</category>
       <source url="https://www.designculture.com.br/feed">Design Culture</source>
-    </item>
-    <item>
-      <title>[IxDF — UX Daily] Top 6 Tips to Make Your UX Portfolio Stand Out</title>
-      <link>https://ixdf.org/literature/article/top-6-tips-to-make-your-ux-portfolio-stand-out</link>
-      <guid isPermaLink="true">https://ixdf.org/literature/article/top-6-tips-to-make-your-ux-portfolio-stand-out</guid>
-      <pubDate>Mon, 23 Nov 2026 13:00:00 GMT</pubDate>
-      <description>Whether you’re a UX designer looking for your first UX job or a seasoned designer looking to further your career, your UX portfolio is arguably one of the most important projects you’ll work on. Your portfolio is the first touchpoint you have with the recruiters; it’s your chance to make an impactful first impression, spark their curiosity and get an invitation for an interview.Your portfolio is much more than a visual showcase of your skills; recruiters will review your portfolio expecting a glimpse of yourself. They’ll look for what you can do and how you do it. Put yourself in the shoes of a hiring manager. They’re looking for someone who’ll be a good fit for the team even if they need to...</description>
-      <category>Publicações internacionais</category>
-      <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
-    </item>
-    <item>
-      <title>[IxDF — UX Daily] User Experience and Customer Experience - What’s the Difference?</title>
-      <link>https://ixdf.org/literature/article/user-experience-and-customer-experience-what-s-the-difference</link>
-      <guid isPermaLink="true">https://ixdf.org/literature/article/user-experience-and-customer-experience-what-s-the-difference</guid>
-      <pubDate>Mon, 23 Nov 2026 11:00:00 GMT</pubDate>
-      <description>At first glance the two terms appear to be identical don’t they? Our users are our customers and thus they’re the same thing. Except, of course, they’re not. So what’s the difference?What is User Experience (UX)?Author/Copyright holder: A-dit-ya. Copyright terms and licence: CC BY 2.0The user experience is product (or service) specific. It is the experience that a user (or customer) has when they interact with that product. We can measure the results of the user experience to some extent too. We can look at satisfaction reports, the level of customer care enquiries following an interaction, the time it takes to get something done with our product, etc.What is Customer Experience (CX)?Author/...</description>
-      <category>Publicações internacionais</category>
-      <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
     </item>
     <item>
       <title>[UX Collective 🇧🇷 (artigos)] Ferramenta é mato! Brota em todo lugar</title>
