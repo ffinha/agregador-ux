@@ -5,7 +5,25 @@
     <link>https://ffinha.github.io/agregador-ux/feed.xml</link>
     <description>Feed agregado de publicações e fóruns de UI/UX (Brasil e internacional).</description>
     <language>pt-br</language>
-    <lastBuildDate>Fri, 18 Dec 2026 16:18:22 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 22:05:06 GMT</lastBuildDate>
+    <item>
+      <title>[UX Collective] DOJ’s ADA Title II web accessibility rule explained</title>
+      <link>https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980?source=rss----138adf9c44c---4</link>
+      <guid isPermaLink="true">https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980?source=rss----138adf9c44c---4</guid>
+      <pubDate>Fri, 18 Dec 2026 20:53:06 GMT</pubDate>
+      <description>&lt;div class="medium-feed-item"&gt;&lt;p class="medium-feed-image"&gt;&lt;a href="https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980?source=rss----138adf9c44c---4"&gt;&lt;img src="https://cdn-images-1.medium.com/max/2600/0*0x5Ukjc62Z-sEvpV" width="5496" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class="medium-feed-snippet"&gt;Deadlines, exceptions, and&amp;#x2026; other exceptions&lt;/p&gt;&lt;p class="medium-feed-link"&gt;&lt;a href="https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980?source=rss----138adf9c44c---4"&gt;Continue reading on UX Collective »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <category>Publicações internacionais</category>
+      <source url="https://uxdesign.cc/feed">UX Collective</source>
+    </item>
+    <item>
+      <title>[Nielsen Norman Group] Top 10 UX Articles of 2026</title>
+      <link>https://www.nngroup.com/articles/top-articles-2026/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication</link>
+      <guid isPermaLink="true">https://www.nngroup.com/articles/top-articles-2026/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication</guid>
+      <pubDate>Fri, 18 Dec 2026 18:00:00 GMT</pubDate>
+      <description>These 10 user-experience articles published in 2026 were the most popular at launch.</description>
+      <category>Publicações internacionais</category>
+      <source url="https://www.nngroup.com/feed/rss/">Nielsen Norman Group</source>
+    </item>
     <item>
       <title>[Codrops] Technology as Emotion: Building the Emotion Agency Website as a Single World</title>
       <link>https://tympanus.net/codrops/2026/12/18/emotion-agency/</link>
@@ -144,8 +162,8 @@
       <pubDate>Thu, 17 Dec 2026 11:25:20 GMT</pubDate>
       <description>&lt;p&gt;Article URL: &lt;a href="https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html"&gt;https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50934184"&gt;https://news.ycombinator.com/item?id=50934184&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 213&lt;/p&gt;
-&lt;p&gt;# Comments: 190&lt;/p&gt;</description>
+&lt;p&gt;Points: 215&lt;/p&gt;
+&lt;p&gt;# Comments: 193&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
@@ -281,14 +299,26 @@
       <source url="https://lobste.rs/t/design.rss">Lobsters — tag design</source>
     </item>
     <item>
+      <title>[Hacker News — UX (50+ pontos)] You have to be disagreeable to use AI well</title>
+      <link>https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/</link>
+      <guid isPermaLink="true">https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/</guid>
+      <pubDate>Wed, 16 Dec 2026 20:28:57 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/"&gt;https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50925606"&gt;https://news.ycombinator.com/item?id=50925606&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 57&lt;/p&gt;
+&lt;p&gt;# Comments: 14&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
       <title>[Hacker News — UX (50+ pontos)] $799-a-month water heater uses two RTX 4090s to heat your shower and run AI</title>
       <link>https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html</link>
       <guid isPermaLink="true">https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html</guid>
       <pubDate>Wed, 16 Dec 2026 16:24:50 GMT</pubDate>
       <description>&lt;p&gt;Article URL: &lt;a href="https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html"&gt;https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50921838"&gt;https://news.ycombinator.com/item?id=50921838&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 221&lt;/p&gt;
-&lt;p&gt;# Comments: 228&lt;/p&gt;</description>
+&lt;p&gt;Points: 222&lt;/p&gt;
+&lt;p&gt;# Comments: 230&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
@@ -580,15 +610,6 @@
       <source url="https://uxdesign.cc/feed">UX Collective</source>
     </item>
     <item>
-      <title>[UX Collective] Designing with AI: what I learned at Design Matters Tokyo 2026</title>
-      <link>https://uxdesign.cc/designing-with-ai-what-i-learned-at-design-matters-tokyo-2026-c721e05e0398?source=rss----138adf9c44c---4</link>
-      <guid isPermaLink="true">https://uxdesign.cc/designing-with-ai-what-i-learned-at-design-matters-tokyo-2026-c721e05e0398?source=rss----138adf9c44c---4</guid>
-      <pubDate>Mon, 14 Dec 2026 21:16:06 GMT</pubDate>
-      <description>&lt;div class="medium-feed-item"&gt;&lt;p class="medium-feed-image"&gt;&lt;a href="https://uxdesign.cc/designing-with-ai-what-i-learned-at-design-matters-tokyo-2026-c721e05e0398?source=rss----138adf9c44c---4"&gt;&lt;img src="https://cdn-images-1.medium.com/max/1233/1*FGiSQx-wgXSOemg6lL3EUA.jpeg" width="1233" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class="medium-feed-snippet"&gt;I went to Tokyo&amp;#x2019;s international design conference. Almost every talk came back to AI.&lt;/p&gt;&lt;p class="medium-feed-link"&gt;&lt;a href="https://uxdesign.cc/designing-with-ai-what-i-learned-at-design-matters-tokyo-2026-c721e05e0398?source=rss----138adf9c44c---4"&gt;Continue reading on UX Collective »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <category>Publicações internacionais</category>
-      <source url="https://uxdesign.cc/feed">UX Collective</source>
-    </item>
-    <item>
       <title>[Figma Blog] Workflow lab: From existing code to editable designs with MCP</title>
       <link>https://www.figma.com/blog/workflow-lab-mcp/</link>
       <guid isPermaLink="true">https://www.figma.com/blog/workflow-lab-mcp/</guid>
@@ -606,6 +627,18 @@
 &lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50892901"&gt;https://news.ycombinator.com/item?id=50892901&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Points: 56&lt;/p&gt;
 &lt;p&gt;# Comments: 40&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] Recalculating How We Use WebAssembly</title>
+      <link>https://sarah.dev/blog/recalculating-how-we-use-webassembly/</link>
+      <guid isPermaLink="true">https://sarah.dev/blog/recalculating-how-we-use-webassembly/</guid>
+      <pubDate>Mon, 14 Dec 2026 15:39:14 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://sarah.dev/blog/recalculating-how-we-use-webassembly/"&gt;https://sarah.dev/blog/recalculating-how-we-use-webassembly/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50891531"&gt;https://news.ycombinator.com/item?id=50891531&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 127&lt;/p&gt;
+&lt;p&gt;# Comments: 63&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
@@ -714,6 +747,18 @@
       <description>Congratulations! You have finished the longest chapter in the book, which describes the full hierarchy of design pattern layers from simple components up to the master diagrams of UX Architecture alternatives.    As noted in the book, the multi-level pattern framework is best taught from the bottom up but on a new design project typically is practiced from the top down. We’ll take the top-down approach in our outline for how to proceed.    Project Brief   Review the full project brief for MatchDog again—always keep it in focus.    You will have to draw your own conclusions from the examples in the visualization chapter with regard to your MatchDog design pattern selection. The book scaffolds...</description>
       <category>Publicações internacionais</category>
       <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] I found re-used images in Alzheimer's papers</title>
+      <link>https://science.caseyhandmer.com/alzheimers/</link>
+      <guid isPermaLink="true">https://science.caseyhandmer.com/alzheimers/</guid>
+      <pubDate>Sat, 12 Dec 2026 21:44:48 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://science.caseyhandmer.com/alzheimers/"&gt;https://science.caseyhandmer.com/alzheimers/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50870018"&gt;https://news.ycombinator.com/item?id=50870018&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 774&lt;/p&gt;
+&lt;p&gt;# Comments: 331&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
     <item>
       <title>[IxDF — UX Daily] Rule of Thirds: The Definitive Guide &amp; Examples</title>
@@ -1247,18 +1292,6 @@ Improved response rates slightly, but mostly attracted users looking for quick p
       <source url="https://ux.stackexchange.com/feeds">UX Stack Exchange</source>
     </item>
     <item>
-      <title>[Hacker News — UX (50+ pontos)] New York court bars Kalshi from offering sports bets to users under 21</title>
-      <link>https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/</link>
-      <guid isPermaLink="true">https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/</guid>
-      <pubDate>Sun, 06 Dec 2026 04:38:39 GMT</pubDate>
-      <description>&lt;p&gt;Article URL: &lt;a href="https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/"&gt;https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50781026"&gt;https://news.ycombinator.com/item?id=50781026&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 71&lt;/p&gt;
-&lt;p&gt;# Comments: 13&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
-    </item>
-    <item>
       <title>[IxDF — UX Daily] The Role of Micro-interactions in Modern UX</title>
       <link>https://ixdf.org/literature/article/micro-interactions-ux</link>
       <guid isPermaLink="true">https://ixdf.org/literature/article/micro-interactions-ux</guid>
@@ -1266,24 +1299,6 @@ Improved response rates slightly, but mostly attracted users looking for quick p
       <description>Micro-interactions are small but crucial elements that enhance user experience (UX). They offer intuitive cues and turn routine tasks into enjoyable moments. Learn about their significance in modern UX design through examples and best practices. Understand how these subtle interactions contribute to more engaging and intuitive digital environments.When you want to create a delightful user experience, the emphasis lies mainly on information architecture, seamless navigation and engaging content. These aspects form the backbone of any digital product. They ensure users find what they need without hassle. What’s more, they help users connect with the content on a deeper level.Even so, the essen...</description>
       <category>Publicações internacionais</category>
       <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
-    </item>
-    <item>
-      <title>[Nielsen Norman Group] Design Systems 101</title>
-      <link>https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication</link>
-      <guid isPermaLink="true">https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication</guid>
-      <pubDate>Fri, 04 Dec 2026 18:00:00 GMT</pubDate>
-      <description>A design system is a set of standards for managing design at scale, reducing redundancy and creating a shared language and visual consistency across channels.</description>
-      <category>Publicações internacionais</category>
-      <source url="https://www.nngroup.com/feed/rss/">Nielsen Norman Group</source>
-    </item>
-    <item>
-      <title>[Nielsen Norman Group] UX Research Cheat Sheet</title>
-      <link>https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication</link>
-      <guid isPermaLink="true">https://www.nngroup.com/articles/ux-research-cheat-sheet/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication</guid>
-      <pubDate>Fri, 04 Dec 2026 18:00:00 GMT</pubDate>
-      <description>Use this cheat sheet to choose UX research methods and activities for each stage of product development: Discover, Explore, Test, and Listen.</description>
-      <category>Publicações internacionais</category>
-      <source url="https://www.nngroup.com/feed/rss/">Nielsen Norman Group</source>
     </item>
   </channel>
 </rss>
