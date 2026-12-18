@@ -5,7 +5,84 @@
     <link>https://ffinha.github.io/agregador-ux/feed.xml</link>
     <description>Feed agregado de publicações e fóruns de UI/UX (Brasil e internacional).</description>
     <language>pt-br</language>
-    <lastBuildDate>Fri, 18 Dec 2026 01:34:45 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 16:18:22 GMT</lastBuildDate>
+    <item>
+      <title>[Codrops] Technology as Emotion: Building the Emotion Agency Website as a Single World</title>
+      <link>https://tympanus.net/codrops/2026/12/18/emotion-agency/</link>
+      <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/18/emotion-agency/</guid>
+      <pubDate>Fri, 18 Dec 2026 14:03:05 GMT</pubDate>
+      <description>Turning a studio website into a single WebGL world, where every page is a place you travel to.</description>
+      <category>Publicações internacionais</category>
+      <source url="https://tympanus.net/codrops/feed/">Codrops</source>
+    </item>
+    <item>
+      <title>[Figma Blog] Jeetu Patel’s 10 rules for building AI products at scale</title>
+      <link>https://www.figma.com/blog/jeetu-patels-10-rules/</link>
+      <guid isPermaLink="true">https://www.figma.com/blog/jeetu-patels-10-rules/</guid>
+      <pubDate>Fri, 18 Dec 2026 14:00:00 GMT</pubDate>
+      <description>Cisco’s President and Chief Product Officer shares his approach to sweating the details, giving designers a seat at the table, and building products people can’t help talking about.</description>
+      <category>Publicações internacionais</category>
+      <source url="https://www.figma.com/blog/feed/atom.xml">Figma Blog</source>
+    </item>
+    <item>
+      <title>[UX Planet] OpenAI Skydive: The Good, the Bad, and the Ugly</title>
+      <link>https://uxplanet.org/openai-skydive-the-good-the-bad-and-the-ugly-f014d24a1637?source=rss----819cc2aaeee0---4</link>
+      <guid isPermaLink="true">https://uxplanet.org/openai-skydive-the-good-the-bad-and-the-ugly-f014d24a1637?source=rss----819cc2aaeee0---4</guid>
+      <pubDate>Fri, 18 Dec 2026 13:29:24 GMT</pubDate>
+      <description>&lt;div class="medium-feed-item"&gt;&lt;p class="medium-feed-image"&gt;&lt;a href="https://uxplanet.org/openai-skydive-the-good-the-bad-and-the-ugly-f014d24a1637?source=rss----819cc2aaeee0---4"&gt;&lt;img src="https://cdn-images-1.medium.com/max/2566/1*8SNJISYUZsnBMVpiN326mA.png" width="2566" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class="medium-feed-snippet"&gt;On December 14, OpenAI introduced Skydive, an AI agent in the ChatGPT desktop app for Mac that can control your computer and complete&amp;#x2026;&lt;/p&gt;&lt;p class="medium-feed-link"&gt;&lt;a href="https://uxplanet.org/openai-skydive-the-good-the-bad-and-the-ugly-f014d24a1637?source=rss----819cc2aaeee0---4"&gt;Continue reading on UX Planet »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
+      <category>Publicações internacionais</category>
+      <source url="https://uxplanet.org/feed">UX Planet</source>
+    </item>
+    <item>
+      <title>[Sidebar (curadoria diária)] How to lose a streak of loyal users</title>
+      <link>https://uxdesign.cc/how-to-lose-a-streak-of-loyal-users-13c01c2a93e9</link>
+      <guid isPermaLink="true">https://uxdesign.cc/how-to-lose-a-streak-of-loyal-users-13c01c2a93e9</guid>
+      <pubDate>Fri, 18 Dec 2026 08:36:26 GMT</pubDate>
+      <description>&lt;p&gt;What Duolingo reveals about the seductive promise of doing more with AI.&lt;/p&gt;
+&lt;br /&gt;&lt;br /&gt;</description>
+      <category>Publicações internacionais</category>
+      <source url="https://sidebar.io/feed.xml">Sidebar (curadoria diária)</source>
+    </item>
+    <item>
+      <title>[Sidebar (curadoria diária)] 26 lists that explain 2026</title>
+      <link>https://www.nytimes.com/interactive/2026/12/17/opinion/list-of-lists.html?unlocked_article_code=1.YlE.NtPm.QfmLUZ4Uu_BK&amp;smid=url-share</link>
+      <guid isPermaLink="true">https://www.nytimes.com/interactive/2026/12/17/opinion/list-of-lists.html?unlocked_article_code=1.YlE.NtPm.QfmLUZ4Uu_BK&amp;smid=url-share</guid>
+      <pubDate>Fri, 18 Dec 2026 08:35:45 GMT</pubDate>
+      <description>&lt;p&gt;NYTimes has gathered columnists, contributors and friends to give them their own takes on the year in list form.&lt;/p&gt;
+&lt;br /&gt;&lt;br /&gt;</description>
+      <category>Publicações internacionais</category>
+      <source url="https://sidebar.io/feed.xml">Sidebar (curadoria diária)</source>
+    </item>
+    <item>
+      <title>[Sidebar (curadoria diária)] Yesterpedia</title>
+      <link>https://yesterpedia.puntofisso.net/</link>
+      <guid isPermaLink="true">https://yesterpedia.puntofisso.net/</guid>
+      <pubDate>Fri, 18 Dec 2026 08:34:30 GMT</pubDate>
+      <description>&lt;p&gt;A daily puzzle: what were yesterday’s most-read articles on English Wikipedia? Pick the top five, in order.&lt;/p&gt;
+&lt;br /&gt;&lt;br /&gt;</description>
+      <category>Publicações internacionais</category>
+      <source url="https://sidebar.io/feed.xml">Sidebar (curadoria diária)</source>
+    </item>
+    <item>
+      <title>[Sidebar (curadoria diária)] Nospeaker</title>
+      <link>https://github.com/os6/nospeaker</link>
+      <guid isPermaLink="true">https://github.com/os6/nospeaker</guid>
+      <pubDate>Fri, 18 Dec 2026 08:31:18 GMT</pubDate>
+      <description>&lt;p&gt;Make your macbook’s trackpad talk using its haptic motor.&lt;/p&gt;
+&lt;br /&gt;&lt;br /&gt;</description>
+      <category>Publicações internacionais</category>
+      <source url="https://sidebar.io/feed.xml">Sidebar (curadoria diária)</source>
+    </item>
+    <item>
+      <title>[Sidebar (curadoria diária)] Does accessibility reduce the cost of AI?</title>
+      <link>https://karlgroves.com/does-accessibility-reduce-the-cost-of-ai/</link>
+      <guid isPermaLink="true">https://karlgroves.com/does-accessibility-reduce-the-cost-of-ai/</guid>
+      <pubDate>Fri, 18 Dec 2026 08:30:08 GMT</pubDate>
+      <description>&lt;p&gt;Accessibility as a cost saving for AI sounds like a win. The numbers behind the claim tell a shakier story.&lt;/p&gt;
+&lt;br /&gt;&lt;br /&gt;</description>
+      <category>Publicações internacionais</category>
+      <source url="https://sidebar.io/feed.xml">Sidebar (curadoria diária)</source>
+    </item>
     <item>
       <title>[UX Collective] The “jigglenomics” of GTA VI</title>
       <link>https://uxdesign.cc/the-jigglenomics-of-gta-vi-9a09623f65a4?source=rss----138adf9c44c---4</link>
@@ -67,8 +144,8 @@
       <pubDate>Thu, 17 Dec 2026 11:25:20 GMT</pubDate>
       <description>&lt;p&gt;Article URL: &lt;a href="https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html"&gt;https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50934184"&gt;https://news.ycombinator.com/item?id=50934184&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 197&lt;/p&gt;
-&lt;p&gt;# Comments: 173&lt;/p&gt;</description>
+&lt;p&gt;Points: 213&lt;/p&gt;
+&lt;p&gt;# Comments: 190&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
@@ -204,26 +281,14 @@
       <source url="https://lobste.rs/t/design.rss">Lobsters — tag design</source>
     </item>
     <item>
-      <title>[Hacker News — UX (50+ pontos)] You have to be disagreeable to use AI well</title>
-      <link>https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/</link>
-      <guid isPermaLink="true">https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/</guid>
-      <pubDate>Wed, 16 Dec 2026 20:28:57 GMT</pubDate>
-      <description>&lt;p&gt;Article URL: &lt;a href="https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/"&gt;https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50925606"&gt;https://news.ycombinator.com/item?id=50925606&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 53&lt;/p&gt;
-&lt;p&gt;# Comments: 13&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
-    </item>
-    <item>
       <title>[Hacker News — UX (50+ pontos)] $799-a-month water heater uses two RTX 4090s to heat your shower and run AI</title>
       <link>https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html</link>
       <guid isPermaLink="true">https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html</guid>
       <pubDate>Wed, 16 Dec 2026 16:24:50 GMT</pubDate>
       <description>&lt;p&gt;Article URL: &lt;a href="https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html"&gt;https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50921838"&gt;https://news.ycombinator.com/item?id=50921838&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 219&lt;/p&gt;
-&lt;p&gt;# Comments: 226&lt;/p&gt;</description>
+&lt;p&gt;Points: 221&lt;/p&gt;
+&lt;p&gt;# Comments: 228&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
@@ -320,8 +385,8 @@
       <pubDate>Wed, 16 Dec 2026 00:26:59 GMT</pubDate>
       <description>&lt;p&gt;Article URL: &lt;a href="https://www.youtube.com/watch?v=1Lka-hNXP74"&gt;https://www.youtube.com/watch?v=1Lka-hNXP74&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50912948"&gt;https://news.ycombinator.com/item?id=50912948&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 1024&lt;/p&gt;
-&lt;p&gt;# Comments: 336&lt;/p&gt;</description>
+&lt;p&gt;Points: 1027&lt;/p&gt;
+&lt;p&gt;# Comments: 337&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
@@ -370,6 +435,18 @@
       <description>From remembering your preferences across chats to acting on feedback in comments, our latest updates make the Figma agent a better collaborator on the canvas.</description>
       <category>Publicações internacionais</category>
       <source url="https://www.figma.com/blog/feed/atom.xml">Figma Blog</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] Disrupting Claude's use in a deceptive recruitment operation for Russia's war</title>
+      <link>https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia</link>
+      <guid isPermaLink="true">https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia</guid>
+      <pubDate>Tue, 15 Dec 2026 17:29:55 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"&gt;https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50907830"&gt;https://news.ycombinator.com/item?id=50907830&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 50&lt;/p&gt;
+&lt;p&gt;# Comments: 9&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
     <item>
       <title>[Figma Blog] How we brought code to the Figma platform</title>
@@ -533,18 +610,6 @@
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
     <item>
-      <title>[Hacker News — UX (50+ pontos)] Recalculating How We Use WebAssembly</title>
-      <link>https://sarah.dev/blog/recalculating-how-we-use-webassembly/</link>
-      <guid isPermaLink="true">https://sarah.dev/blog/recalculating-how-we-use-webassembly/</guid>
-      <pubDate>Mon, 14 Dec 2026 15:39:14 GMT</pubDate>
-      <description>&lt;p&gt;Article URL: &lt;a href="https://sarah.dev/blog/recalculating-how-we-use-webassembly/"&gt;https://sarah.dev/blog/recalculating-how-we-use-webassembly/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50891531"&gt;https://news.ycombinator.com/item?id=50891531&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 127&lt;/p&gt;
-&lt;p&gt;# Comments: 63&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
-    </item>
-    <item>
       <title>[UX Planet] Claude Projects 2.0</title>
       <link>https://uxplanet.org/claude-projects-2-0-0c174d5445c5?source=rss----819cc2aaeee0---4</link>
       <guid isPermaLink="true">https://uxplanet.org/claude-projects-2-0-0c174d5445c5?source=rss----819cc2aaeee0---4</guid>
@@ -581,8 +646,8 @@
       <pubDate>Mon, 14 Dec 2026 13:59:18 GMT</pubDate>
       <description>&lt;p&gt;Article URL: &lt;a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214"&gt;https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50890044"&gt;https://news.ycombinator.com/item?id=50890044&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 192&lt;/p&gt;
-&lt;p&gt;# Comments: 80&lt;/p&gt;</description>
+&lt;p&gt;Points: 193&lt;/p&gt;
+&lt;p&gt;# Comments: 81&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
@@ -594,6 +659,15 @@
       <description>&lt;div class="medium-feed-item"&gt;&lt;p class="medium-feed-image"&gt;&lt;a href="https://uxplanet.org/i-tested-gpt-6-3-astra-95e4cfbe9d40?source=rss----819cc2aaeee0---4"&gt;&lt;img src="https://cdn-images-1.medium.com/max/1813/1*hD6IBZXwA_MA5Cd-dTFKew.png" width="1813" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class="medium-feed-snippet"&gt;Everything you need to know about the latest AI model from OpenAI&lt;/p&gt;&lt;p class="medium-feed-link"&gt;&lt;a href="https://uxplanet.org/i-tested-gpt-6-3-astra-95e4cfbe9d40?source=rss----819cc2aaeee0---4"&gt;Continue reading on UX Planet »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
       <category>Publicações internacionais</category>
       <source url="https://uxplanet.org/feed">UX Planet</source>
+    </item>
+    <item>
+      <title>[Design Culture] Como Designers e Estúdios Podem Cobrar Projetos, Fees Mensais e Clientes no Exterior com a Whop</title>
+      <link>https://designculture.com.br/como-designers-e-estudios-podem-cobrar-projetos-fees-mensais-e-clientes-no-exterior-com-a-whop/</link>
+      <guid isPermaLink="true">https://designculture.com.br/como-designers-e-estudios-podem-cobrar-projetos-fees-mensais-e-clientes-no-exterior-com-a-whop/</guid>
+      <pubDate>Mon, 14 Dec 2026 10:55:51 GMT</pubDate>
+      <description>A Whop é uma plataforma de negócios para receber pagamentos e enviar pagamentos. Na rotina de um designer freelancer ou de um estúdio pequeno, ela entra na hora de cobrar&amp;#8230;</description>
+      <category>Brasil</category>
+      <source url="https://www.designculture.com.br/feed">Design Culture</source>
     </item>
     <item>
       <title>[UX Collective 🇧🇷 (artigos)] O que o DESIGN.md muda num agente de código</title>
@@ -612,46 +686,6 @@
       <description>&lt;h4&gt;Curadoria semanal para designers — que pensam e criam.&lt;/h4&gt;&lt;figure&gt;&lt;a href="https://brasil.uxdesign.cc/estuda-mais-um-pouco-faz-bem-pra-ti-88f36469c746"&gt;&lt;img alt="" src="https://cdn-images-1.medium.com/max/688/0*7IL87uxBFzkofJ9f.png" /&gt;&lt;/a&gt;&lt;/figure&gt;&lt;p&gt;“Escrevo este texto a partir de uma inquietação: o que acontece com uma profissão quando a ferramenta que a definia passa a ser só o meio?”&lt;/p&gt;&lt;p&gt;&lt;a href="https://brasil.uxdesign.cc/estuda-mais-um-pouco-faz-bem-pra-ti-88f36469c746"&gt;&lt;strong&gt;“Estuda mais um pouco, faz bem pra ti”&lt;/strong&gt;&lt;/a&gt; — &lt;a href="https://medium.com/u/84c14edd92da"&gt;&lt;em&gt;Jaíne Cintra&lt;/em&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;­&lt;/p&gt;&lt;figure&gt;&lt;a href="https://dub.sh/LFp1hkE"&gt;&lt;img alt="" src="https://cdn-images-1.medium.com/max/1024/0*MHkEDtJ1XIVq2Sei.gif" /&gt;&lt;/a&gt;&lt;/figure&gt;&lt;p&gt;&lt;a href="https://dub.sh/LFp1hkE"&gt;&lt;strong&gt;Turmas de 2027 com 20% OFF&lt;/strong&gt;&lt;/a&gt;&lt;strong&gt;&lt;br /&gt;&lt;/strong&gt;Crie experiências únicas que conectam pessoas com seus objetivos e com marcas. Design Visual de Produtos Digitais, Projetando Sistemas de Design, Criando Interfaces Acessíveis, Conceituando Interfaces e mais, com 20% OFF. Confira a &lt;a href="https://dub.sh/LFp1hkE"&gt;agenda completa&lt;/a&gt; e aproveite a promoção especial de fim de ano. *Desconto não cumulativo, válido até 31/12/2026.&lt;/p&gt;&lt;p&gt;­&lt;/p&gt;&lt;h3&gt;Seleção&lt;/h3&gt;&lt;blockquote&gt;&lt;a href="https://brasil.uxdesign.cc/encontros-e-desencontros-com-o-livro-designing-ai-interfaces-b9524670a14a"&gt;&lt;strong&gt;&lt;em&gt;Encontros e desencontros com o livro Designing AI Interfaces&lt;/em&gt;&lt;/strong&gt;&lt;/a&gt;&lt;em&gt; — &lt;/em&gt;&lt;a href="https://medium.com/u/d56f90054a6e"&gt;Roc de Castro&lt;/a&gt;&lt;em&gt;&lt;br /&gt;Um livro escrito em Nova York e uma pesquisa independente feita em São Paulo chegam a destinos próximos por caminhos diferentes.&lt;/em&gt;&lt;/blockquote&gt;&lt;blockquote&gt;&lt;em&gt;­&lt;/em&gt;&lt;/blockquote&gt;&lt;blockquote&gt;&lt;a href="https://brasil.uxdesign.cc/o-problema-do-linkedin-com-jovens-%C3%A9-de-design-2f0519c96796"&gt;&lt;strong&gt;&lt;em&gt;O problema do LinkedIn com jovens é de design&lt;/em&gt;&lt;/strong&gt;&lt;/a&gt;&lt;em&gt; — &lt;/em&gt;&lt;a href="https://medium.com/u/07ab0aa24722"&gt;Julia Bassotto&lt;/a&gt;&lt;em&gt;&lt;br /&gt;Por que quem está começando a carreira se sente fora do lugar no LinkedIn.&lt;/em&gt;&lt;/blockquote&gt;&lt;blockquote&gt;&lt;em&gt;­&lt;/em&gt;&lt;/blockquote&gt;&lt;blockquote&gt;&lt;a href="https://brasil.uxdesign.cc/quando-tudo-parece-automatiz%C3%A1vel-0c11a1b24420"&gt;&lt;strong&gt;&lt;em&gt;Quando tudo parece automatizável&lt;/em&gt;&lt;/strong&gt;&lt;/a&gt;&lt;em&gt; — &lt;/em&gt;&lt;a href="https://medium.com/u/bf83d442a21"&gt;Cassio Prates&lt;/a&gt;&lt;em&gt;&lt;br /&gt;Identidade, taste e responsabilidade na era da IA.&lt;/em&gt;&lt;/blockquote&gt;&lt;p&gt;­&lt;/p&gt;&lt;p&gt;&lt;em&gt;O UX Collective é uma publicação de design independente que eleva vozes de design não ouvidas e ajuda designers a pensarem de forma mais crítica sobre seu trabalho.&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;em&gt;­&lt;/em&gt;&lt;a href="https://brasiluxdesign.substack.com/subscribe"&gt;&lt;em&gt;Assine agora&lt;/em&gt;&lt;/a&gt;&lt;em&gt; ­ →&lt;/em&gt;&lt;/p&gt;&lt;p&gt;­&lt;/p&gt;&lt;figure&gt;&lt;a href="https://uxdesign.cc/design-meet-the-lawyers-e4884ae1619b"&gt;&lt;img alt="" src="https://cdn-images-1.medium.com/max/1024/0*sHzaFEKYSViLGL9e.png" /&gt;&lt;/a&gt;&lt;/figure&gt;&lt;p&gt;&lt;a href="https://uxdesign.cc/design-meet-the-lawyers-e4884ae1619b"&gt;&lt;strong&gt;Design, conheça os advogados&lt;/strong&gt;&lt;/a&gt; — &lt;a href="https://medium.com/u/811a71ad6a5b"&gt;&lt;em&gt;Patrizia Bertini&lt;/em&gt;&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;Pérolas&lt;/h3&gt;&lt;blockquote&gt;&lt;a href="https://uxdesign.cc/dont-make-me-read-a6821e418bb1?sk=v2%2Fb18ea858-1878-4a0c-bb33-56e9b54914a7"&gt;&lt;strong&gt;&lt;em&gt;Não me faça ler&lt;/em&gt;&lt;/strong&gt;&lt;/a&gt;&lt;em&gt; — &lt;/em&gt;&lt;a href="https://medium.com/u/b95d4ccb538e"&gt;Rita Kind-Envy&lt;/a&gt;&lt;em&gt;&lt;br /&gt;Descobertas recentes sobre como as pessoas (não) leem na internet podem te ajudar a criar seu próximo grande projeto.&lt;/em&gt;&lt;/blockquote&gt;&lt;blockquote&gt;&lt;em&gt;­&lt;/em&gt;&lt;/blockquote&gt;&lt;blockquote&gt;&lt;a href="https://jan.miksovsky.com/posts/2026/11-23-observing-users?utm_source=ux-collective-brasil&amp;amp;utm_medium=newsletter"&gt;&lt;strong&gt;&lt;em&gt;Observar usuários é como se faz produtos melhores&lt;/em&gt;&lt;/strong&gt;&lt;/a&gt;&lt;em&gt; — &lt;/em&gt;&lt;a href="https://jan.miksovsky.com?utm_source=ux-collective-brasil&amp;amp;utm_medium=newsletter["&gt;Jan Miksovsky&lt;/a&gt;&lt;em&gt;&lt;br /&gt;“Talvez a pessoa estúpida não seja aquela do outro lado do espelho unidirecional.”&lt;/em&gt;&lt;/blockquote&gt;&lt;blockquote&gt;&lt;em&gt;­&lt;/em&gt;&lt;/blockquote&gt;&lt;blockquote&gt;&lt;a href="https://openrouter.ai/state-of-ai/2026?utm_source=ux-collective-brasil&amp;amp;utm_medium=newsletter"&gt;&lt;strong&gt;&lt;em&gt;State of AI, 2026&lt;/em&gt;&lt;/strong&gt;&lt;/a&gt;&lt;em&gt; — &lt;/em&gt;&lt;a href="https://x.com/PeterJ_Walker?utm_source=ux-collective-brasil&amp;amp;utm_medium=newsletter"&gt;Peter Walker&lt;/a&gt;&lt;em&gt;&lt;br /&gt;Relatório da OpenRouter sobre o que 3.1 quatrilhões de tokens revelam sobre como o mundo usou a IA este ano.&lt;/em&gt;&lt;/blockquote&gt;&lt;p&gt;­&lt;/p&gt;&lt;figure&gt;&lt;a href="https://uxdesign.cc/design-meet-the-lawyers-e4884ae1619b"&gt;&lt;img alt="" src="https://cdn-images-1.medium.com/max/1024/0*udl00eMKmVKZKGNC.png" /&gt;&lt;/a&gt;&lt;/figure&gt;&lt;p&gt;&lt;a href="https://uxdesign.cc/everybody-is-a-sh-t-designer-why-design-is-being-overlooked-f3cdee2e279b"&gt;&lt;strong&gt;Todo mundo é um designer m****: por que o design está sendo negligenciado&lt;/strong&gt;&lt;/a&gt; — &lt;a href="https://medium.com/u/2bfc0638905f"&gt;&lt;em&gt;Rob Gill&lt;/em&gt;&lt;/a&gt;&lt;/p&gt;&lt;p&gt;­&lt;/p&gt;&lt;h3&gt;Recursos&lt;/h3&gt;&lt;blockquote&gt;&lt;a href="https://boringweb.gallery?utm_source=ux-collective-brasil&amp;amp;utm_medium=newsletter"&gt;&lt;strong&gt;&lt;em&gt;BoringWeb&lt;/em&gt;&lt;/strong&gt;&lt;/a&gt;&lt;strong&gt;&lt;em&gt;.&lt;/em&gt;&lt;/strong&gt;&lt;em&gt; Referências e inspirações de produtos, serviços e branding.&lt;/em&gt;&lt;/blockquote&gt;&lt;blockquote&gt;&lt;a href="https://www.mixfont.com/experiments/slop-sans?utm_source=ux-collective-brasil&amp;amp;utm_medium=newsletter"&gt;&lt;strong&gt;&lt;em&gt;Slop Sans&lt;/em&gt;&lt;/strong&gt;&lt;/a&gt;&lt;strong&gt;&lt;em&gt;.&lt;/em&gt;&lt;/strong&gt;&lt;em&gt; Fizeram. Fizeram a fonte oficial de IA.&lt;/em&gt;&lt;/blockquote&gt;&lt;blockquote&gt;&lt;a href="https://buildwithtaste.com?utm_source=ux-collective-brasil&amp;amp;utm_medium=newsletter"&gt;&lt;strong&gt;&lt;em&gt;Taste&lt;/em&gt;&lt;/strong&gt;&lt;/a&gt;&lt;strong&gt;&lt;em&gt;.&lt;/em&gt;&lt;/strong&gt;&lt;em&gt; Inspirações — mas acessíveis para seus agentes de IA.&lt;/em&gt;&lt;/blockquote&gt;&lt;p&gt;­&lt;/p&gt;&lt;h3&gt;Apoie&lt;/h3&gt;&lt;p&gt;&lt;a href="https://brasil.uxdesign.cc/como-publicar-no-ux-collective-6ff77551a60f"&gt;Escreva um artigo&lt;/a&gt; (você pode aparecer aqui) ou &lt;a href="https://uxdesigncc.medium.com/patrocine-o-ux-collective-23004ca0fb99"&gt;patrocine&lt;/a&gt; uma edição.&lt;/p&gt;&lt;img alt="" height="1" src="https://medium.com/_/stat?event=post.clientViewed&amp;amp;referrerSource=full_rss&amp;amp;postId=b6dcddd98f2e" width="1" /&gt;&lt;hr /&gt;&lt;p&gt;&lt;a href="https://brasil.uxdesign.cc/sobre-estudar-mais-quando-tudo-parece-automatiz%C3%A1vel-e-designing-ai-interfaces-b6dcddd98f2e"&gt;Sobre estudar mais, quando tudo parece automatizável, e Designing AI Interfaces&lt;/a&gt; was originally published in &lt;a href="https://brasil.uxdesign.cc"&gt;UX Collective 🇧🇷&lt;/a&gt; on Medium, where people are continuing the conversation by highlighting and responding to this story.&lt;/p&gt;</description>
       <category>Brasil</category>
       <source url="https://brasil.uxdesign.cc/feed">UX Collective 🇧🇷 (artigos)</source>
-    </item>
-    <item>
-      <title>[Sidebar (curadoria diária)] Everything that hasn’t changed</title>
-      <link>https://lethain.com/everything-that-hasnt-changed/</link>
-      <guid isPermaLink="true">https://lethain.com/everything-that-hasnt-changed/</guid>
-      <pubDate>Mon, 14 Dec 2026 09:06:20 GMT</pubDate>
-      <description>&lt;p&gt;Each time I log into Twitter X, I am bombarded by the idea that the world has changed.&lt;/p&gt;
-&lt;br /&gt;&lt;br /&gt;</description>
-      <category>Publicações internacionais</category>
-      <source url="https://sidebar.io/feed.xml">Sidebar (curadoria diária)</source>
-    </item>
-    <item>
-      <title>[Sidebar (curadoria diária)] Visualizing code helps a lot</title>
-      <link>https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot</link>
-      <guid isPermaLink="true">https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot</guid>
-      <pubDate>Mon, 14 Dec 2026 09:04:26 GMT</pubDate>
-      <description>&lt;p&gt;I’m extremely fatigued by the Text Dumps LLMs throw at me whenever I ask it to explain code.&lt;/p&gt;
-&lt;br /&gt;&lt;br /&gt;</description>
-      <category>Publicações internacionais</category>
-      <source url="https://sidebar.io/feed.xml">Sidebar (curadoria diária)</source>
-    </item>
-    <item>
-      <title>[Sidebar (curadoria diária)] Lost Memories</title>
-      <link>https://www.lostmemories.space/</link>
-      <guid isPermaLink="true">https://www.lostmemories.space/</guid>
-      <pubDate>Mon, 14 Dec 2026 09:03:54 GMT</pubDate>
-      <description>&lt;p&gt;A collection of photos and film I found traveling the world. What are the stories these photos tell?&lt;/p&gt;
-&lt;br /&gt;&lt;br /&gt;</description>
-      <category>Publicações internacionais</category>
-      <source url="https://sidebar.io/feed.xml">Sidebar (curadoria diária)</source>
-    </item>
-    <item>
-      <title>[Sidebar (curadoria diária)] AI design process</title>
-      <link>https://vanjek.co/bits/design-process</link>
-      <guid isPermaLink="true">https://vanjek.co/bits/design-process</guid>
-      <pubDate>Mon, 14 Dec 2026 09:03:13 GMT</pubDate>
-      <description>&lt;p&gt;My design process, step by step: from a scribble on paper to a coded prototype with comments on it.&lt;/p&gt;
-&lt;br /&gt;&lt;br /&gt;</description>
-      <category>Publicações internacionais</category>
-      <source url="https://sidebar.io/feed.xml">Sidebar (curadoria diária)</source>
     </item>
     <item>
       <title>[Codrops] How to Turn Agents into UI Experts with Chromatic</title>
@@ -682,18 +716,6 @@
       <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
     </item>
     <item>
-      <title>[Hacker News — UX (50+ pontos)] I found re-used images in Alzheimer's papers</title>
-      <link>https://science.caseyhandmer.com/alzheimers/</link>
-      <guid isPermaLink="true">https://science.caseyhandmer.com/alzheimers/</guid>
-      <pubDate>Sat, 12 Dec 2026 21:44:48 GMT</pubDate>
-      <description>&lt;p&gt;Article URL: &lt;a href="https://science.caseyhandmer.com/alzheimers/"&gt;https://science.caseyhandmer.com/alzheimers/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50870018"&gt;https://news.ycombinator.com/item?id=50870018&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 773&lt;/p&gt;
-&lt;p&gt;# Comments: 331&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
-    </item>
-    <item>
       <title>[IxDF — UX Daily] Rule of Thirds: The Definitive Guide &amp; Examples</title>
       <link>https://ixdf.org/literature/article/rule-of-thirds-examples</link>
       <guid isPermaLink="true">https://ixdf.org/literature/article/rule-of-thirds-examples</guid>
@@ -719,7 +741,7 @@
       <description>&lt;p&gt;My frustration with sloppy UIs done by (mostly) by ai agents I use, but also by myself because I'm anything but a great UI designer, led me to create this skill. What it does exactly you can see in the slider example before/after we've built to showcase the capabilities. I'd appreciate a comment or feedback what you think of this. Cheers! Leo.&lt;/p&gt;
 &lt;hr /&gt;
 &lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50865101"&gt;https://news.ycombinator.com/item?id=50865101&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 220&lt;/p&gt;
+&lt;p&gt;Points: 221&lt;/p&gt;
 &lt;p&gt;# Comments: 146&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
@@ -793,6 +815,15 @@ Because UX Magic is a dedicated deep dive on just the design portion of the prod
       <source url="https://uxplanet.org/feed">UX Planet</source>
     </item>
     <item>
+      <title>[Design Culture] Como organizar suas finanças como freelancer</title>
+      <link>https://designculture.com.br/como-organizar-suas-financas-como-freelancer/</link>
+      <guid isPermaLink="true">https://designculture.com.br/como-organizar-suas-financas-como-freelancer/</guid>
+      <pubDate>Fri, 11 Dec 2026 11:29:31 GMT</pubDate>
+      <description>Trabalhar como freelancer traz liberdade, mas também exige disciplina financeira. Sem um salário fixo no fim do mês, é fundamental criar uma rotina de controle e planejamento para evitar surpresas&amp;#8230;</description>
+      <category>Brasil</category>
+      <source url="https://www.designculture.com.br/feed">Design Culture</source>
+    </item>
+    <item>
       <title>[Smashing Magazine] The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences</title>
       <link>https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/</link>
       <guid isPermaLink="true">https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/</guid>
@@ -808,20 +839,8 @@ Because UX Magic is a dedicated deep dive on just the design portion of the prod
       <pubDate>Thu, 10 Dec 2026 20:05:21 GMT</pubDate>
       <description>&lt;p&gt;Article URL: &lt;a href="https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9"&gt;https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50843600"&gt;https://news.ycombinator.com/item?id=50843600&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 186&lt;/p&gt;
+&lt;p&gt;Points: 187&lt;/p&gt;
 &lt;p&gt;# Comments: 89&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
-    </item>
-    <item>
-      <title>[Hacker News — UX (50+ pontos)] Dexter-1-0.8B – fastest open source computer use VLA</title>
-      <link>https://steelmanlabs.com/blog/dexter-1-08b</link>
-      <guid isPermaLink="true">https://steelmanlabs.com/blog/dexter-1-08b</guid>
-      <pubDate>Thu, 10 Dec 2026 19:14:01 GMT</pubDate>
-      <description>&lt;p&gt;Article URL: &lt;a href="https://steelmanlabs.com/blog/dexter-1-08b"&gt;https://steelmanlabs.com/blog/dexter-1-08b&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50842741"&gt;https://news.ycombinator.com/item?id=50842741&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 58&lt;/p&gt;
-&lt;p&gt;# Comments: 8&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
@@ -880,10 +899,19 @@ Because UX Magic is a dedicated deep dive on just the design portion of the prod
       <pubDate>Thu, 10 Dec 2026 11:14:54 GMT</pubDate>
       <description>&lt;p&gt;Article URL: &lt;a href="https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/"&gt;https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days/&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50836606"&gt;https://news.ycombinator.com/item?id=50836606&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 1006&lt;/p&gt;
+&lt;p&gt;Points: 1007&lt;/p&gt;
 &lt;p&gt;# Comments: 460&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
+      <title>[Design Culture] Designer também precisa brincar: livro traz 30 desafios lúdicos para destravar a criatividade</title>
+      <link>https://designculture.com.br/designer-tambem-precisa-brincar-livro-traz-30-desafios-ludicos-para-destravar-a-criatividade/</link>
+      <guid isPermaLink="true">https://designculture.com.br/designer-tambem-precisa-brincar-livro-traz-30-desafios-ludicos-para-destravar-a-criatividade/</guid>
+      <pubDate>Thu, 10 Dec 2026 10:41:00 GMT</pubDate>
+      <description>Escreva o seu nome de trás para frente. Agora imagine que esse é o nome de um personagem. Quem é ele, o que sabe fazer de especial, de onde veio?&amp;#8230;</description>
+      <category>Brasil</category>
+      <source url="https://www.designculture.com.br/feed">Design Culture</source>
     </item>
     <item>
       <title>[IxDF — UX Daily] How to Design with AI: 5 Insights to Supercharge Your Work</title>
@@ -902,19 +930,7 @@ Because UX Magic is a dedicated deep dive on just the design portion of the prod
       <description>&lt;p&gt;Article URL: &lt;a href="https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/"&gt;https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50828924"&gt;https://news.ycombinator.com/item?id=50828924&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Points: 335&lt;/p&gt;
-&lt;p&gt;# Comments: 78&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
-    </item>
-    <item>
-      <title>[Hacker News — UX (50+ pontos)] How much water and electricity does AI use?</title>
-      <link>https://openai.com/index/how-much-water-and-electricity-does-ai-use/</link>
-      <guid isPermaLink="true">https://openai.com/index/how-much-water-and-electricity-does-ai-use/</guid>
-      <pubDate>Wed, 09 Dec 2026 21:02:22 GMT</pubDate>
-      <description>&lt;p&gt;Article URL: &lt;a href="https://openai.com/index/how-much-water-and-electricity-does-ai-use/"&gt;https://openai.com/index/how-much-water-and-electricity-does-ai-use/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50828791"&gt;https://news.ycombinator.com/item?id=50828791&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 269&lt;/p&gt;
-&lt;p&gt;# Comments: 284&lt;/p&gt;</description>
+&lt;p&gt;# Comments: 79&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
@@ -936,18 +952,6 @@ Because UX Magic is a dedicated deep dive on just the design portion of the prod
 &lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50826852"&gt;https://news.ycombinator.com/item?id=50826852&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Points: 246&lt;/p&gt;
 &lt;p&gt;# Comments: 237&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
-    </item>
-    <item>
-      <title>[Hacker News — UX (50+ pontos)] Anthropic tries to block Claude from being used to crack security systems</title>
-      <link>https://www.bbc.com/news/articles/cmg46px4gee7o</link>
-      <guid isPermaLink="true">https://www.bbc.com/news/articles/cmg46px4gee7o</guid>
-      <pubDate>Wed, 09 Dec 2026 17:06:21 GMT</pubDate>
-      <description>&lt;p&gt;Article URL: &lt;a href="https://www.bbc.com/news/articles/cmg46px4gee7o"&gt;https://www.bbc.com/news/articles/cmg46px4gee7o&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50825328"&gt;https://news.ycombinator.com/item?id=50825328&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 235&lt;/p&gt;
-&lt;p&gt;# Comments: 205&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
@@ -1015,13 +1019,13 @@ Because UX Magic is a dedicated deep dive on just the design portion of the prod
       <source url="https://www.figma.com/blog/feed/atom.xml">Figma Blog</source>
     </item>
     <item>
-      <title>[UX Planet] Claude Code’s Biggest Bottleneck (And How to Fix It)</title>
-      <link>https://uxplanet.org/claude-codes-biggest-bottleneck-and-how-to-fix-it-52ccd891004e?source=rss----819cc2aaeee0---4</link>
-      <guid isPermaLink="true">https://uxplanet.org/claude-codes-biggest-bottleneck-and-how-to-fix-it-52ccd891004e?source=rss----819cc2aaeee0---4</guid>
-      <pubDate>Tue, 08 Dec 2026 13:43:44 GMT</pubDate>
-      <description>&lt;div class="medium-feed-item"&gt;&lt;p class="medium-feed-image"&gt;&lt;a href="https://uxplanet.org/claude-codes-biggest-bottleneck-and-how-to-fix-it-52ccd891004e?source=rss----819cc2aaeee0---4"&gt;&lt;img src="https://cdn-images-1.medium.com/max/1720/1*etSfPnPiSvNqLQ0JYyDdkQ.png" width="1720" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class="medium-feed-snippet"&gt;The key bottleneck when using AI tools is no longer building things. It&amp;#x2019;s validating the output that AI generates for you.&lt;/p&gt;&lt;p class="medium-feed-link"&gt;&lt;a href="https://uxplanet.org/claude-codes-biggest-bottleneck-and-how-to-fix-it-52ccd891004e?source=rss----819cc2aaeee0---4"&gt;Continue reading on UX Planet »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <category>Publicações internacionais</category>
-      <source url="https://uxplanet.org/feed">UX Planet</source>
+      <title>[Design Culture] Xadrez, arte e design: do tabuleiro à parede</title>
+      <link>https://designculture.com.br/xadrez-arte-e-design-do-tabuleiro-a-parede/</link>
+      <guid isPermaLink="true">https://designculture.com.br/xadrez-arte-e-design-do-tabuleiro-a-parede/</guid>
+      <pubDate>Tue, 08 Dec 2026 17:40:08 GMT</pubDate>
+      <description>Em 1952, Marcel Duchamp, artista e apaixonado jogador de xadrez, afirmou que nem todos os artistas são enxadristas, mas todos os enxadristas são artistas. Mais de sete décadas depois, essa&amp;#8230;</description>
+      <category>Brasil</category>
+      <source url="https://www.designculture.com.br/feed">Design Culture</source>
     </item>
     <item>
       <title>[UX Collective 🇧🇷 (artigos)] O problema do LinkedIn com jovens é de design</title>
@@ -1067,7 +1071,7 @@ Because UX Magic is a dedicated deep dive on just the design portion of the prod
       <description>&lt;p&gt;&lt;a href="https://agus.red/writeups/tcp-port-hijack/" rel="nofollow"&gt;https://agus.red/writeups/tcp-port-hijack/&lt;/a&gt;&lt;/p&gt;
 &lt;hr /&gt;
 &lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50800677"&gt;https://news.ycombinator.com/item?id=50800677&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 764&lt;/p&gt;
+&lt;p&gt;Points: 765&lt;/p&gt;
 &lt;p&gt;# Comments: 181&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
@@ -1101,6 +1105,15 @@ Would love to hear from folks currently hiring or working on lean product teams�
       <source url="https://ux.stackexchange.com/feeds">UX Stack Exchange</source>
     </item>
     <item>
+      <title>[Design Culture] O que torna um gerador de vídeo com IA útil para teasers de jogos?</title>
+      <link>https://designculture.com.br/o-que-torna-um-gerador-de-video-com-ia-util-para-teasers-de-jogos/</link>
+      <guid isPermaLink="true">https://designculture.com.br/o-que-torna-um-gerador-de-video-com-ia-util-para-teasers-de-jogos/</guid>
+      <pubDate>Mon, 07 Dec 2026 15:43:27 GMT</pubDate>
+      <description>Um gerador de vídeo com IA é útil para teasers de jogos quando ajuda uma equipa a apresentar a identidade de um jogo de forma rápida e clara. Um bom&amp;#8230;</description>
+      <category>Brasil</category>
+      <source url="https://www.designculture.com.br/feed">Design Culture</source>
+    </item>
+    <item>
       <title>[UX Collective 🇧🇷 (artigos)] Sobre design também é tela, executar não é mais difícil, e IA de consórcio</title>
       <link>https://brasil.uxdesign.cc/sobre-design-tambem-e-tela-executar-nao-e-mais-dificil-e-ia-de-consorcio-0b572803735e?source=rss----6f71781500a4---4</link>
       <guid isPermaLink="true">https://brasil.uxdesign.cc/sobre-design-tambem-e-tela-executar-nao-e-mais-dificil-e-ia-de-consorcio-0b572803735e?source=rss----6f71781500a4---4</guid>
@@ -1118,6 +1131,27 @@ Would love to hear from folks currently hiring or working on lean product teams�
 &lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50795676"&gt;https://news.ycombinator.com/item?id=50795676&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Points: 786&lt;/p&gt;
 &lt;p&gt;# Comments: 163&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
+      <title>[Design Culture] Exemplos de Currículo Profissional que Chamam a Atenção dos Recrutadores</title>
+      <link>https://designculture.com.br/exemplos-de-curriculo-profissional-que-chamam-a-atencao-dos-recrutadores/</link>
+      <guid isPermaLink="true">https://designculture.com.br/exemplos-de-curriculo-profissional-que-chamam-a-atencao-dos-recrutadores/</guid>
+      <pubDate>Mon, 07 Dec 2026 12:50:45 GMT</pubDate>
+      <description>Um recrutador costuma olhar um currículo por poucos segundos antes de decidir se continua lendo. Nesse tempo curto, o seu documento precisa mostrar com clareza quem você é, o que&amp;#8230;</description>
+      <category>Brasil</category>
+      <source url="https://www.designculture.com.br/feed">Design Culture</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] Stolen HashiCorp release keys put Terraform and Vault users at risk</title>
+      <link>https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk</link>
+      <guid isPermaLink="true">https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk</guid>
+      <pubDate>Mon, 07 Dec 2026 10:15:31 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk"&gt;https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50793412"&gt;https://news.ycombinator.com/item?id=50793412&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 94&lt;/p&gt;
+&lt;p&gt;# Comments: 6&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
@@ -1150,6 +1184,18 @@ For other researchers who’ve run generative research specifically aimed at AI 
       <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
     </item>
     <item>
+      <title>[Hacker News — UX (50+ pontos)] LLM UI smells and how to avoid them</title>
+      <link>https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</link>
+      <guid isPermaLink="true">https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</guid>
+      <pubDate>Sun, 06 Dec 2026 13:36:11 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"&gt;https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50783703"&gt;https://news.ycombinator.com/item?id=50783703&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 1167&lt;/p&gt;
+&lt;p&gt;# Comments: 369&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
       <title>[IxDF — UX Daily] What is Sensory Memory and How Does it Work?</title>
       <link>https://ixdf.org/literature/article/what-is-sensory-memory-and-how-does-it-work</link>
       <guid isPermaLink="true">https://ixdf.org/literature/article/what-is-sensory-memory-and-how-does-it-work</guid>
@@ -1177,15 +1223,6 @@ For other researchers who’ve run generative research specifically aimed at AI 
       <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
     </item>
     <item>
-      <title>[Codrops] Look Harder: Anton Sokolov on Memory, Tokyo and the Worlds He Builds</title>
-      <link>https://tympanus.net/codrops/2026/12/06/anton-sokolov-look-harder/</link>
-      <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/06/anton-sokolov-look-harder/</guid>
-      <pubDate>Sun, 06 Dec 2026 08:51:41 GMT</pubDate>
-      <description>Tokyo-based designer Anton Sokolov on keeping a journal in 3D, building his own tools, and rebuilding the places he can no longer walk back into.</description>
-      <category>Publicações internacionais</category>
-      <source url="https://tympanus.net/codrops/feed/">Codrops</source>
-    </item>
-    <item>
       <title>[UX Stack Exchange] How to prevent survivorship bias when recruiting participants for B2B product discovery?</title>
       <link>https://ux.stackexchange.com/questions/155817/how-to-prevent-survivorship-bias-when-recruiting-participants-for-b2b-product-di</link>
       <guid isPermaLink="true">https://ux.stackexchange.com/questions/155817/how-to-prevent-survivorship-bias-when-recruiting-participants-for-b2b-product-di</guid>
@@ -1208,6 +1245,18 @@ Improved response rates slightly, but mostly attracted users looking for quick p
 &lt;p&gt;Question: What recruitment strategies or screening methods work best for reaching disengaged or low-activity B2B users without skewing the data toward power users?&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://ux.stackexchange.com/feeds">UX Stack Exchange</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] New York court bars Kalshi from offering sports bets to users under 21</title>
+      <link>https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/</link>
+      <guid isPermaLink="true">https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/</guid>
+      <pubDate>Sun, 06 Dec 2026 04:38:39 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/"&gt;https://www.reuters.com/legal/government/new-york-ag-says-court-bars-kalshi-offering-sports-bets-user-under-21-2026-12-02/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50781026"&gt;https://news.ycombinator.com/item?id=50781026&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 71&lt;/p&gt;
+&lt;p&gt;# Comments: 13&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
     <item>
       <title>[IxDF — UX Daily] The Role of Micro-interactions in Modern UX</title>
@@ -1235,25 +1284,6 @@ Improved response rates slightly, but mostly attracted users looking for quick p
       <description>Use this cheat sheet to choose UX research methods and activities for each stage of product development: Discover, Explore, Test, and Listen.</description>
       <category>Publicações internacionais</category>
       <source url="https://www.nngroup.com/feed/rss/">Nielsen Norman Group</source>
-    </item>
-    <item>
-      <title>[UX Magazine] Online Roulette Tips for Australian Players: RTP &amp; Volatility Guide</title>
-      <link>https://uxmag.com/articles/online-roulette-tips-for-australian-players-rtp-amp-volatility-guide</link>
-      <guid isPermaLink="true">https://uxmag.com/articles/online-roulette-tips-for-australian-players-rtp-amp-volatility-guide</guid>
-      <pubDate>Fri, 04 Dec 2026 04:56:28 GMT</pubDate>
-      <description>&lt;p&gt;﻿Online Roulette Tips for Australian Players: RTP &amp;#38; Volatility Guide How RTP Shapes Your Roulette Expectations Online roulette is simple to learn, but the maths behind each bet is what separates informed play from guesswork. For Australian players using AUD, the first number to understand is Return to Player, or RTP. RTP is the long-run&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://uxmag.com/articles/online-roulette-tips-for-australian-players-rtp-amp-volatility-guide"&gt;Online Roulette Tips for Australian Players: RTP &amp;amp; Volatility Guide&lt;/a&gt; appeared first on &lt;a href="https://uxmag.com"&gt;UX Magazine&lt;/a&gt;.&lt;/p&gt;</description>
-      <category>Publicações internacionais</category>
-      <source url="https://uxmag.com/feed">UX Magazine</source>
-    </item>
-    <item>
-      <title>[Lobsters — tag design] from paper to screen: HarfBuzz and the shaping of digital text</title>
-      <link>https://behdad.org/doc/from-paper-to-screen.pdf</link>
-      <guid isPermaLink="true">https://behdad.org/doc/from-paper-to-screen.pdf</guid>
-      <pubDate>Fri, 04 Dec 2026 03:32:54 GMT</pubDate>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/bvav1e/from_paper_screen_harfbuzz_shaping"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://lobste.rs/t/design.rss">Lobsters — tag design</source>
     </item>
   </channel>
 </rss>
