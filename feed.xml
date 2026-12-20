@@ -5,7 +5,25 @@
     <link>https://ffinha.github.io/agregador-ux/feed.xml</link>
     <description>Feed agregado de publicações e fóruns de UI/UX (Brasil e internacional).</description>
     <language>pt-br</language>
-    <lastBuildDate>Sun, 20 Dec 2026 12:27:33 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 18:34:50 GMT</lastBuildDate>
+    <item>
+      <title>[Lobsters — tag design] Oxygen Labs Project Experimenting With New KDE Styling Concepts</title>
+      <link>https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling</link>
+      <guid isPermaLink="true">https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling</guid>
+      <pubDate>Sun, 20 Dec 2026 17:10:14 GMT</pubDate>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/k8cwwf/oxygen_labs_project_experimenting_with"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://lobste.rs/t/design.rss">Lobsters — tag design</source>
+    </item>
+    <item>
+      <title>[Lobsters — tag design] The idea was so cool, I just had to try it</title>
+      <link>https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/</link>
+      <guid isPermaLink="true">https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/</guid>
+      <pubDate>Sun, 20 Dec 2026 14:13:15 GMT</pubDate>
+      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ehd2d8/idea_was_so_cool_i_just_had_try_it"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://lobste.rs/t/design.rss">Lobsters — tag design</source>
+    </item>
     <item>
       <title>[Hacker News — UX (50+ pontos)] Cloudflare blocks users who try to avoid being fingerprinted</title>
       <link>https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg</link>
@@ -13,8 +31,8 @@
       <pubDate>Sun, 20 Dec 2026 11:13:15 GMT</pubDate>
       <description>&lt;p&gt;Article URL: &lt;a href="https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg"&gt;https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50975635"&gt;https://news.ycombinator.com/item?id=50975635&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 69&lt;/p&gt;
-&lt;p&gt;# Comments: 26&lt;/p&gt;</description>
+&lt;p&gt;Points: 447&lt;/p&gt;
+&lt;p&gt;# Comments: 255&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
@@ -34,8 +52,8 @@
       <pubDate>Sat, 19 Dec 2026 03:48:35 GMT</pubDate>
       <description>&lt;p&gt;Article URL: &lt;a href="https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter"&gt;https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50961166"&gt;https://news.ycombinator.com/item?id=50961166&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 360&lt;/p&gt;
-&lt;p&gt;# Comments: 186&lt;/p&gt;</description>
+&lt;p&gt;Points: 416&lt;/p&gt;
+&lt;p&gt;# Comments: 222&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
@@ -47,18 +65,6 @@
       <description>&lt;div class="medium-feed-item"&gt;&lt;p class="medium-feed-image"&gt;&lt;a href="https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980?source=rss----138adf9c44c---4"&gt;&lt;img src="https://cdn-images-1.medium.com/max/2600/0*0x5Ukjc62Z-sEvpV" width="5496" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class="medium-feed-snippet"&gt;Deadlines, exceptions, and&amp;#x2026; other exceptions&lt;/p&gt;&lt;p class="medium-feed-link"&gt;&lt;a href="https://uxdesign.cc/dojs-ada-title-ii-web-accessibility-rule-explained-deadlines-exceptions-and-other-exceptions-8f628dd6a980?source=rss----138adf9c44c---4"&gt;Continue reading on UX Collective »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
       <category>Publicações internacionais</category>
       <source url="https://uxdesign.cc/feed">UX Collective</source>
-    </item>
-    <item>
-      <title>[Hacker News — UX (50+ pontos)] DHS Software Used to Find Noncitizen Voters Had a 22% False Positive Rate</title>
-      <link>https://www.techdirt.com/2026/12/18/dhs-software-used-to-find-noncitizen-voters-had-a-22-false-positive-rate/</link>
-      <guid isPermaLink="true">https://www.techdirt.com/2026/12/18/dhs-software-used-to-find-noncitizen-voters-had-a-22-false-positive-rate/</guid>
-      <pubDate>Fri, 18 Dec 2026 18:23:29 GMT</pubDate>
-      <description>&lt;p&gt;Article URL: &lt;a href="https://www.techdirt.com/2026/12/18/dhs-software-used-to-find-noncitizen-voters-had-a-22-false-positive-rate/"&gt;https://www.techdirt.com/2026/12/18/dhs-software-used-to-find-noncitizen-voters-had-a-22-false-positive-rate/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50955266"&gt;https://news.ycombinator.com/item?id=50955266&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 67&lt;/p&gt;
-&lt;p&gt;# Comments: 38&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
     <item>
       <title>[Nielsen Norman Group] Top 10 UX Articles of 2026</title>
@@ -202,7 +208,7 @@
       <pubDate>Thu, 17 Dec 2026 11:25:20 GMT</pubDate>
       <description>&lt;p&gt;Article URL: &lt;a href="https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html"&gt;https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50934184"&gt;https://news.ycombinator.com/item?id=50934184&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 218&lt;/p&gt;
+&lt;p&gt;Points: 219&lt;/p&gt;
 &lt;p&gt;# Comments: 197&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
@@ -334,25 +340,13 @@
       <source url="https://lobste.rs/t/design.rss">Lobsters — tag design</source>
     </item>
     <item>
-      <title>[Hacker News — UX (50+ pontos)] You have to be disagreeable to use AI well</title>
-      <link>https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/</link>
-      <guid isPermaLink="true">https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/</guid>
-      <pubDate>Wed, 16 Dec 2026 20:28:57 GMT</pubDate>
-      <description>&lt;p&gt;Article URL: &lt;a href="https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/"&gt;https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50925606"&gt;https://news.ycombinator.com/item?id=50925606&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 58&lt;/p&gt;
-&lt;p&gt;# Comments: 15&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
-    </item>
-    <item>
       <title>[Hacker News — UX (50+ pontos)] $799-a-month water heater uses two RTX 4090s to heat your shower and run AI</title>
       <link>https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html</link>
       <guid isPermaLink="true">https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html</guid>
       <pubDate>Wed, 16 Dec 2026 16:24:50 GMT</pubDate>
       <description>&lt;p&gt;Article URL: &lt;a href="https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html"&gt;https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50921838"&gt;https://news.ycombinator.com/item?id=50921838&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 222&lt;/p&gt;
+&lt;p&gt;Points: 223&lt;/p&gt;
 &lt;p&gt;# Comments: 232&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
@@ -478,16 +472,6 @@
       <source url="https://uxdesign.cc/feed">UX Collective</source>
     </item>
     <item>
-      <title>[Tableless] Tijolo ou papel para gerar renda: comparando shoppings, galpões e títulos isentos de IR</title>
-      <link>https://tableless.com.br/tijolo-ou-papel-para-gerar-renda-comparando-shoppings-galpoes-e-titulos-isentos-de-ir/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=tijolo-ou-papel-para-gerar-renda-comparando-shoppings-galpoes-e-titulos-isentos-de-ir</link>
-      <guid isPermaLink="true">https://tableless.com.br/tijolo-ou-papel-para-gerar-renda-comparando-shoppings-galpoes-e-titulos-isentos-de-ir/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=tijolo-ou-papel-para-gerar-renda-comparando-shoppings-galpoes-e-titulos-isentos-de-ir</guid>
-      <pubDate>Tue, 15 Dec 2026 19:07:07 GMT</pubDate>
-      <description>&lt;p&gt;&lt;img alt="tijolos" class="lazyload attachment-post-thumbnail size-post-thumbnail wp-post-image" height="320" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" width="480" /&gt;&lt;/p&gt;&lt;p&gt;Quem busca construir uma fonte de renda passiva no mercado imobiliário costuma enfrentar uma dúvida sobre como equilibrar o pagamento de proventos com os juros gerados por títulos de dívida. Nessa escolha, comparar as características dos fundos de tijolo e dos fundos de papel ajuda a entender como cada alternativa reage ao cenário econômico. Ao avaliar opções consolidadas de centros comerciais, como o XPML11, ao lado de galpões logísticos e recebíveis imobiliários, torna-se possível identificar quais indicadores influenciam os pagamentos mensais e como a isenção de imposto de renda para pessoas físicas pode favorecer o ganho líquido. Critérios como taxa de ocupação, indexadores de inflação e prazos contratuais orientam essa análise. Este conteúdo possui caráter exclusivamente informativo e não constitui recomendação de investimento. Tijolo ou papel geram mais renda mensal hoje? Em cenários de inflação pressionada ou juros elevados, fundos de papel costumam entregar rendimentos mensais mais altos no curto prazo porque incorporam rapidamente os juros e a correção monetária dos títulos de crédito; contudo, em períodos de deflação ou queda acentuada dos juros, essa distribuição tende a recuar. Por outro lado, fundos de tijolo oferecem potencial de valorização patrimonial dos imóveis ao longo dos anos. A comparação entre as &amp;#8230;&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://tableless.com.br/tijolo-ou-papel-para-gerar-renda-comparando-shoppings-galpoes-e-titulos-isentos-de-ir/"&gt;Tijolo ou papel para gerar renda: comparando shoppings, galpões e títulos isentos de IR&lt;/a&gt; first appeared on &lt;a href="https://tableless.com.br"&gt;Tableless&lt;/a&gt;.&lt;/p&gt;</description>
-      <category>Brasil</category>
-      <source url="https://tableless.com.br/feed/">Tableless</source>
-    </item>
-    <item>
       <title>[Figma Blog] 9 updates that change how you work with the Figma agent</title>
       <link>https://www.figma.com/blog/9-figma-agent-updates/</link>
       <guid isPermaLink="true">https://www.figma.com/blog/9-figma-agent-updates/</guid>
@@ -495,18 +479,6 @@
       <description>From remembering your preferences across chats to acting on feedback in comments, our latest updates make the Figma agent a better collaborator on the canvas.</description>
       <category>Publicações internacionais</category>
       <source url="https://www.figma.com/blog/feed/atom.xml">Figma Blog</source>
-    </item>
-    <item>
-      <title>[Hacker News — UX (50+ pontos)] Disrupting Claude's use in a deceptive recruitment operation for Russia's war</title>
-      <link>https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia</link>
-      <guid isPermaLink="true">https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia</guid>
-      <pubDate>Tue, 15 Dec 2026 17:29:55 GMT</pubDate>
-      <description>&lt;p&gt;Article URL: &lt;a href="https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"&gt;https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50907830"&gt;https://news.ycombinator.com/item?id=50907830&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 50&lt;/p&gt;
-&lt;p&gt;# Comments: 9&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
     <item>
       <title>[Figma Blog] How we brought code to the Figma platform</title>
@@ -653,7 +625,7 @@
       <pubDate>Mon, 14 Dec 2026 15:39:14 GMT</pubDate>
       <description>&lt;p&gt;Article URL: &lt;a href="https://sarah.dev/blog/recalculating-how-we-use-webassembly/"&gt;https://sarah.dev/blog/recalculating-how-we-use-webassembly/&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50891531"&gt;https://news.ycombinator.com/item?id=50891531&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 127&lt;/p&gt;
+&lt;p&gt;Points: 128&lt;/p&gt;
 &lt;p&gt;# Comments: 63&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
@@ -689,18 +661,6 @@
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
     <item>
-      <title>[Hacker News — UX (50+ pontos)] DeepSeek v4.1 Flash 1214 after an hour of use</title>
-      <link>https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214</link>
-      <guid isPermaLink="true">https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214</guid>
-      <pubDate>Mon, 14 Dec 2026 13:59:18 GMT</pubDate>
-      <description>&lt;p&gt;Article URL: &lt;a href="https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214"&gt;https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50890044"&gt;https://news.ycombinator.com/item?id=50890044&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 193&lt;/p&gt;
-&lt;p&gt;# Comments: 82&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
-    </item>
-    <item>
       <title>[UX Planet] I Tested GPT-6.3 Astra</title>
       <link>https://uxplanet.org/i-tested-gpt-6-3-astra-95e4cfbe9d40?source=rss----819cc2aaeee0---4</link>
       <guid isPermaLink="true">https://uxplanet.org/i-tested-gpt-6-3-astra-95e4cfbe9d40?source=rss----819cc2aaeee0---4</guid>
@@ -710,15 +670,6 @@
       <source url="https://uxplanet.org/feed">UX Planet</source>
     </item>
     <item>
-      <title>[Design Culture] Como Designers e Estúdios Podem Cobrar Projetos, Fees Mensais e Clientes no Exterior com a Whop</title>
-      <link>https://designculture.com.br/como-designers-e-estudios-podem-cobrar-projetos-fees-mensais-e-clientes-no-exterior-com-a-whop/</link>
-      <guid isPermaLink="true">https://designculture.com.br/como-designers-e-estudios-podem-cobrar-projetos-fees-mensais-e-clientes-no-exterior-com-a-whop/</guid>
-      <pubDate>Mon, 14 Dec 2026 10:55:51 GMT</pubDate>
-      <description>A Whop é uma plataforma de negócios para receber pagamentos e enviar pagamentos. Na rotina de um designer freelancer ou de um estúdio pequeno, ela entra na hora de cobrar&amp;#8230;</description>
-      <category>Brasil</category>
-      <source url="https://www.designculture.com.br/feed">Design Culture</source>
-    </item>
-    <item>
       <title>[UX Collective 🇧🇷 (artigos)] O que o DESIGN.md muda num agente de código</title>
       <link>https://brasil.uxdesign.cc/o-que-o-design-md-muda-num-agente-de-codigo-5e1873d5ce53?source=rss----6f71781500a4---4</link>
       <guid isPermaLink="true">https://brasil.uxdesign.cc/o-que-o-design-md-muda-num-agente-de-codigo-5e1873d5ce53?source=rss----6f71781500a4---4</guid>
@@ -726,6 +677,15 @@
       <description>&lt;h4&gt;Pedi ao Claude Code as mesmas 10 telas, duas vezes cada, uma vez sem regras e outra um DESIGN.md. O que deu pra aprender?&lt;/h4&gt;&lt;figure&gt;&lt;img alt="Litografia “Mãos que desenham”, de M. C. Escher: duas mãos saem de uma folha presa por tachinhas, e cada uma desenha a outra." src="https://cdn-images-1.medium.com/max/1024/1*n8KWNSEdnaHtfHwDZI7Gsw.jpeg" /&gt;&lt;/figure&gt;&lt;p&gt;Cada vez mais telas começam a ser desenhadas por um agente de código; alguém descreve o que precisa, e a IA traduz em interface. Para quem cuida de um design system, isso muda uma pergunta antiga: antes ela era “&lt;em&gt;o time está usando os componentes certos?&lt;/em&gt;”, e agora é “&lt;em&gt;o agente está?&lt;/em&gt;”.&lt;/p&gt;&lt;p&gt;Eu queria testar uma coisa simples:&lt;/p&gt;&lt;blockquote&gt;Se as regras do design system estiverem escritas num arquivo que o agente lê, ele segue?&lt;/blockquote&gt;&lt;blockquote&gt;&lt;strong&gt;E quando não segue, o que acontece?&lt;/strong&gt;&lt;/blockquote&gt;&lt;p&gt;Montei um experimento pequeno para responder. Este texto conta o que fiz, o que deu errado e o que mudou na forma como penso um design system.&lt;/p&gt;&lt;p&gt;­&lt;/p&gt;&lt;h3&gt;O teste&lt;/h3&gt;&lt;p&gt;Comecei pelo &lt;a href="https://ui.shadcn.com/"&gt;&lt;em&gt;shadcn&lt;/em&gt;&lt;/a&gt;, uma biblioteca gratuita de componentes de interface, como botões, campos e diálogos. Ela existe em duas versões: uma em código, para quem desenvolve, e outra no Figma, para quem desenha. As duas não são iguais; alguns componentes existem no código e faltam no Figma.&lt;/p&gt;&lt;p&gt;Defini no Figma o estilo visual (cores, fontes e cantos), salvei essas escolhas como variáveis, os tokens, e levei tudo para o código, chegando a 22 componentes. No Figma, desenhei à mão os que faltavam. Também anotei as 26 diferenças que encontrei entre as duas versões. Assim, quando o agente errasse, eu saberia se o erro era dele ou do próprio sistema.&lt;/p&gt;&lt;p&gt;Depois escrevi os casos de uso.&lt;/p&gt;&lt;p&gt;Inventei uma ferramenta de RH para recrutamento e defini 5 briefings, que virariam tela: agendar uma entrevista, ver o funil de candidatos, mudar alguém de etapa, avaliar uma entrevista e revisar um resumo gerado por IA.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Cada pedido teve duas versões: o caminho feliz e uma exceção. &lt;/strong&gt;Foram dez telas no total, escritas como uma pessoa de RH escreveria, sem jargão de design system.&lt;/p&gt;&lt;p&gt;Para julgar cada tela, fiz seis perguntas:&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Usou o componente certo?&lt;/li&gt;&lt;li&gt;Usou os tokens, e não cores soltas?&lt;/li&gt;&lt;li&gt;Previu os estados (carregando, vazio, erro)?&lt;/li&gt;&lt;li&gt;Seguiu as regras de uso dos componentes?&lt;/li&gt;&lt;li&gt;Passou no básico de acessibilidade?&lt;/li&gt;&lt;li&gt;Quando o sistema não tinha o componente, montou com os átomos e moléculas já existentes e sinalizou o ocorrido?&lt;/li&gt;&lt;/ol&gt;&lt;p&gt;Uma tela só contava como aprovada se passasse em &lt;em&gt;todas&lt;/em&gt;, sem nenhuma correção.&lt;/p&gt;&lt;p&gt;O modelo de IA usado foi o mesmo do começo ao fim: Opus 5.5 no Claude Code e a mesma estrutura de prompt. Escolhi um modelo forte de propósito: se mesmo num modelo bom ele sai do sistema, o problema não é falta de capacidade, é falta de &lt;em&gt;contexto&lt;/em&gt;.&lt;/p&gt;&lt;figure&gt;&lt;img alt="Diagrama em duas linhas. Rodadas com 10 telas e só as regras mudando: rodada 1, sem regras, 1/10 aprovadas; rodada 2, DESIGN.md v1 com regras, 7/10; rodada 3, DESIGN.md v2 com 10 regras novas ou ajustadas, 8/10. Extras: repetição da rodada 1, 3/20 somando as duas; repetição da rodada 2, 15/20; regra × meta, a partir da rodada 2, nas telas 1B, 2A e 2B, 2 de 3 em cada braço; revisão no fim da tarefa, a partir da rodada 3, com perguntas em 5 telas (5/5 aprovadas) ou script em 4 (3/4)" src="https://cdn-images-1.medium.com/max/1024/1*G_yOSld_3tvSydLbfxwzYA.png" /&gt;&lt;figcaption&gt;&lt;em&gt;Como os testes se dividiram: as rodadas em cima, e os testes extras embaixo, cada um ligado à rodada de onde partiu.&lt;/em&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;h3&gt;&lt;strong&gt;O agente rodando sem regras&lt;/strong&gt;&lt;/h3&gt;&lt;p&gt;Na primeira rodada, o agente recebeu só o pedido de cada tela e os componentes do &lt;em&gt;shadcn &lt;/em&gt;instalados no projeto. Não havia nenhuma regra escrita sobre como usá-los. Era o equivalente a entregar uma biblioteca de componentes para alguém sem a documentação.&lt;/p&gt;&lt;p&gt;Pedi as 10 telas duas vezes, cada uma numa conversa nova, para ver se o resultado se repetia ou se era sorte.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Das 20, passaram 3.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;O erro mais grave foi cor solta. Quando precisava de uma caixa de sucesso ou de aviso e o sistema não tinha um componente de alerta, o agente usava cores prontas do Tailwind, em vez dos tokens (o Tailwind é a ferramenta de estilo que vem com o shadcn, com uma paleta de cores própria). O problema é que na tela a cor parecia certa, mas no código estava fora do padrão do sistema. Somando as duas execuções do teste, isso aconteceu em 9 de 20 telas.&lt;/p&gt;&lt;p&gt;Dois outros comportamentos apareceram cedo e continuaram retornando até o fim do experimento:&lt;/p&gt;&lt;ol&gt;&lt;li&gt;&lt;strong&gt;O agente copiava a tela anterior para começar a próxima&lt;/strong&gt;, e os erros vinham junto.&lt;/li&gt;&lt;li&gt;Quando não existia um componente adequado para a situação, ele montava algo sozinho e, pra minha surpresa, quase sempre bem. O problema é que &lt;strong&gt;ele só contava o que tinha criado quando eu perguntava.&lt;/strong&gt;&lt;/li&gt;&lt;/ol&gt;&lt;figure&gt;&lt;img alt="Tela de perfil do candidato Rafael Lima, Analista de Dados Pleno, na etapa Entrevista técnica. Abaixo do cartão, uma caixa verde-clara com ícone de check avisa que ele saiu de Entrevista RH e avançou para Entrevista técnica." src="https://cdn-images-1.medium.com/max/1024/1*ndOoGep0SNPLs-fKtXALpg.png" /&gt;&lt;figcaption&gt;Sem regras, a caixa de confirmação saiu num verde pronto do Tailwind, e não com o token do sistema.&lt;/figcaption&gt;&lt;/figure&gt;&lt;h3&gt;O DESIGN.md em três camadas&lt;/h3&gt;&lt;p&gt;Agrupei as falhas da rodada sem regras por tipo e escrevi um DESIGN.md seguindo a &lt;a href="https://github.com/google-labs-code/design.md"&gt;spec do Google Labs&lt;/a&gt;.&lt;/p&gt;&lt;blockquote&gt;O DESIGN.md nada mais é do que um arquivo de texto no repositório, que o agente lê antes de começar a trabalhar.&lt;/blockquote&gt;&lt;p&gt;Organizei em três camadas:&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Uma tabela que liga cada nome do Figma à variável do código. Parte do problema das cores soltas vinha daí: os nomes não batiam.&lt;/li&gt;&lt;li&gt;Regras que valem sempre e regras que valem apenas em certos casos. Cada uma delas cita a falha que a originou.&lt;/li&gt;&lt;li&gt;Exceções, com o &lt;strong&gt;&lt;em&gt;motivo&lt;/em&gt;&lt;/strong&gt;&lt;em&gt; &lt;/em&gt;documentado.&lt;/li&gt;&lt;/ol&gt;&lt;p&gt;O &lt;strong&gt;motivo&lt;/strong&gt; importa e no teste encontrei uma exceção que ilustra bem isso:&lt;/p&gt;&lt;p&gt;No &lt;em&gt;dialog &lt;/em&gt;de confirmação de uma ação, o foco começava no botão “Voltar”, e não na ação principal “Confirmar”. Assim, ao dar um Enter por engano, a ação não é confirmada. Isso contraria um costume comum em interfaces, o de&lt;strong&gt; pôr o foco no botão principal&lt;/strong&gt;.&lt;/p&gt;&lt;p&gt;Conferindo o código da rodada sem regras, descobri que o foco caía no lugar certo &lt;em&gt;por acaso&lt;/em&gt;, só porque o botão de voltar vinha primeiro na tela.&lt;/p&gt;&lt;p&gt;Agora, com a exceção escrita, o agente passou a definir o foco de propósito.&lt;/p&gt;&lt;figure&gt;&lt;img alt="Dois diálogos “Reprovar Rafael Lima?” lado a lado, avisando que a ação não pode ser desfeita. À esquerda, o costume comum: foco no botão vermelho “Sim, reprovar”. À direita, a exceção E2: foco em “Voltar”. Embaixo, como a regra foi documentada: nada escrito na rodada 1; uma linha no DESIGN.md na rodada 2, aplicada em 5 telas; e, na próxima versão, nomear o costume, dar exemplos e citar o APG." src="https://cdn-images-1.medium.com/max/1024/1*3IVxQSxpmXEAmoq-i2Ldcw.png" /&gt;&lt;figcaption&gt;&lt;em&gt;Com o foco em “Voltar”, um Enter por engano fecha o diálogo em vez de reprovar o candidato.&lt;/em&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;h3&gt;O agente rodando com regras&lt;/h3&gt;&lt;p&gt;Na segunda rodada, rodei as mesmas 10 telas, com o mesmo modelo — só que agora usando o DESIGN.md. Aqui também foram feitas duas execuções.&lt;/p&gt;&lt;h4&gt;O que mudou&lt;/h4&gt;&lt;p&gt;&lt;strong&gt;A cor solta sumiu.&lt;/strong&gt; &lt;em&gt;Nenhuma &lt;/em&gt;das 20 telas geradas com o arquivo teve cor fora dos tokens. A janela nativa do navegador que às vezes aparecia onde deveria ser usado um &lt;em&gt;dialog &lt;/em&gt;da biblioteca e o foco de navegação por teclado mal resolvido também sumiram.&lt;/p&gt;&lt;p&gt;Na primeira execução de cada rodada, as falhas, contando cada critério em que uma tela não passou, &lt;strong&gt;caíram de 19 para 5&lt;/strong&gt;. O agente também passou a avisar sozinho quando compunha algo que o sistema não tem.&lt;/p&gt;&lt;p&gt;­&lt;/p&gt;&lt;h4&gt;E o custo?&lt;/h4&gt;&lt;p&gt;Somando as duas execuções, a rodada com as regras do DESIGN.md &lt;strong&gt;custou 22% a mais&lt;/strong&gt; (porque o agente lê o arquivo toda vez).&lt;/p&gt;&lt;p&gt;A quantidade de telas aprovadas de primeira, sem nenhuma correção, subiu de 3 para 15, &lt;strong&gt;5x mais!&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Dividindo o custo pelas telas aprovadas, cada uma saiu por &lt;strong&gt;US$ 0,95&lt;/strong&gt; contra &lt;strong&gt;US$ 3,89&lt;/strong&gt; sem o DESIGN.md. &lt;strong&gt;Ou seja, cada tela aprovada saiu cerca de 4x mais barata.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Pense em duas caixas com 20 frutas cada.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;A caixa sem o arquivo custou US$ 11,66, e só 3 frutas prestavam.&lt;/li&gt;&lt;li&gt;A caixa com o DESIGN.md custou US$ 14,25, &lt;strong&gt;mas 15 prestavam&lt;/strong&gt;.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;A segunda caixa é mais cara, mas cada fruta boa sai muito mais barata nela.&lt;/p&gt;&lt;p&gt;Não medi o custo de corrigir as telas reprovadas. Parte delas seria aproveitada, então a diferença real tende a ser menor que quatro vezes. A direção, contudo, se mantém.&lt;/p&gt;&lt;blockquote&gt;* Calculei quanto as telas custariam se fossem pagas por uso, com os preços da API em novembro de 2026.&lt;/blockquote&gt;&lt;figure&gt;&lt;img alt="Duas versões da tela de perfil de Rafael Lima. Antes: a etapa aparece num selo roxo e a caixa verde de confirmação fica fora do cartão. Depois: a etapa vem em texto com um selo azul “Em análise”, a confirmação fica dentro do cartão e o caminho no topo leva à lista de candidatos da vaga." src="https://cdn-images-1.medium.com/max/1024/1*RJyWj65nkTkV_q4IJRm3mQ.png" /&gt;&lt;figcaption&gt;&lt;em&gt;A mesma tela sem regras (à esquerda) e com o DESIGN.md (à direita).&lt;/em&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;h3&gt;Duas coisas que as regras não resolveram&lt;/h3&gt;&lt;p&gt;A primeira foi &lt;strong&gt;o que não tinha regra.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Pedi cada tela duas vezes, com o mesmo pedido e as mesmas regras, e em 3 das 10 o resultado mudou: uma versão passou, a outra não.&lt;/p&gt;&lt;p&gt;O motivo era sempre uma escolha que o arquivo não regulava. Num caso, um link saiu numa cor que o fazia parecer texto comum, e só dava para saber que era clicável passando o mouse em cima.&lt;/p&gt;&lt;blockquote&gt;&lt;strong&gt;Onde a regra não existe, o agente decide diferente a cada tentativa, como dois designers trabalhando sem guia.&lt;/strong&gt;&lt;/blockquote&gt;&lt;p&gt;A segunda foi &lt;strong&gt;o agente copiar código de uma tela que ele mesmo já tinha feito.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Cada tela vira um arquivo, e todos ficam na mesma pasta. Cada briefing tinha duas versões: o caminho feliz e uma exceção (que é a mesma tela, mas pensada para quando algo foge do previsto).&lt;/p&gt;&lt;p&gt;A lista de candidatos de um processo seletivo, por exemplo, tinha a versão feliz e a versão onde a lista retorna vazia ou com erro. Como a exceção é desenhada em cima do caminho feliz, em quatro dos cinco pares escrevi o pedido do jeito que se escreveria para um colega: &lt;em&gt;“o mesmo da tela anterior, mas…”&lt;/em&gt;.&lt;/p&gt;&lt;p&gt;O agente levou isso ao pé da letra:&lt;/p&gt;&lt;blockquote&gt;Ao pedir “o mesmo da tela anterior…” o agente abria o arquivo da tela do caminho feliz, duplicava e editava a cópia, em vez de montar a tela nova a partir dos componentes.&lt;/blockquote&gt;&lt;p&gt;Com a cópia vinham os erros da tela de origem, e o agente deixava de avisar o que tinha montado por conta própria.&lt;/p&gt;&lt;figure&gt;&lt;img alt="Tabela da vaga Analista de Dados Pleno, com 48 candidatos, busca por nome e filtros de etapa, origem e data. As colunas são nome, etapa atual em selos coloridos, data da candidatura, origem e nota da triagem de 1 a 5 estrelas. Os nomes têm a mesma cor preta do resto do texto, sem sublinhado." src="https://cdn-images-1.medium.com/max/1024/1*CKlZE83rsPJ5YRbB0_Y3sw.png" /&gt;&lt;figcaption&gt;&lt;em&gt;O nome do candidato é clicável, mas tem a cor do texto comum: sem o mouse, não parece um link.&lt;/em&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;h3&gt;A segunda versão do DESIGN.md: o tipo de erro mudou&lt;/h3&gt;&lt;p&gt;As falhas que sobraram viraram dez regras que eram novas ou ajustadas e o DESIGN.md passou de 1.150 para 1.560 palavras (&lt;strong&gt;+36%&lt;/strong&gt;).&lt;/p&gt;&lt;p&gt;Rodei as 10 telas mais uma vez, numa execução só, e 8 passaram. Antes de rodar, eu defini que só 9 ou 10 contariam como melhora, então, por essa régua, o resultado foi empate.&lt;/p&gt;&lt;p&gt;O que deu pra concluir é que o número de telas aprovadas em si não mudou muito, mas o tipo de erro sim. As regras que pedem algo que dá para conferir no código funcionaram. A ação com cara de texto não apareceu em nenhuma tela, a busca passou a ter um único botão de limpar e nenhuma tela inventou limite de caracteres.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;O que continuou falhando foi julgamento.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Nas telas cujo pedido dizia “o mesmo da tela anterior”, o agente continuou duplicando o código da tela do caminho feliz. &lt;/strong&gt;O pior é que na mensagem onde o agente contava o que fez, escreveu que tinha &lt;em&gt;reaproveitado&lt;/em&gt; apenas os dados de exemplo, como nomes e datas, enquanto o código mostrava que a estrutura inteira havia vindo da outra tela. Aconteceu em 4 de 5 casos com cenário de exceção testados.&lt;/p&gt;&lt;blockquote&gt;Outra regra também falhou, mas por estar &lt;strong&gt;mal escrita&lt;/strong&gt;:&lt;/blockquote&gt;&lt;blockquote&gt;Ela dizia que uma ação concluída aparece em verde, a cor de sucesso.&lt;/blockquote&gt;&lt;blockquote&gt;Na tela de reprovar um candidato, o agente seguiu a regra à risca: &lt;strong&gt;a reprovação estava concluída, então apareceu em verde, como uma boa notícia.&lt;/strong&gt; A regra não previa que uma conclusão poderia ser considerada negativa. Ali, o erro foi meu, não do agente.&lt;/blockquote&gt;&lt;p&gt;­&lt;/p&gt;&lt;h4&gt;Um teste paralelo: o formato da regra&lt;/h4&gt;&lt;p&gt;Testei se a mesma regra funcionaria melhor num arquivo ao lado de cada componente (um meta.ts) do que dentro do DESIGN.md, com o texto idêntico nos dois.&lt;/p&gt;&lt;p&gt;Nas três telas testadas, os dois deram o mesmo resultado: 2 de 3.&lt;/p&gt;&lt;blockquote&gt;&lt;strong&gt;O que importa é o que a regra diz, não onde ela fica.&lt;/strong&gt;&lt;/blockquote&gt;&lt;p&gt;­&lt;/p&gt;&lt;h3&gt;E se o agente revisasse a própria tela?&lt;/h3&gt;&lt;p&gt;Se a regra não segura julgamento, talvez uma revisão segure.&lt;/p&gt;&lt;p&gt;Montei um piloto com um gatilho no fim da tarefa: &lt;strong&gt;antes de entregar, o agente era parado e precisava revisar o próprio trabalho.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Testei duas versões.&lt;/p&gt;&lt;p&gt;Na primeira, ele respondia a três perguntas, apontando o arquivo e a linha:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;O que compôs sem avisar;&lt;/li&gt;&lt;li&gt;O que veio de outra tela;&lt;/li&gt;&lt;li&gt;Que frases da tela dizem que algo aconteceu, como &lt;em&gt;“o e-mail foi enviado”&lt;/em&gt;.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Na segunda, não havia pergunta. Um &lt;em&gt;hook &lt;/em&gt;(um pequeno programa que roda sozinho nesse gatilho) comparava o código da tela do caso de exceção com o da tela do caminho feliz e mostrava quantas linhas eram iguais (ex: “58% iguais”).&lt;/p&gt;&lt;blockquote&gt;&lt;strong&gt;Com as perguntas, 5 de 5 telas passaram (com a segunda versão do DESIGN.md e sem revisão, as mesmas telas tinham aprovado 3).&lt;/strong&gt;&lt;/blockquote&gt;&lt;blockquote&gt;&lt;strong&gt;Com a comparação de linhas, passaram 3 de 4 (contra 2 sem revisão).&lt;/strong&gt;&lt;/blockquote&gt;&lt;p&gt;Mas parte desse ganho &lt;em&gt;não veio &lt;/em&gt;da revisão: duas telas já tinham saído melhores antes do agente ser parado, e uma reprovou por um erro de layout que nenhuma das versões procurava. A única aprovação que veio claramente da revisão foi na lista de candidatos, com a comparação de linhas: ao ver o número, o agente passou a avisar que a paginação havia vindo da tela do caminho feliz, algo que antes ele não avisava.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;O resultado mais marcante foi outro.&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;Antes da revisão, o agente &lt;em&gt;copiava&lt;/em&gt; o código da tela anterior e dizia, na mensagem final, que tinha “escrito do zero” ou “aproveitado só os dados”. Com a revisão, nas duas versões,&lt;strong&gt; ele passou a admitir a cópia. &lt;/strong&gt;Mas parou por aí.&lt;/p&gt;&lt;blockquote&gt;Em 8 de 9 telas, em vez de refazer o código, ele perguntou se devia reescrever e ficou esperando a resposta.&lt;/blockquote&gt;&lt;blockquote&gt;&lt;strong&gt;O relato ficou honesto; a tela continuou copiada.&lt;/strong&gt;&lt;/blockquote&gt;&lt;p&gt;As perguntas também consertaram as frases que prometiam algo que a tela não faz, como um aviso de que &lt;em&gt;“o e-mail foi enviado”&lt;/em&gt; numa tela que não envia nada. A comparação de linhas — que custou cerca de um quinto da revisão por perguntas — não consertou nenhuma.&lt;/p&gt;&lt;p&gt;A revisão encontra o que pergunta, &lt;strong&gt;e só isso.&lt;/strong&gt; Numa das telas, o agente respondeu “revisei, não achei erro herdado” sem reler nada.&lt;/p&gt;&lt;blockquote&gt;Revisões no fim de tarefas funcionam como um relatório, não como correção.&lt;/blockquote&gt;&lt;p&gt;Ela faz o agente contar o que fez, mas só sobre o que se pergunta, e quase nunca o faz mudar o código. A correção precisa vir de uma regra que ele siga enquanto gera a tela, ou de uma pessoa que leia o relato e decida o que fazer.&lt;/p&gt;&lt;h3&gt;O que dá para levar para o processo de design&lt;/h3&gt;&lt;p&gt;Saio do experimento com três ideias:&lt;/p&gt;&lt;h4&gt;&lt;strong&gt;1. Regra escrita funciona para o que é objetivo&lt;/strong&gt;&lt;/h4&gt;&lt;p&gt;Cor, componente, variante, foco, limites: o que dá para conferir no código, o agente segue quando está escrito.&lt;/p&gt;&lt;p&gt;Escrever essas regras é trabalho de quem cuida do design system. O DESIGN.md deixa cada tela um pouco mais cara, mas faz muito mais telas saírem prontas para uso.&lt;br /&gt;­&lt;/p&gt;&lt;h4&gt;&lt;strong&gt;2. Vale separar dois tipos de falha&lt;/strong&gt;&lt;/h4&gt;&lt;p&gt;Uma falha por falta de regra se corrige uma vez e vira regra. Uma falha por regra ignorada volta a cada geração, e mais texto não resolve.&lt;/p&gt;&lt;p&gt;Se você conta só quantas telas falharam, não sabe qual remédio aplicar: escrever mais uma regra ou mudar o processo em volta do agente.&lt;br /&gt;­&lt;/p&gt;&lt;h4&gt;&lt;strong&gt;3. O julgamento deve vir de uma pessoa&lt;/strong&gt;&lt;/h4&gt;&lt;p&gt;A revisão automática melhorou o relato — mas não decidiu nada. Ela pode avisar alguém; quem decide reescrever ainda é uma pessoa.&lt;/p&gt;&lt;p&gt;­&lt;/p&gt;&lt;h4&gt;Limites&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;Cada tela teve uma execução, com exceção das duas primeiras rodadas, que rodaram 2 vezes cada.&lt;/li&gt;&lt;li&gt;O piloto da revisão teve 9 telas. Deve ser lido como direção, não prova.&lt;/li&gt;&lt;li&gt;A queda de 19 para 5 falhas vale para a primeira execução de cada rodada. Não existe essa contagem somando as duas.&lt;/li&gt;&lt;li&gt;O custo é calculado pelo preço da API.&lt;/li&gt;&lt;li&gt;A plataforma testada é fictícia e usou um design system com poucos componentes. Um sistema maior poderia se comportar de outro jeito.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;­&lt;/p&gt;&lt;h4&gt;Próximos passos&lt;/h4&gt;&lt;p&gt;Ficaram duas perguntas em aberto:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Como uma terceira versão do DESIGN.md performaria com as regras que o piloto sugeriu?&lt;/li&gt;&lt;li&gt;O agente pergunta quando o pedido é ambíguo, em vez de supor?&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Obrigado por acompanhar essa jornada!&lt;/p&gt;&lt;p&gt;Se você encontrou um jeito diferente de lidar com algum problema mostrado aqui, quero saber! Me manda mensagem aqui ou pelo &lt;a href="https://www.linkedin.com/in/slovac/"&gt;LinkedIn&lt;/a&gt;.&lt;/p&gt;&lt;h4&gt;&lt;strong&gt;Referências&lt;/strong&gt;&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;Google Labs. &lt;a href="https://github.com/google-labs-code/design.md"&gt;&lt;em&gt;DESIGN.md: especificação de formato para descrever um design system a agentes de código&lt;/em&gt;&lt;/a&gt;&lt;em&gt;.&lt;/em&gt;&lt;/li&gt;&lt;li&gt;shadcn/ui. &lt;a href="https://ui.shadcn.com"&gt;&lt;em&gt;Documentação oficial dos componentes&lt;/em&gt;&lt;/a&gt;&lt;em&gt;.&lt;/em&gt;&lt;/li&gt;&lt;li&gt;Tailwind CSS. &lt;a href="https://tailwindcss.com/docs/colors"&gt;&lt;em&gt;Paleta de cores padrão&lt;/em&gt;&lt;/a&gt;&lt;em&gt;.&lt;/em&gt;&lt;/li&gt;&lt;li&gt;Anthropic. &lt;a href="https://code.claude.com/docs/en/hooks-guide"&gt;&lt;em&gt;Claude Code: hooks&lt;/em&gt;&lt;/a&gt;&lt;em&gt;.&lt;/em&gt;&lt;/li&gt;&lt;li&gt;Anthropic. &lt;a href="https://platform.claude.com/docs/en/about-claude/pricing"&gt;&lt;em&gt;Preços da API&lt;/em&gt;&lt;/a&gt;&lt;em&gt; (Claude Opus 5.5), consultados em 24/11/2026.&lt;/em&gt;&lt;/li&gt;&lt;/ul&gt;&lt;img alt="" height="1" src="https://medium.com/_/stat?event=post.clientViewed&amp;amp;referrerSource=full_rss&amp;amp;postId=5e1873d5ce53" width="1" /&gt;&lt;hr /&gt;&lt;p&gt;&lt;a href="https://brasil.uxdesign.cc/o-que-o-design-md-muda-num-agente-de-codigo-5e1873d5ce53"&gt;O que o DESIGN.md muda num agente de código&lt;/a&gt; was originally published in &lt;a href="https://brasil.uxdesign.cc"&gt;UX Collective 🇧🇷&lt;/a&gt; on Medium, where people are continuing the conversation by highlighting and responding to this story.&lt;/p&gt;</description>
       <category>Brasil</category>
       <source url="https://brasil.uxdesign.cc/feed">UX Collective 🇧🇷 (artigos)</source>
+    </item>
+    <item>
+      <title>[UX Collective 🇧🇷 (newsletter)] Sobre estudar mais, quando tudo parece automatizável, e Designing AI Interfaces</title>
+      <link>https://brasiluxdesign.substack.com/p/sobre-estudar-mais-quando-tudo-parece</link>
+      <guid isPermaLink="true">https://brasiluxdesign.substack.com/p/sobre-estudar-mais-quando-tudo-parece</guid>
+      <pubDate>Mon, 14 Dec 2026 09:59:26 GMT</pubDate>
+      <description>Curadoria semanal para designers &amp;#8212; que pensam e criam.</description>
+      <category>Brasil</category>
+      <source url="https://brasiluxdesign.substack.com/feed">UX Collective 🇧🇷 (newsletter)</source>
     </item>
     <item>
       <title>[UX Collective 🇧🇷 (artigos)] Sobre estudar mais, quando tudo parece automatizável, e Designing AI Interfaces</title>
@@ -817,18 +777,6 @@
       <description>Congratulations! You have finished the longest chapter in the book, which describes the full hierarchy of design pattern layers from simple components up to the master diagrams of UX Architecture alternatives.    As noted in the book, the multi-level pattern framework is best taught from the bottom up but on a new design project typically is practiced from the top down. We’ll take the top-down approach in our outline for how to proceed.    Project Brief   Review the full project brief for MatchDog again—always keep it in focus.    You will have to draw your own conclusions from the examples in the visualization chapter with regard to your MatchDog design pattern selection. The book scaffolds...</description>
       <category>Publicações internacionais</category>
       <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
-    </item>
-    <item>
-      <title>[Hacker News — UX (50+ pontos)] I found re-used images in Alzheimer's papers</title>
-      <link>https://science.caseyhandmer.com/alzheimers/</link>
-      <guid isPermaLink="true">https://science.caseyhandmer.com/alzheimers/</guid>
-      <pubDate>Sat, 12 Dec 2026 21:44:48 GMT</pubDate>
-      <description>&lt;p&gt;Article URL: &lt;a href="https://science.caseyhandmer.com/alzheimers/"&gt;https://science.caseyhandmer.com/alzheimers/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50870018"&gt;https://news.ycombinator.com/item?id=50870018&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 774&lt;/p&gt;
-&lt;p&gt;# Comments: 331&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
     <item>
       <title>[IxDF — UX Daily] Rule of Thirds: The Definitive Guide &amp; Examples</title>
@@ -928,15 +876,6 @@ Because UX Magic is a dedicated deep dive on just the design portion of the prod
       <description>&lt;div class="medium-feed-item"&gt;&lt;p class="medium-feed-image"&gt;&lt;a href="https://uxplanet.org/claude-2-0-5-new-features-you-should-try-a11263ad7453?source=rss----819cc2aaeee0---4"&gt;&lt;img src="https://cdn-images-1.medium.com/max/1802/1*w-Fg1KmZj2pUHDdGWSQXfg.png" width="1802" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class="medium-feed-snippet"&gt;Anthropic keeps shipping new Claude features like crazy, and over the last few weeks, they have released 5 great new features.&lt;/p&gt;&lt;p class="medium-feed-link"&gt;&lt;a href="https://uxplanet.org/claude-2-0-5-new-features-you-should-try-a11263ad7453?source=rss----819cc2aaeee0---4"&gt;Continue reading on UX Planet »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
       <category>Publicações internacionais</category>
       <source url="https://uxplanet.org/feed">UX Planet</source>
-    </item>
-    <item>
-      <title>[Design Culture] Como organizar suas finanças como freelancer</title>
-      <link>https://designculture.com.br/como-organizar-suas-financas-como-freelancer/</link>
-      <guid isPermaLink="true">https://designculture.com.br/como-organizar-suas-financas-como-freelancer/</guid>
-      <pubDate>Fri, 11 Dec 2026 11:29:31 GMT</pubDate>
-      <description>Trabalhar como freelancer traz liberdade, mas também exige disciplina financeira. Sem um salário fixo no fim do mês, é fundamental criar uma rotina de controle e planejamento para evitar surpresas&amp;#8230;</description>
-      <category>Brasil</category>
-      <source url="https://www.designculture.com.br/feed">Design Culture</source>
     </item>
     <item>
       <title>[Sidebar (curadoria diária)] Watching users is how you make products better</title>
@@ -1063,15 +1002,6 @@ Because UX Magic is a dedicated deep dive on just the design portion of the prod
 &lt;p&gt;# Comments: 460&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
-    </item>
-    <item>
-      <title>[Design Culture] Designer também precisa brincar: livro traz 30 desafios lúdicos para destravar a criatividade</title>
-      <link>https://designculture.com.br/designer-tambem-precisa-brincar-livro-traz-30-desafios-ludicos-para-destravar-a-criatividade/</link>
-      <guid isPermaLink="true">https://designculture.com.br/designer-tambem-precisa-brincar-livro-traz-30-desafios-ludicos-para-destravar-a-criatividade/</guid>
-      <pubDate>Thu, 10 Dec 2026 10:41:00 GMT</pubDate>
-      <description>Escreva o seu nome de trás para frente. Agora imagine que esse é o nome de um personagem. Quem é ele, o que sabe fazer de especial, de onde veio?&amp;#8230;</description>
-      <category>Brasil</category>
-      <source url="https://www.designculture.com.br/feed">Design Culture</source>
     </item>
     <item>
       <title>[IxDF — UX Daily] How to Design with AI: 5 Insights to Supercharge Your Work</title>
@@ -1215,6 +1145,16 @@ Because UX Magic is a dedicated deep dive on just the design portion of the prod
       <source url="https://www.smashingmagazine.com/feed/">Smashing Magazine</source>
     </item>
     <item>
+      <title>[UX Magazine] iPhone Casino Sites UK Guide ,  Smart Play Tips</title>
+      <link>https://uxmag.com/articles/iphone-casino-sites-uk-guide-smart-play-tips</link>
+      <guid isPermaLink="true">https://uxmag.com/articles/iphone-casino-sites-uk-guide-smart-play-tips</guid>
+      <pubDate>Wed, 09 Dec 2026 07:29:24 GMT</pubDate>
+      <description>&lt;p&gt;﻿iPhone Casino Sites UK Guide , Smart Play Tips How iPhone casino sites work for UK players iPhone casino sites are mobile gambling platforms designed around Apple hardware, Safari browsing, and app-style performance. For United Kingdom players, the practical question is not simply whether a site looks good on a phone, but whether it delivers&lt;/p&gt;
+&lt;p&gt;The post &lt;a href="https://uxmag.com/articles/iphone-casino-sites-uk-guide-smart-play-tips"&gt;iPhone Casino Sites UK Guide ,  Smart Play Tips&lt;/a&gt; appeared first on &lt;a href="https://uxmag.com"&gt;UX Magazine&lt;/a&gt;.&lt;/p&gt;</description>
+      <category>Publicações internacionais</category>
+      <source url="https://uxmag.com/feed">UX Magazine</source>
+    </item>
+    <item>
       <title>[Sidebar (curadoria diária)] How I use AI as a solo designer</title>
       <link>https://sidebar.io/out/25104?ref=rss</link>
       <guid isPermaLink="true">https://sidebar.io/out/25104?ref=rss</guid>
@@ -1267,15 +1207,6 @@ Because UX Magic is a dedicated deep dive on just the design portion of the prod
       <description>Figma Product Manager Ezra Mechaber shares how he uses AI to keep up with everyday work, and how his team’s experiments became a shared toolkit for other PMs.</description>
       <category>Publicações internacionais</category>
       <source url="https://www.figma.com/blog/feed/atom.xml">Figma Blog</source>
-    </item>
-    <item>
-      <title>[Design Culture] Xadrez, arte e design: do tabuleiro à parede</title>
-      <link>https://designculture.com.br/xadrez-arte-e-design-do-tabuleiro-a-parede/</link>
-      <guid isPermaLink="true">https://designculture.com.br/xadrez-arte-e-design-do-tabuleiro-a-parede/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:40:08 GMT</pubDate>
-      <description>Em 1952, Marcel Duchamp, artista e apaixonado jogador de xadrez, afirmou que nem todos os artistas são enxadristas, mas todos os enxadristas são artistas. Mais de sete décadas depois, essa&amp;#8230;</description>
-      <category>Brasil</category>
-      <source url="https://www.designculture.com.br/feed">Design Culture</source>
     </item>
     <item>
       <title>[UX Collective 🇧🇷 (artigos)] O problema do LinkedIn com jovens é de design</title>
@@ -1400,15 +1331,6 @@ Would love to hear from folks currently hiring or working on lean product teams�
       <source url="https://ux.stackexchange.com/feeds">UX Stack Exchange</source>
     </item>
     <item>
-      <title>[Design Culture] O que torna um gerador de vídeo com IA útil para teasers de jogos?</title>
-      <link>https://designculture.com.br/o-que-torna-um-gerador-de-video-com-ia-util-para-teasers-de-jogos/</link>
-      <guid isPermaLink="true">https://designculture.com.br/o-que-torna-um-gerador-de-video-com-ia-util-para-teasers-de-jogos/</guid>
-      <pubDate>Mon, 07 Dec 2026 15:43:27 GMT</pubDate>
-      <description>Um gerador de vídeo com IA é útil para teasers de jogos quando ajuda uma equipa a apresentar a identidade de um jogo de forma rápida e clara. Um bom&amp;#8230;</description>
-      <category>Brasil</category>
-      <source url="https://www.designculture.com.br/feed">Design Culture</source>
-    </item>
-    <item>
       <title>[UX Collective 🇧🇷 (artigos)] Sobre design também é tela, executar não é mais difícil, e IA de consórcio</title>
       <link>https://brasil.uxdesign.cc/sobre-design-tambem-e-tela-executar-nao-e-mais-dificil-e-ia-de-consorcio-0b572803735e?source=rss----6f71781500a4---4</link>
       <guid isPermaLink="true">https://brasil.uxdesign.cc/sobre-design-tambem-e-tela-executar-nao-e-mais-dificil-e-ia-de-consorcio-0b572803735e?source=rss----6f71781500a4---4</guid>
@@ -1418,13 +1340,37 @@ Would love to hear from folks currently hiring or working on lean product teams�
       <source url="https://brasil.uxdesign.cc/feed">UX Collective 🇧🇷 (artigos)</source>
     </item>
     <item>
-      <title>[Design Culture] Exemplos de Currículo Profissional que Chamam a Atenção dos Recrutadores</title>
-      <link>https://designculture.com.br/exemplos-de-curriculo-profissional-que-chamam-a-atencao-dos-recrutadores/</link>
-      <guid isPermaLink="true">https://designculture.com.br/exemplos-de-curriculo-profissional-que-chamam-a-atencao-dos-recrutadores/</guid>
-      <pubDate>Mon, 07 Dec 2026 12:50:45 GMT</pubDate>
-      <description>Um recrutador costuma olhar um currículo por poucos segundos antes de decidir se continua lendo. Nesse tempo curto, o seu documento precisa mostrar com clareza quem você é, o que&amp;#8230;</description>
+      <title>[UX Collective 🇧🇷 (newsletter)] Sobre design também é tela, executar não é mais difícil, e IA de consórcio</title>
+      <link>https://brasiluxdesign.substack.com/p/sobre-design-tambem-e-tela-executar</link>
+      <guid isPermaLink="true">https://brasiluxdesign.substack.com/p/sobre-design-tambem-e-tela-executar</guid>
+      <pubDate>Mon, 07 Dec 2026 15:01:39 GMT</pubDate>
+      <description>Curadoria semanal para designers &amp;#8212; que pensam e criam.</description>
       <category>Brasil</category>
-      <source url="https://www.designculture.com.br/feed">Design Culture</source>
+      <source url="https://brasiluxdesign.substack.com/feed">UX Collective 🇧🇷 (newsletter)</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] Materia-UI: A Final Fantasy VII UI component library</title>
+      <link>https://www.materia-ui.com/</link>
+      <guid isPermaLink="true">https://www.materia-ui.com/</guid>
+      <pubDate>Mon, 07 Dec 2026 14:32:15 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://www.materia-ui.com/"&gt;https://www.materia-ui.com/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50795676"&gt;https://news.ycombinator.com/item?id=50795676&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 786&lt;/p&gt;
+&lt;p&gt;# Comments: 163&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] Stolen HashiCorp release keys put Terraform and Vault users at risk</title>
+      <link>https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk</link>
+      <guid isPermaLink="true">https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk</guid>
+      <pubDate>Mon, 07 Dec 2026 10:15:31 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk"&gt;https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50793412"&gt;https://news.ycombinator.com/item?id=50793412&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 94&lt;/p&gt;
+&lt;p&gt;# Comments: 6&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
     <item>
       <title>[Sidebar (curadoria diária)] Product design in an AI world</title>
@@ -1461,43 +1407,6 @@ Would love to hear from folks currently hiring or working on lean product teams�
       <description>&lt;p&gt;Words on Hacker News, GitHub and AI Engineer talks since 2023, and which ones are still growing&lt;/p&gt;</description>
       <category>Publicações internacionais</category>
       <source url="https://sidebar.io/feed.xml">Sidebar (curadoria diária)</source>
-    </item>
-    <item>
-      <title>[UX Stack Exchange] How do you uncover real AI opportunities in discovery without users just asking for a chatbot?</title>
-      <link>https://ux.stackexchange.com/questions/155819/how-do-you-uncover-real-ai-opportunities-in-discovery-without-users-just-asking</link>
-      <guid isPermaLink="true">https://ux.stackexchange.com/questions/155819/how-do-you-uncover-real-ai-opportunities-in-discovery-without-users-just-asking</guid>
-      <pubDate>Sun, 06 Dec 2026 16:21:37 GMT</pubDate>
-      <description>&lt;p&gt;I’m a senior UXR at a mid-sized B2B SaaS company (around 300 people). Like everywhere else right now, our leadership wants to figure out where AI actually fits into our product—not just slapping a chatbot on the side to check a box, but solving real workflow bottlenecks.
-I’m running a discovery study next month to map out potential opportunities, and I'm hitting a bit of a wall with how to frame the sessions.
-Whenever I hint at AI or automation in interviews, one of three things happens:&lt;/p&gt;
-&lt;ol&gt;
-&lt;li&gt;People just ask for a &amp;quot;ChatGPT-style assistant&amp;quot; because that’s the mental model they know, even when they can't name a single prompt they'd actually type into it.&lt;/li&gt;
-&lt;li&gt;Users get guarded because they worry &amp;quot;automation&amp;quot; is code for replacing their headcount.&lt;/li&gt;
-&lt;li&gt;They focus on rare, complex edge cases instead of the mundane, repetitive stuff that actually eats up half their week.
-On the flip side, if I keep it strictly to traditional contextual inquiry and never mention AI, I mostly uncover standard UX debt—things like &amp;quot;this filter is clunky&amp;quot; or &amp;quot;I wish I could bulk-edit here.&amp;quot; That's great for our core roadmap, but it doesn't help me distinguish between a problem that needs better UI and a problem that actually calls for synthesis, pattern recognition, or predictive workflows.
-I’ve already tried the classic &amp;quot;magic wand&amp;quot; questions (&amp;quot;if you could automate one part of your day...&amp;quot;), and it usually just gets me surface-level stuff like &amp;quot;make CSV exports faster.&amp;quot;
-For other researchers who’ve run generative research specifically aimed at AI product strategy: how are you structuring your interviews or observation tasks? Are there specific prompts, artifacts, or frameworks you use to spot genuine AI use cases (and gauge where users actually trust automation) without leading the witness?&lt;/li&gt;
-&lt;/ol&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://ux.stackexchange.com/feeds">UX Stack Exchange</source>
-    </item>
-    <item>
-      <title>[IxDF — UX Daily] How We Use Long-Term Memory and How it Informs Us Who We Are</title>
-      <link>https://ixdf.org/literature/article/how-long-term-memory-informs-us-who-we-are</link>
-      <guid isPermaLink="true">https://ixdf.org/literature/article/how-long-term-memory-informs-us-who-we-are</guid>
-      <pubDate>Sun, 06 Dec 2026 14:00:00 GMT</pubDate>
-      <description>The sensory, short-term, and long-term components of memory come from the well-established multi-store model of memory, first proposed by Atkinson and Shiffrin in the late 1960s (see below for the original paper). While not without its detractors, it is still the most commonly accepted description of how our memories work. The diagram shows the relationships between the three stores and the activities or events that “progress” memories from shorter-term stores, eventually to long-term memory, while considering factors such as color blindness to ensure accessibility in visual representations.In this clip Professor of HCI, Alan Dix discusses long-term memory and some of the transitions between...</description>
-      <category>Publicações internacionais</category>
-      <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
-    </item>
-    <item>
-      <title>[IxDF — UX Daily] What is Sensory Memory and How Does it Work?</title>
-      <link>https://ixdf.org/literature/article/what-is-sensory-memory-and-how-does-it-work</link>
-      <guid isPermaLink="true">https://ixdf.org/literature/article/what-is-sensory-memory-and-how-does-it-work</guid>
-      <pubDate>Sun, 06 Dec 2026 13:00:00 GMT</pubDate>
-      <description>Sensory memory isn’t a “true” type of memory because it doesn’t involve the hippocampus, which is the part of the brain where most conscious memory is stored. However, we’d be a bit lost without sensory memory since, without it, we wouldn’t be able to use our senses in a meaningful way.For example, a flat panel display, like those used with most modern technology, can show around 60 frames (separate full-screen images) per second. Imagine not being able to remember what you were looking at from one frame to the next. Designers must consider  factors like low vision and color blindness to ensure all users can interpret the information effectively.Hearing is even more temporal (time-related) s...</description>
-      <category>Publicações internacionais</category>
-      <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
     </item>
   </channel>
 </rss>
