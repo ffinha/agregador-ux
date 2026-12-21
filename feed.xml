@@ -5,7 +5,76 @@
     <link>https://ffinha.github.io/agregador-ux/feed.xml</link>
     <description>Feed agregado de publicações e fóruns de UI/UX (Brasil e internacional).</description>
     <language>pt-br</language>
-    <lastBuildDate>Sun, 20 Dec 2026 23:38:17 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:48:02 GMT</lastBuildDate>
+    <item>
+      <title>[Sidebar (curadoria diária)] My new job is figuring out my new job</title>
+      <link>https://sidebar.io/out/50264?ref=rss</link>
+      <guid isPermaLink="true">https://sidebar.io/out/50264?ref=rss</guid>
+      <pubDate>Mon, 21 Dec 2026 05:01:00 GMT</pubDate>
+      <description>&lt;p&gt;Can software engineers harness AI for speed and control?&lt;/p&gt;</description>
+      <category>Publicações internacionais</category>
+      <source url="https://sidebar.io/feed.xml">Sidebar (curadoria diária)</source>
+    </item>
+    <item>
+      <title>[Sidebar (curadoria diária)] What we want from work in 2026</title>
+      <link>https://sidebar.io/out/50261?ref=rss</link>
+      <guid isPermaLink="true">https://sidebar.io/out/50261?ref=rss</guid>
+      <pubDate>Mon, 21 Dec 2026 05:01:00 GMT</pubDate>
+      <description>&lt;p&gt;42% of designers and PMs aren't satisfied at work, four in ten are burnt out, and enjoying the work matters most, with purpose and fair pay about equal.&lt;/p&gt;</description>
+      <category>Publicações internacionais</category>
+      <source url="https://sidebar.io/feed.xml">Sidebar (curadoria diária)</source>
+    </item>
+    <item>
+      <title>[Sidebar (curadoria diária)] Good Rag</title>
+      <link>https://sidebar.io/out/50262?ref=rss</link>
+      <guid isPermaLink="true">https://sidebar.io/out/50262?ref=rss</guid>
+      <pubDate>Mon, 21 Dec 2026 05:01:00 GMT</pubDate>
+      <description>&lt;p&gt;An automated typesetting tool for better paragraph rags.&lt;/p&gt;</description>
+      <category>Publicações internacionais</category>
+      <source url="https://sidebar.io/feed.xml">Sidebar (curadoria diária)</source>
+    </item>
+    <item>
+      <title>[Sidebar (curadoria diária)] Clackety</title>
+      <link>https://sidebar.io/out/50263?ref=rss</link>
+      <guid isPermaLink="true">https://sidebar.io/out/50263?ref=rss</guid>
+      <pubDate>Mon, 21 Dec 2026 05:01:00 GMT</pubDate>
+      <description>&lt;p&gt;Try 23 mechanical keyboard sounds. Pick sites in Chrome or add typing sounds to your app with the Clackety JavaScript library.&lt;/p&gt;</description>
+      <category>Publicações internacionais</category>
+      <source url="https://sidebar.io/feed.xml">Sidebar (curadoria diária)</source>
+    </item>
+    <item>
+      <title>[Sidebar (curadoria diária)] Learning depth</title>
+      <link>https://sidebar.io/out/50260?ref=rss</link>
+      <guid isPermaLink="true">https://sidebar.io/out/50260?ref=rss</guid>
+      <pubDate>Mon, 21 Dec 2026 05:01:00 GMT</pubDate>
+      <description>&lt;p&gt;An L0 to L3 scale for how much a product team's worldview shifts from experience, and how tools and processes can cap that learning.&lt;/p&gt;</description>
+      <category>Publicações internacionais</category>
+      <source url="https://sidebar.io/feed.xml">Sidebar (curadoria diária)</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] Anthropic to block Claude from being used to pretrain new AI models</title>
+      <link>https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html</link>
+      <guid isPermaLink="true">https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html</guid>
+      <pubDate>Mon, 21 Dec 2026 01:30:52 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"&gt;https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50984048"&gt;https://news.ycombinator.com/item?id=50984048&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 307&lt;/p&gt;
+&lt;p&gt;# Comments: 58&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] Unexpected goal drift during use of an internal model</title>
+      <link>https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/</link>
+      <guid isPermaLink="true">https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/</guid>
+      <pubDate>Sun, 20 Dec 2026 23:00:07 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"&gt;https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50982847"&gt;https://news.ycombinator.com/item?id=50982847&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 183&lt;/p&gt;
+&lt;p&gt;# Comments: 149&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
     <item>
       <title>[Hacker News — UX (50+ pontos)] Rozz Games quits the game industry after someone used ChatGPT to clone his game</title>
       <link>https://twitter.com/IndieGameJoe/status/2134655237818294442</link>
@@ -13,8 +82,8 @@
       <pubDate>Sun, 20 Dec 2026 17:35:58 GMT</pubDate>
       <description>&lt;p&gt;Article URL: &lt;a href="https://twitter.com/IndieGameJoe/status/2134655237818294442"&gt;https://twitter.com/IndieGameJoe/status/2134655237818294442&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50979301"&gt;https://news.ycombinator.com/item?id=50979301&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 80&lt;/p&gt;
-&lt;p&gt;# Comments: 88&lt;/p&gt;</description>
+&lt;p&gt;Points: 83&lt;/p&gt;
+&lt;p&gt;# Comments: 91&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
@@ -52,8 +121,8 @@
       <pubDate>Sun, 20 Dec 2026 11:13:15 GMT</pubDate>
       <description>&lt;p&gt;Article URL: &lt;a href="https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg"&gt;https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50975635"&gt;https://news.ycombinator.com/item?id=50975635&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 634&lt;/p&gt;
-&lt;p&gt;# Comments: 320&lt;/p&gt;</description>
+&lt;p&gt;Points: 712&lt;/p&gt;
+&lt;p&gt;# Comments: 355&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
@@ -73,8 +142,8 @@
       <pubDate>Sat, 19 Dec 2026 03:48:35 GMT</pubDate>
       <description>&lt;p&gt;Article URL: &lt;a href="https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter"&gt;https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50961166"&gt;https://news.ycombinator.com/item?id=50961166&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 427&lt;/p&gt;
-&lt;p&gt;# Comments: 234&lt;/p&gt;</description>
+&lt;p&gt;Points: 432&lt;/p&gt;
+&lt;p&gt;# Comments: 239&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
@@ -107,6 +176,15 @@
       <description>These 10 user-experience articles published in 2026 were the most popular at launch.</description>
       <category>Publicações internacionais</category>
       <source url="https://www.nngroup.com/feed/rss/">Nielsen Norman Group</source>
+    </item>
+    <item>
+      <title>[IxDF — UX Daily] Let’s Democratize Design Education Together: IxDF's Educational Partners</title>
+      <link>https://ixdf.org/literature/article/ixdf-educational-partners</link>
+      <guid isPermaLink="true">https://ixdf.org/literature/article/ixdf-educational-partners</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 GMT</pubDate>
+      <description>“Partnership is not a posture but a process—a continuous process that grows stronger each year as we devote ourselves to common tasks.”— John F. Kennedy, Address in the Assembly Hall at the Paulskirche in FrankfurtYou might be wondering, what is an Interaction Design Foundation (IxDF) Educational Partner? And you’d be right to ask! Our Educational Partners, or “EPs” as the IxDF team refers to them, are members of our amazing partnership program. They include an exclusive group of people, organizations, blogs, and influencers in the user experience (UX) design and e-learning industries.&amp;nbsp;We’re proud to partner with those in the community who directly support and align with the IxDF’s main...</description>
+      <category>Publicações internacionais</category>
+      <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
     </item>
     <item>
       <title>[Codrops] Technology as Emotion: Building the Emotion Agency Website as a Single World</title>
@@ -214,8 +292,8 @@
       <pubDate>Thu, 17 Dec 2026 18:56:02 GMT</pubDate>
       <description>&lt;p&gt;Article URL: &lt;a href="https://newsletter.kentbeck.com/p/human-need-beauty"&gt;https://newsletter.kentbeck.com/p/human-need-beauty&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50940676"&gt;https://news.ycombinator.com/item?id=50940676&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 56&lt;/p&gt;
-&lt;p&gt;# Comments: 17&lt;/p&gt;</description>
+&lt;p&gt;Points: 65&lt;/p&gt;
+&lt;p&gt;# Comments: 20&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
@@ -266,6 +344,15 @@
       <description>&lt;h4&gt;Passei +88h jogando e analisando cada menu do jogo — e isso que aprendi sobre vieses cognitivos, design persuasivo e manipular e guiar.&lt;/h4&gt;&lt;figure&gt;&lt;img alt="Capa do artigo em fundo azul. À esquerda, o título “O que a interface de Persona 3: Reload faz com a sua cabeça”, o subtítulo “Uma Análise de Vieses Cognitivos e Princípios Psicológicos no Design de Interfaces de Persona 3: Reload”, o logo do jogo e o nome do autor, Pedro Carvalho Lira. À direita, o protagonista do jogo, de cabelo azul-escuro caindo sobre um olho e olhos ciano. Ele veste o uniforme escolar escuro com a braçadeira vermelha da S.E.E.S. e tem um fone com tocador de música pendurado" src="https://cdn-images-1.medium.com/max/1024/1*yyKFyNsbJ7mUdDjML-kO1A.png" /&gt;&lt;figcaption&gt;Capa: Pedro Carvalho Lira, com arte oficial de Persona 3: Reload (Atlus, 2024).&lt;/figcaption&gt;&lt;/figure&gt;&lt;blockquote&gt;Esse trabalho virou a monografia Interfaces Cognitivas e, depois, um artigo — Psicologia no Design em Jogos: a arquitetura de escolha e o engajamento do usuário em Persona 3: Reload — apresentado no 16º P&amp;amp;D Design, em Recife.&lt;/blockquote&gt;&lt;blockquote&gt;Este texto é a versão sem ABNT dessa pesquisa.&lt;/blockquote&gt;&lt;p&gt;Se você já jogou &lt;em&gt;Persona 3: Reload&lt;/em&gt;, provavelmente lembra da interface antes de lembrar de muita coisa da história. Os menus inclinados, o azul elétrico, as cartas de tarô girando na tela depois de cada luta. É o tipo de UI que faz designer parar o jogo só para tirar print.&lt;/p&gt;&lt;p&gt;Foi exatamente isso que me fez escolher o jogo como objeto do meu &lt;em&gt;Trabalho de Conclusão de Curso&lt;/em&gt; no Bacharelado em Design da &lt;em&gt;CESAR School&lt;/em&gt;, defendido em julho de 2026 com orientação do Prof. Eduardo Oliveira.&lt;/p&gt;&lt;p&gt;A pergunta que guiou a pesquisa era simples de formular e difícil de responder:&lt;/p&gt;&lt;blockquote&gt;&lt;strong&gt;De que forma uma interface tão bonita também orienta a atenção e as decisões de quem joga?&lt;/strong&gt;&lt;/blockquote&gt;&lt;p&gt;­&lt;/p&gt;&lt;h3&gt;A interface deixou de ser só um painel de dados&lt;/h3&gt;&lt;p&gt;Durante muito tempo, UI de jogo era basicamente barra de vida, pontuação e um menu em caixa cinza. Hoje ela é uma camada de mediação: organiza informação, conta história e, principalmente, participa das escolhas do jogador.&lt;/p&gt;&lt;p&gt;As heurísticas clássicas de usabilidade, como as de Nielsen, explicam bem se uma interface é clara e eficiente — mas elas não explicam tudo.&lt;/p&gt;&lt;p&gt;Para entender por que certas telas “puxam” o seu olhar ou a sua decisão, precisei recorrer à psicologia cognitiva e à economia comportamental.&lt;/p&gt;&lt;p&gt;­&lt;/p&gt;&lt;h4&gt;Sistema 1, Sistema 2 e o jogador no meio&lt;/h4&gt;&lt;p&gt;A base teórica do trabalho é a teoria do processamento dual, popularizada por Daniel Kahneman em &lt;em&gt;Rápido e Devagar&lt;/em&gt;:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Sistema 1:&lt;/strong&gt; rápido, automático, intuitivo. Funciona com atalhos mentais, as famosas heurísticas.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Sistema 2:&lt;/strong&gt; lento, deliberativo, esforçado. É o que você usa para fazer contas ou comparar opções com calma.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Um jogo de combate em turnos com dezenas de menus poderia facilmente sobrecarregar o Sistema 2. Uma boa interface faz o contrário: reduz o esforço deliberativo e deixa o jogador decidir rápido.&lt;/p&gt;&lt;p&gt;O ponto é que esses mesmos atalhos estão sujeitos a vieses; e é aí que &lt;em&gt;design&lt;/em&gt; e &lt;em&gt;persuasão &lt;/em&gt;começam a se misturar.&lt;/p&gt;&lt;p&gt;Outros conceitos que usei na análise:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;Efeito von Restorff (saliência):&lt;/strong&gt; entre elementos parecidos, o que é diferente é o mais notado e lembrado.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Lei de Miller:&lt;/strong&gt; a memória de trabalho segura poucos itens por vez, então agrupar informação (chunking) alivia a carga.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Efeito Estética-Usabilidade:&lt;/strong&gt; o que é bonito tende a parecer mais fácil de usar.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Ancoragem e enquadramento, reforço variável e escassez:&lt;/strong&gt; vieses ligados a como comparamos valores, como reagimos a recompensas imprevisíveis e como valorizamos o que é limitado.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;­&lt;/p&gt;&lt;h3&gt;Como a pesquisa foi feita&lt;/h3&gt;&lt;p&gt;Foi um estudo de caso qualitativo, exploratório e descritivo.&lt;/p&gt;&lt;p&gt;Joguei a versão de PC entre setembro de 2025 e março de 2026, somando &lt;strong&gt;mais de 88 horas de observação sistemática&lt;/strong&gt;, com capturas de tela de tudo que importava.&lt;/p&gt;&lt;p&gt;O recorte ficou em quatro contextos:&lt;/p&gt;&lt;ol&gt;&lt;li&gt;O HUD de combate,&lt;/li&gt;&lt;li&gt;Os submenus de inventário e equipamento,&lt;/li&gt;&lt;li&gt;A tela de recompensas pós-batalha (a Hora das Cartas), e&lt;/li&gt;&lt;li&gt;O calendário.&lt;/li&gt;&lt;/ol&gt;&lt;p&gt;Cada tela foi analisada pelo framework &lt;strong&gt;MDA&lt;/strong&gt; &lt;em&gt;(Mechanics, Dynamics, Aesthetics)&lt;/em&gt; e depois relacionada às categorias cognitivas. As associações foram revisadas pelo meu orientador até chegarmos a consenso.&lt;/p&gt;&lt;blockquote&gt;Um aviso importante, que repito no artigo inteiro: &lt;strong&gt;são associações &lt;em&gt;teóricas&lt;/em&gt;, não &lt;em&gt;provas de causa e efeito&lt;/em&gt;. &lt;/strong&gt;Não medi tempo de reação, não usei eye-tracking e não testei com outros jogadores.&lt;/blockquote&gt;&lt;blockquote&gt;O que a pesquisa mostra é como a interface &lt;em&gt;pode &lt;/em&gt;ser interpretada à luz desses conceitos.&lt;/blockquote&gt;&lt;p&gt;­&lt;/p&gt;&lt;h3&gt;1. O HUD de combate e a arte de chamar atenção&lt;/h3&gt;&lt;figure&gt;&lt;img alt="Duas capturas de combate de Persona 3: Reload. Os comandos Persona, Item, Atacar e Ataque Total aparecem inclinados, em azul, ciano e branco, ao redor do personagem, sobre um cenário de cores apagadas." src="https://cdn-images-1.medium.com/max/1024/1*pqngPwSoSGgkAP79A7_Jog.png" /&gt;&lt;figcaption&gt;&lt;em&gt;Comandos de batalha em alto contraste sobre um cenário menos saturado. Fonte: Persona 3: Reload (Atlus, 2024), capturas do autor.&lt;/em&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;p&gt;A primeira coisa que salta aos olhos é que os &lt;strong&gt;comandos de batalha não ficam presos numa caixa no canto da tela&lt;/strong&gt;. Eles surgem ao redor do personagem ativo, inclinados, em movimento.&lt;/p&gt;&lt;p&gt;O cenário e os inimigos têm saturação mais baixa. As ações importantes, como o &lt;em&gt;“Ataque Total”&lt;/em&gt; e o menu de Persona, aparecem em azul, ciano e branco com muito contraste. É o &lt;em&gt;Efeito von Restorff&lt;/em&gt; aplicado: o que você precisa ver é o que mais se destaca.&lt;/p&gt;&lt;p&gt;Na prática, isso pode facilitar a identificação rápida das opções e diminuir aquela busca visual deliberada, deixando o combate fluir no ritmo do Sistema 1.&lt;/p&gt;&lt;p&gt;­&lt;/p&gt;&lt;h3&gt;2. Inventários: muita informação, pouca sobrecarga&lt;/h3&gt;&lt;figure&gt;&lt;img alt="Quatro capturas do menu: a lista principal com Equipamento em destaque, a escolha do personagem, o equipamento atual do protagonista Coxa e a lista de armas com setas comparando atributos." src="https://cdn-images-1.medium.com/max/1024/1*1jRYQ8NYVfspJEzIr8RpMA.png" /&gt;&lt;figcaption&gt;&lt;em&gt;Do menu principal à troca de armas: informação agrupada em blocos e cartões que se expandem. Fonte: Persona 3: Reload (Atlus, 2024), capturas do autor.&lt;/em&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;p&gt;&lt;em&gt;RPG&lt;/em&gt; geralmente tem muita informação: itens, atributos, equipamentos, habilidades. &lt;em&gt;Persona 3: Reload&lt;/em&gt; organiza tudo em blocos semânticos bem separados, o que conversa diretamente com a &lt;em&gt;Lei de Miller&lt;/em&gt;.&lt;/p&gt;&lt;p&gt;Em vez de listas secas, a UI usa cartões estilizados que se expandem quando selecionados, acompanhados de animações da silhueta do protagonista. Aqui entra o &lt;em&gt;Efeito Estética-Usabilidade&lt;/em&gt;: navegar por submenus, que normalmente é a parte chata de um RPG, ganha uma apresentação tão elaborada que tende a parecer mais leve.&lt;/p&gt;&lt;p&gt;Na comparação de equipamentos, a interface usa os atributos atuais do personagem como referência e mostra ganho ou perda com números e setas. É &lt;em&gt;ancoragem&lt;/em&gt; e &lt;em&gt;enquadramento &lt;/em&gt;a serviço da clareza: você não precisa fazer conta, a tela já entrega a leitura pronta.&lt;/p&gt;&lt;figure&gt;&lt;img alt="Tela de troca de arma. A arma atual, Lâmina Translúcida, tem ataque 282. As armas mais fortes mostram setas azuis para cima, como Excalibur com 330, e as mais fracas, setas vermelhas para baixo, como Onimaru Kunitsuna com 125." src="https://cdn-images-1.medium.com/max/1024/1*89cTw1cISsxZ5z_ibB5vrw.png" /&gt;&lt;figcaption&gt;&lt;em&gt;A arma atual vira a âncora: setas e números mostram na hora o que se ganha ou perde. Fonte: Persona 3: Reload (Atlus, 2024), captura do autor.&lt;/em&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;p&gt;­&lt;/p&gt;&lt;h3&gt;3. A Hora das Cartas e o reforço variável&lt;/h3&gt;&lt;figure&gt;&lt;img alt="Duas capturas em sequência: o texto Hora das Cartas repetido em diagonal sobre fundo azul e, depois, cinco cartas de tarô dispostas na tela." src="https://cdn-images-1.medium.com/max/1024/1*U4mXQ8-AB1-JfYmh4L57cA.png" /&gt;&lt;figcaption&gt;&lt;em&gt;A transição pós-combate anuncia a Hora das Cartas. Fonte: Persona 3: Reload (Atlus, 2024), capturas do autor.&lt;/em&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;figure&gt;&lt;img alt="Cinco cartas de tarô flutuando sobre fundo azul. A carta central, de Ouros, está selecionada, com a descrição Dinheiro mais, obter dinheiro. Abaixo, a barra Impulso de Arcano." src="https://cdn-images-1.medium.com/max/1024/1*A5WdKf63SbsvD40Nyvk_jA.png" /&gt;&lt;figcaption&gt;&lt;em&gt;Cinco cartas, cinco recompensas possíveis, e um pouco de incerteza em cada escolha. Fonte: Persona 3: Reload (Atlus, 2024), captura do autor.&lt;/em&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;p&gt;Depois de cada batalha, cartas de tarô flutuam na tela, representando recompensas diferentes: novas Personas, dinheiro, experiência, cura, bônus. Elas giram, brilham, embaralham e, às vezes, aparece um bônus surpresa.&lt;/p&gt;&lt;p&gt;Esse é o ponto mais interessante (e mais delicado) da análise:&lt;/p&gt;&lt;p&gt;Recompensas imprevisíveis são o princípio do &lt;strong&gt;&lt;em&gt;reforço variável&lt;/em&gt;&lt;/strong&gt;, estudado no condicionamento operante. É o mesmo mecanismo por trás de caça-níqueis e &lt;em&gt;loot boxes&lt;/em&gt;: a incerteza alimenta a expectativa.&lt;/p&gt;&lt;p&gt;A diferença em &lt;em&gt;Persona 3: Reload&lt;/em&gt; é que tudo acontece dentro de um sistema fechado, sem dinheiro real envolvido, e o jogo deixa claros os requisitos para conseguir as recompensas.&lt;/p&gt;&lt;p&gt;O mecanismo está lá, mas a serviço da surpresa e da descoberta, não da extração financeira.&lt;/p&gt;&lt;p&gt;­&lt;/p&gt;&lt;h3&gt;4. O calendário e o medo de perder o dia&lt;/h3&gt;&lt;figure&gt;&lt;img alt="Duas capturas do calendário de setembro. O dia marcado avança de 6 para 7, os dias exibem ícones de fases da lua e, ao lado, aparece a lista de empregos disponíveis." src="https://cdn-images-1.medium.com/max/1024/1*gzlsyxy_ZG1XXTOwmFxyyg.png" /&gt;&lt;figcaption&gt;&lt;em&gt;O calendário sempre à vista: cada dia que passa fica marcado, e a lua cheia se aproxima. Fonte: Persona 3: Reload (Atlus, 2024), capturas do autor.&lt;/em&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;p&gt;O coração de Persona 3 é o tempo. Você tem um número finito de dias, cada um dividido em turnos, para estudar, criar laços com outros personagens (os &lt;em&gt;Social Links&lt;/em&gt;), melhorar atributos ou explorar o &lt;em&gt;Tartarus&lt;/em&gt;.&lt;/p&gt;&lt;p&gt;O calendário fica sempre visível, com as fases da lua marcando a contagem regressiva para os eventos de lua cheia. Essa presença constante deixa explícita a limitação de tempo, e aqui o conceito é o &lt;strong&gt;&lt;em&gt;viés de escassez&lt;/em&gt;&lt;/strong&gt;: o que parece limitado ganha mais valor. Some a isso a &lt;em&gt;aversão à perda,&lt;/em&gt; e você tem um jogador planejando cada microdecisão com medo de desperdiçar um dia. Sim, FOMO.&lt;/p&gt;&lt;p&gt;Um detalhe que mudou minha leitura ao longo da pesquisa: no caso dos Social Links, a urgência não é criada pela interface. Ela pertence à estrutura narrativa e ao sistema de calendário. A UI faz outra coisa, que é sinalizar no cenário quem está disponível naquele turno.&lt;/p&gt;&lt;p&gt;Isso poupa o jogador de decorar horários ou sair procurando &lt;em&gt;NPCs&lt;/em&gt;, e reduz a fadiga de decisão.&lt;/p&gt;&lt;blockquote&gt;A interface não fabrica a escassez, ela ajuda você a lidar com ela.&lt;/blockquote&gt;&lt;p&gt;­&lt;/p&gt;&lt;h3&gt;Nudge ou dark pattern?&lt;/h3&gt;&lt;p&gt;Essa é a discussão que, para mim, justifica todo o trabalho.&lt;/p&gt;&lt;p&gt;Thaler e Sunstein chamam de &lt;em&gt;nudges&lt;/em&gt; as intervenções sutis que guiam o comportamento sem tirar a liberdade de escolha. Do outro lado estão os &lt;em&gt;deceptive patterns&lt;/em&gt;, termo de Harry Brignull para interfaces feitas para enganar o usuário e levá-lo a decisões que não o beneficiam. A linha entre os dois é &lt;em&gt;fina e,&lt;/em&gt; muitas vezes, não está na técnica, mas no objetivo.&lt;/p&gt;&lt;p&gt;&lt;em&gt;Persona 3: Reload&lt;/em&gt; usa mecanismos poderosos, como reforço variável e escassez percebida. Mas faz isso com alguns cuidados que considero bons exemplos de design responsável:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;A escassez tem justificativa narrativa clara (a contagem para a lua cheia).&lt;/li&gt;&lt;li&gt;As regras, as condições de progressão e os dias importantes são comunicados com antecedência.&lt;/li&gt;&lt;li&gt;O recurso de rede (&lt;em&gt;Network Feature&lt;/em&gt;), que mostra o que outros jogadores fizeram naquele mesmo dia, funciona como um nudge que alivia a ansiedade de “otimizar tudo” sem tirar o controle de quem joga.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Não há dinheiro real&lt;/strong&gt; atrelado às recompensas aleatórias.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;O problema é que essas mesmas técnicas são transplantadas, quase sem filtro, para jogos mobile free-to-play com mecânicas de gacha, onde o objetivo passa a ser a extração financeira compulsiva.&lt;/p&gt;&lt;p&gt;O mecanismo é o mesmo, mas o que muda é a &lt;em&gt;quem&lt;/em&gt; ele serve.&lt;/p&gt;&lt;p&gt;­&lt;/p&gt;&lt;h3&gt;O que levo disso como designer&lt;/h3&gt;&lt;p&gt;A principal conclusão é que dá para mapear vieses cognitivos em elementos concretos de uma interface, e que eles podem tanto &lt;em&gt;melhorar&lt;/em&gt; a experiência quanto &lt;em&gt;comprometer a autonomia&lt;/em&gt; de quem usa.&lt;/p&gt;&lt;p&gt;Daí saíram algumas recomendações práticas que valem para jogos e para qualquer produto digital:&lt;/p&gt;&lt;ol&gt;&lt;li&gt;&lt;strong&gt;Dê feedback imediato&lt;/strong&gt;, mas sem mascarar probabilidades ou criar expectativas irreais.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Se usar escassez, seja honesto:&lt;/strong&gt; deixe as condições claras e não invente urgência falsa.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Teste com pessoas reais&lt;/strong&gt; e meça o efeito comportamental das suas decisões de UI.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Seja transparente&lt;/strong&gt; sobre chances, custos e limites, principalmente quando há dinheiro envolvido.&lt;/li&gt;&lt;/ol&gt;&lt;p&gt;O designer contemporâneo precisa entender como a mente funciona. Mas entender os atalhos que as pessoas usam traz junto a responsabilidade de não usá-los contra elas.&lt;/p&gt;&lt;p&gt;­&lt;/p&gt;&lt;h3&gt;Limitações e próximos passos&lt;/h3&gt;&lt;p&gt;Como todo estudo qualitativo, este tem limites claros:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;a coleta foi feita por um único pesquisador,&lt;/li&gt;&lt;li&gt;não houve testes com jogadores,&lt;/li&gt;&lt;li&gt;nem métricas comportamentais ou fisiológicas.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;O próximo passo natural seria levar essas hipóteses para o laboratório, com &lt;em&gt;eye-tracking&lt;/em&gt;, tempo de decisão e outras medidas, para ver o que de fato acontece com a atenção e o comportamento de quem joga.&lt;/p&gt;&lt;p&gt;Se você trabalha com UX, game design ou pesquisa e quer trocar ideia sobre o tema, me chama. E, se quiser ler a versão acadêmica completa, o artigo está nos anais do 16º P&amp;amp;D Design. Para rápido acesso, basta clicar &lt;a href="https://drive.google.com/file/d/1txYRTPjDrU3LvLW0Tc6P5vglt4p1jbBK/view"&gt;aqui&lt;/a&gt;!&lt;/p&gt;&lt;p&gt;&lt;a href="https://drive.google.com/file/d/1txYRTPjDrU3LvLW0Tc6P5vglt4p1jbBK/view"&gt;Psicologia no design em jogos - Versão Final - Pedro Lira.pdf&lt;/a&gt;&lt;/p&gt;&lt;blockquote&gt;Pedro Carvalho Lira (Coxa) é Product Designer e UX/UI Designer, bacharel em Design pela CESAR School. &lt;a href="https://coxa.figma.site/"&gt;Portfólio&lt;/a&gt;.&lt;/blockquote&gt;&lt;blockquote&gt;Pesquisa desenvolvida com orientação e coautoria de Eduardo José Gonçalves de Oliveira, M.Sc. (CESAR School).&lt;/blockquote&gt;&lt;h3&gt;Referências&lt;/h3&gt;&lt;h4&gt;Artigos e trabalhos:&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;TVERSKY, Amos; KAHNEMAN, Daniel (1974). Judgment under uncertainty: heuristics and biases. &lt;em&gt;Science&lt;/em&gt;, 185(4157), 1124–1131. &lt;a href="https://doi.org/10.1126/science.185.4157.1124"&gt;DOI&lt;/a&gt; · &lt;a href="https://apps.dtic.mil/sti/pdfs/AD0767426.pdf"&gt;versão de 1973 (acesso aberto, DTIC)&lt;/a&gt;&lt;/li&gt;&lt;li&gt;SAMUELSON, William; ZECKHAUSER, Richard (1988). Status quo bias in decision making. &lt;em&gt;Journal of Risk and Uncertainty&lt;/em&gt;, 1(1), 7–59. &lt;a href="https://doi.org/10.1007/BF00055564"&gt;DOI&lt;/a&gt;&lt;/li&gt;&lt;li&gt;FOGG, B. J. (2009). A behavior model for persuasive design. &lt;em&gt;Persuasive ’09&lt;/em&gt;, ACM. &lt;a href="https://doi.org/10.1145/1541948.1541999"&gt;DOI&lt;/a&gt; · &lt;a href="https://behaviordesign.stanford.edu/resources/fogg-behavior-model"&gt;Fogg Behavior Model (Stanford)&lt;/a&gt;&lt;/li&gt;&lt;li&gt;BOSTAN, Barbaros (2009). Player motivations: a psychological perspective. &lt;em&gt;Computers in Entertainment&lt;/em&gt;, 7(2). &lt;a href="https://doi.org/10.1145/1541895.1541902"&gt;DOI&lt;/a&gt; · &lt;a href="https://www.researchgate.net/publication/220686151_Player_motivations_A_psychological_perspective"&gt;ResearchGate&lt;/a&gt;&lt;/li&gt;&lt;li&gt;DETERDING, Sebastian et al. (2011). From game design elements to gamefulness: defining “gamification”. &lt;em&gt;MindTrek ’11&lt;/em&gt;, ACM. &lt;a href="https://doi.org/10.1145/2181037.2181040"&gt;DOI&lt;/a&gt; · &lt;a href="https://www.researchgate.net/publication/230854710_From_Game_Design_Elements_to_Gamefulness_Defining_Gamification"&gt;ResearchGate&lt;/a&gt;&lt;/li&gt;&lt;li&gt;MARTINEZ, Lucas L.; BERNARDINO, Maicon (2024). Vieses cognitivos aplicados ao design: influência na experiência do usuário. ERES/SBC. &lt;a href="https://sol.sbc.org.br/index.php/eres/article/view/31849"&gt;acesso aberto (SBC OpenLib)&lt;/a&gt;&lt;/li&gt;&lt;li&gt;ASSUNÇÃO NETO, José A.; MOREIRA, Victor K. A. (2025). Aplicações dos vieses cognitivos no UX/UI design: uma perspectiva de neuromarketing. UNEB. &lt;a href="https://saberaberto.uneb.br/bitstreams/e1717213-d529-4146-8c18-e3ff73fdc47a/download"&gt;PDF (Saber Aberto UNEB)&lt;/a&gt;&lt;/li&gt;&lt;li&gt;SOUZA FILHO, Marcos R. T. (2019). Validação das estratégias de verificação de usabilidade para smartphones com foco no usuário idoso. Dissertação, UFPE. &lt;a href="https://repositorio.ufpe.br/handle/123456789/35986"&gt;Repositório UFPE&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h4&gt;Livros:&lt;/h4&gt;&lt;ul&gt;&lt;li&gt;ARIELY, Dan (2008). &lt;em&gt;Previsivelmente irracional&lt;/em&gt;. Elsevier.&lt;/li&gt;&lt;li&gt;THALER, Richard H. (2015). &lt;em&gt;Misbehaving: the making of behavioral economics&lt;/em&gt;. W. W. Norton.&lt;/li&gt;&lt;li&gt;CSIKSZENTMIHALYI, Mihaly (1990). &lt;em&gt;Flow: the psychology of optimal experience&lt;/em&gt;. Harper Perennial.&lt;/li&gt;&lt;li&gt;NORMAN, Donald A. (2013). &lt;em&gt;The design of everyday things&lt;/em&gt;. Ed. revista. Basic Books.&lt;/li&gt;&lt;li&gt;SCHELL, Jesse (2011). &lt;em&gt;A arte de game design&lt;/em&gt;. Elsevier.&lt;/li&gt;&lt;li&gt;HODENT, Celia (2017). &lt;em&gt;The gamer’s brain: how neuroscience and UX can impact video game design&lt;/em&gt;. CRC Press.&lt;/li&gt;&lt;li&gt;GARRETT, Jesse James (2010). &lt;em&gt;The elements of user experience&lt;/em&gt;. New Riders.&lt;/li&gt;&lt;li&gt;GEE, James Paul (2003). &lt;em&gt;What video games have to teach us about learning and literacy&lt;/em&gt;. Palgrave Macmillan.&lt;/li&gt;&lt;li&gt;DUTRA, Rian (2022). &lt;em&gt;Enviesados: psicologia e vieses cognitivos no design&lt;/em&gt;. Clube de Autores.&lt;/li&gt;&lt;/ul&gt;&lt;h4&gt;Sobre o jogo:&lt;/h4&gt;&lt;p&gt;ATLUS; SEGA (2024). &lt;em&gt;Persona 3 Reload&lt;/em&gt;. &lt;a href="https://persona.atlus.com/p3r/index.html?lang=en"&gt;Site oficial&lt;/a&gt; · &lt;a href="https://www.rpgfan.com/game/persona-3-reload/"&gt;galeria de capturas (RPGFan)&lt;/a&gt;&lt;/p&gt;&lt;h4&gt;Leituras complementares&lt;/h4&gt;&lt;p&gt;Para quem quiser se aprofundar em ética, padrões enganosos e monetização em jogos (todos com acesso aberto):&lt;/p&gt;&lt;ul&gt;&lt;li&gt;ZAGAL, José P.; BJÖRK, Staffan; LEWIS, Chris (2013). Dark patterns in the design of games. &lt;em&gt;Foundations of Digital Games 2013&lt;/em&gt;. &lt;a href="https://gup.ub.gu.se/file/101018"&gt;PDF&lt;/a&gt; — o primeiro catálogo de padrões enganosos específicos de jogos.&lt;/li&gt;&lt;li&gt;DETERDING, Sebastian; STENROS, Jaakko; MONTOLA, Markus (2020). Against “dark game design patterns”. &lt;em&gt;DiGRA 2020&lt;/em&gt;. &lt;a href="https://eprints.whiterose.ac.uk/156460/1/DiGRA_2020_paper_189.pdf"&gt;PDF&lt;/a&gt; — uma crítica ao artigo anterior; bom para ver os dois lados.&lt;/li&gt;&lt;li&gt;GRAY, Colin M. et al. (2018). The dark (patterns) side of UX design. &lt;em&gt;CHI 2018&lt;/em&gt;. &lt;a href="https://par.nsf.gov/servlets/purl/10057203"&gt;PDF&lt;/a&gt; · &lt;a href="https://doi.org/10.1145/3173574.3174108"&gt;DOI&lt;/a&gt;&lt;/li&gt;&lt;li&gt;GRAY, Colin M.; SANTOS, Cristiana T.; BIELOVA, Nataliia; MILDNER, Thomas (2024). An ontology of dark patterns knowledge. &lt;em&gt;CHI 2024&lt;/em&gt;. &lt;a href="https://par.nsf.gov/servlets/purl/10506967"&gt;PDF&lt;/a&gt; · &lt;a href="https://doi.org/10.1145/3613904.3642436"&gt;DOI&lt;/a&gt;&lt;/li&gt;&lt;li&gt;MATHUR, Arunesh et al. (2019). Dark patterns at scale: findings from a crawl of 11K shopping websites. &lt;em&gt;CSCW 2019&lt;/em&gt;. &lt;a href="https://arxiv.org/abs/1907.07032"&gt;arXiv&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;em&gt;Hell is paved with good intentions: the intricate relationship between cognitive biases and dark patterns&lt;/em&gt; (2024). &lt;a href="https://arxiv.org/abs/2405.07378"&gt;arXiv&lt;/a&gt; — liga diretamente vieses cognitivos e padrões enganosos.&lt;/li&gt;&lt;li&gt;ZENDLE, David; CAIRNS, Paul (2018). Video game loot boxes are linked to problem gambling: results of a large-scale survey. &lt;em&gt;PLOS ONE&lt;/em&gt;. &lt;a href="https://doi.org/10.1371/journal.pone.0206767"&gt;acesso aberto&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://deceptive.design/"&gt;Deceptive Patterns — catálogo de tipos e leituras&lt;/a&gt; · &lt;a href="https://lawsofux.com/"&gt;Laws of UX&lt;/a&gt; · &lt;a href="https://behaviordesign.stanford.edu/resources/fogg-behavior-model"&gt;Fogg Behavior Model&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;img alt="" height="1" src="https://medium.com/_/stat?event=post.clientViewed&amp;amp;referrerSource=full_rss&amp;amp;postId=a52d8fb7b904" width="1" /&gt;&lt;hr /&gt;&lt;p&gt;&lt;a href="https://brasil.uxdesign.cc/o-que-a-interface-de-persona-3-reload-faz-com-a-sua-cabe%C3%A7a-a52d8fb7b904"&gt;O que a interface de Persona 3: Reload faz com a sua cabeça&lt;/a&gt; was originally published in &lt;a href="https://brasil.uxdesign.cc"&gt;UX Collective 🇧🇷&lt;/a&gt; on Medium, where people are continuing the conversation by highlighting and responding to this story.&lt;/p&gt;</description>
       <category>Brasil</category>
       <source url="https://brasil.uxdesign.cc/feed">UX Collective 🇧🇷 (artigos)</source>
+    </item>
+    <item>
+      <title>[IxDF — UX Daily] 8 Must-Know Insights to Conquer Design Thinking</title>
+      <link>https://ixdf.org/literature/article/8-must-know-insights-to-conquer-design-thinking</link>
+      <guid isPermaLink="true">https://ixdf.org/literature/article/8-must-know-insights-to-conquer-design-thinking</guid>
+      <pubDate>Thu, 17 Dec 2026 08:30:00 GMT</pubDate>
+      <description>Design thinking can transform companies, organizations and even lives, but it will fall short if you approach it in a superficial manner or without a solid understanding. The term “design thinking” is almost everywhere, and when a word is repeated so often, it risks becoming a buzzword. However, if you’re familiar with the designer’s mindset, you won’t lose sight of the intended meaning of design thinking and you will be able to fully harness its power.&amp;nbsp;A designer’s mindset includes qualities such as empathy, imagination, ambiguity, iteration, creativity, and problem-solving. Thinking like a designer involves being willing to fail early and often, learn and start again as many times as...</description>
+      <category>Publicações internacionais</category>
+      <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
     </item>
     <item>
       <title>[Sidebar (curadoria diária)] You can have power over AI’s presence in your life</title>
@@ -415,6 +502,15 @@
       <source url="https://tympanus.net/codrops/feed/">Codrops</source>
     </item>
     <item>
+      <title>[IxDF — UX Daily] MatchDog Build Your Portfolio Project: Elegance</title>
+      <link>https://ixdf.org/literature/article/matchdog-build-your-portfolio-project-elegance</link>
+      <guid isPermaLink="true">https://ixdf.org/literature/article/matchdog-build-your-portfolio-project-elegance</guid>
+      <pubDate>Wed, 16 Dec 2026 13:00:00 GMT</pubDate>
+      <description>Project BriefYou don’t need to review the MatchDog project brief anymore; you have pushed beyond it by completing your UX prototype with or without gamification. Now we enter the level of polishing and fine-tuning your portfolio piece or, in real life, the actual product.From the good graphic design examples in the Elegance chapter, you can draw inspiration and insight. The bad examples can serve as anti-patterns. One efficient approach is to compare all of your screens side by side with the good examples and make sure they are exhibiting the same graphic principles and overall coherence as can be seen in the Amazon landing page sequence for layout, color usage and fonts.Infuse Elegance into...</description>
+      <category>Publicações internacionais</category>
+      <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
+    </item>
+    <item>
       <title>[UX Planet] How to Make Claude Code 10x Better</title>
       <link>https://uxplanet.org/how-to-make-claude-code-10x-better-d4908a4ed996?source=rss----819cc2aaeee0---4</link>
       <guid isPermaLink="true">https://uxplanet.org/how-to-make-claude-code-10x-better-d4908a4ed996?source=rss----819cc2aaeee0---4</guid>
@@ -422,6 +518,15 @@
       <description>&lt;div class="medium-feed-item"&gt;&lt;p class="medium-feed-image"&gt;&lt;a href="https://uxplanet.org/how-to-make-claude-code-10x-better-d4908a4ed996?source=rss----819cc2aaeee0---4"&gt;&lt;img src="https://cdn-images-1.medium.com/max/2566/1*Cl49f7D1YaKmzkBd082-SQ.png" width="2566" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class="medium-feed-snippet"&gt;Many people still think that the key to getting better results from Claude is writing better prompts.&lt;/p&gt;&lt;p class="medium-feed-link"&gt;&lt;a href="https://uxplanet.org/how-to-make-claude-code-10x-better-d4908a4ed996?source=rss----819cc2aaeee0---4"&gt;Continue reading on UX Planet »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
       <category>Publicações internacionais</category>
       <source url="https://uxplanet.org/feed">UX Planet</source>
+    </item>
+    <item>
+      <title>[IxDF — UX Daily] What is Eye Tracking in UX?</title>
+      <link>https://ixdf.org/literature/article/eye-tracking-ux</link>
+      <guid isPermaLink="true">https://ixdf.org/literature/article/eye-tracking-ux</guid>
+      <pubDate>Wed, 16 Dec 2026 10:00:00 GMT</pubDate>
+      <description>Eye tracking is—pretty much—just what it sounds like, and eye tracking technology measures and analyzes eye movements to show what captures visual attention when a person’s being measured this way, so read on about this technique—including what it can help with, its limitations, and more—as it’s a handy way to help you understand how you take what you find with it and then enhance user interfaces and product designs.What is Eye Tracking, and How Does it Work? Eye tracking technology is helpful to show what’s going on in a user interface (UI) because it observes and records where and how a person who’s being measured’s eyes move, through sensors and cameras that detect the eyes' position and...</description>
+      <category>Publicações internacionais</category>
+      <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
     </item>
     <item>
       <title>[Sidebar (curadoria diária)] You too need a design factory</title>
@@ -478,13 +583,22 @@
       <source url="https://uxdesign.cc/feed">UX Collective</source>
     </item>
     <item>
+      <title>[IxDF — UX Daily] 10 of Our Favorite Login Screen Examples</title>
+      <link>https://ixdf.org/literature/article/login-screen</link>
+      <guid isPermaLink="true">https://ixdf.org/literature/article/login-screen</guid>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 GMT</pubDate>
+      <description>Login screens are the first point of contact between a user and an app or website—and they’re vital gateways to brands, whatever their products or services. That’s why it’s so important to create a better login screen—it, quite simply, sets the tone for the user's experience. An engaging, user-friendly login page makes a solid first impression; plus, it’s key to user retention and satisfaction. Learn how to create the best login screen for your mobile app or website with the top ten examples. These are ones that can help you transform your login pages into a pivotal part of the user experience that boosts engagement and retention.Think about that all-important initial interaction users have...</description>
+      <category>Publicações internacionais</category>
+      <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
+    </item>
+    <item>
       <title>[Hacker News — UX (50+ pontos)] Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]</title>
       <link>https://www.youtube.com/watch?v=1Lka-hNXP74</link>
       <guid isPermaLink="true">https://www.youtube.com/watch?v=1Lka-hNXP74</guid>
       <pubDate>Wed, 16 Dec 2026 00:26:59 GMT</pubDate>
       <description>&lt;p&gt;Article URL: &lt;a href="https://www.youtube.com/watch?v=1Lka-hNXP74"&gt;https://www.youtube.com/watch?v=1Lka-hNXP74&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50912948"&gt;https://news.ycombinator.com/item?id=50912948&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 1031&lt;/p&gt;
+&lt;p&gt;Points: 1032&lt;/p&gt;
 &lt;p&gt;# Comments: 335&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
@@ -581,6 +695,15 @@
       <source url="https://lobste.rs/t/design.rss">Lobsters — tag design</source>
     </item>
     <item>
+      <title>[IxDF — UX Daily] MatchDog Build Your Portfolio Project: Game Theory</title>
+      <link>https://ixdf.org/literature/article/matchdog-build-your-portfolio-project-game-theory</link>
+      <guid isPermaLink="true">https://ixdf.org/literature/article/matchdog-build-your-portfolio-project-game-theory</guid>
+      <pubDate>Tue, 15 Dec 2026 13:00:00 GMT</pubDate>
+      <description>There are many ways that game theory could be applied in the MatchDog supplemental project. We also recommend that you defer trying to introduce game theory while building the first iteration of your interactive prototype. Introducing game theory is both subtle and difficult. It is also not appropriate until the underlying design foundation is solid.    Project Brief   Review the full project brief for MatchDog again, now with an eye to what you want information which you could manipulate and possible system owner priority goals to intentionally steer users towards.    You may draw ideas from the examples in the book regarding MatchDog’s utilization of game theory. The book intentionally sca...</description>
+      <category>Publicações internacionais</category>
+      <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
+    </item>
+    <item>
       <title>[UX Collective 🇧🇷 (artigos)] Filtros parecem detalhes de interface  —  até custarem conversão e gerarem tickets no suporte</title>
       <link>https://brasil.uxdesign.cc/filtros-parecem-detalhes-de-interface-at%C3%A9-custarem-convers%C3%A3o-e-gerarem-tickets-no-suporte-c642f70a565d?source=rss----6f71781500a4---4</link>
       <guid isPermaLink="true">https://brasil.uxdesign.cc/filtros-parecem-detalhes-de-interface-at%C3%A9-custarem-convers%C3%A3o-e-gerarem-tickets-no-suporte-c642f70a565d?source=rss----6f71781500a4---4</guid>
@@ -662,6 +785,15 @@
       <source url="https://www.figma.com/blog/feed/atom.xml">Figma Blog</source>
     </item>
     <item>
+      <title>[IxDF — UX Daily] Innovation vs. Incremental Improvement</title>
+      <link>https://ixdf.org/literature/article/innovation-vs-incremental-improvement</link>
+      <guid isPermaLink="true">https://ixdf.org/literature/article/innovation-vs-incremental-improvement</guid>
+      <pubDate>Mon, 14 Dec 2026 17:00:00 GMT</pubDate>
+      <description>Not all teams build products in highly uncertain environments or try to create cutting-edge new features. Many incrementally improve existing products and try to do so in a way that doesn’t alienate large existing user bases. Neither of these tasks is particularly easy, and they often require very different approaches to research and design. Let’s take a look at how things differ depending on a team’s goals.&amp;nbsp;Often, product teams, regardless of how agile they are, don’t have a very good distinction between “how to do research for a brand new, innovative product” vs “how to do research for an existing, successful product with customers.” You’ll notice we said “product teams” don’t have th...</description>
+      <category>Publicações internacionais</category>
+      <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
+    </item>
+    <item>
       <title>[Hacker News — UX (50+ pontos)] Selected design of future euro banknotes</title>
       <link>https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/html/index.en.html</link>
       <guid isPermaLink="true">https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/html/index.en.html</guid>
@@ -726,6 +858,15 @@
 &lt;p&gt;# Comments: 82&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
+      <title>[IxDF — UX Daily] MatchDog Build Your Portfolio Project: Flow</title>
+      <link>https://ixdf.org/literature/article/matchdog-build-your-portfolio-project-flow</link>
+      <guid isPermaLink="true">https://ixdf.org/literature/article/matchdog-build-your-portfolio-project-flow</guid>
+      <pubDate>Mon, 14 Dec 2026 13:00:00 GMT</pubDate>
+      <description>The most important tasks found in the upper-left quadrant of your prioritization matrix are those which most users will spend the majority of their time performing. At a minimum, these are the ones that need a full flow design to show how (and with what logic) the user will transition from screen to screen. Which objects are on a given page should be a decision you previously made via the combination of your UX architecture and screen archetype selections.    While your prioritization matrix may be slightly different from the sample in the book (table 9 or 10), the MatchDog organization can’t succeed in its mission unless the following 3 flows are highly usable and contain the fewest possibl...</description>
+      <category>Publicações internacionais</category>
+      <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
     </item>
     <item>
       <title>[UX Planet] I Tested GPT-6.3 Astra</title>
@@ -1176,18 +1317,6 @@ Because UX Magic is a dedicated deep dive on just the design portion of the prod
       <source url="https://www.figma.com/blog/feed/atom.xml">Figma Blog</source>
     </item>
     <item>
-      <title>[Hacker News — UX (50+ pontos)] France bill would jail Monero and crypto-mixer users for five years</title>
-      <link>https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s</link>
-      <guid isPermaLink="true">https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s</guid>
-      <pubDate>Wed, 09 Dec 2026 18:48:27 GMT</pubDate>
-      <description>&lt;p&gt;Article URL: &lt;a href="https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s"&gt;https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50826852"&gt;https://news.ycombinator.com/item?id=50826852&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 246&lt;/p&gt;
-&lt;p&gt;# Comments: 237&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
-    </item>
-    <item>
       <title>[Codrops] Sites for Waking, Worlds for Dreaming: Daiki Fujita Portfolio 2026</title>
       <link>https://tympanus.net/codrops/2026/12/09/daiki-fujita-portfolio-2026/</link>
       <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/09/daiki-fujita-portfolio-2026/</guid>
@@ -1333,15 +1462,6 @@ Because UX Magic is a dedicated deep dive on just the design portion of the prod
       <source url="https://www.smashingmagazine.com/feed/">Smashing Magazine</source>
     </item>
     <item>
-      <title>[IxDF — UX Daily] Designing the Smallest Possible Thing</title>
-      <link>https://ixdf.org/literature/article/designing-the-smallest-possible-thing</link>
-      <guid isPermaLink="true">https://ixdf.org/literature/article/designing-the-smallest-possible-thing</guid>
-      <pubDate>Tue, 08 Dec 2026 08:00:00 GMT</pubDate>
-      <description>We conducted research with hundreds of people working on agile teams about their experiences in order to understand some of the biggest design problems they encounter. Designers who work in sprints of one or two weeks can be under pressure to deliver fast, skip research and cut corners, which can pretty quickly ruin a product’s user experience. One way to work in agile teams is to learn how to design small. We need to shift our mindset from "design everything at once" to "design the smallest possible thing."One of the most challenging aspects of being a designer on an agile team is the fundamental idea of shipping code quickly and often. Designers working on a team doing one- or two-week spr...</description>
-      <category>Publicações internacionais</category>
-      <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
-    </item>
-    <item>
       <title>[Nielsen Norman Group] UX Conference March Announced (Mar 15 - Mar 26)</title>
       <link>https://www.nngroup.com/training/march/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication</link>
       <guid isPermaLink="true">https://www.nngroup.com/training/march/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication</guid>
@@ -1385,28 +1505,6 @@ Because UX Magic is a dedicated deep dive on just the design portion of the prod
       <description>&lt;p&gt;Some things you perhaps needed to hear.&lt;/p&gt;</description>
       <category>Publicações internacionais</category>
       <source url="https://sidebar.io/feed.xml">Sidebar (curadoria diária)</source>
-    </item>
-    <item>
-      <title>[Sidebar (curadoria diária)] CSS migration using AI</title>
-      <link>https://sidebar.io/out/25095?ref=rss</link>
-      <guid isPermaLink="true">https://sidebar.io/out/25095?ref=rss</guid>
-      <pubDate>Tue, 08 Dec 2026 05:22:18 GMT</pubDate>
-      <description>&lt;p&gt;An investigation into using AI to migrate CSS from CSS Modules to StyleX.&lt;/p&gt;</description>
-      <category>Publicações internacionais</category>
-      <source url="https://sidebar.io/feed.xml">Sidebar (curadoria diária)</source>
-    </item>
-    <item>
-      <title>[Hacker News — UX (50+ pontos)] Unprivileged users can hijack TCP ports on Linux kernels since 4.11</title>
-      <link>https://www.openwall.com/lists/oss-security/2026/12/07/3</link>
-      <guid isPermaLink="true">https://www.openwall.com/lists/oss-security/2026/12/07/3</guid>
-      <pubDate>Mon, 07 Dec 2026 21:06:26 GMT</pubDate>
-      <description>&lt;p&gt;&lt;a href="https://agus.red/writeups/tcp-port-hijack/" rel="nofollow"&gt;https://agus.red/writeups/tcp-port-hijack/&lt;/a&gt;&lt;/p&gt;
-&lt;hr /&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50800677"&gt;https://news.ycombinator.com/item?id=50800677&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 765&lt;/p&gt;
-&lt;p&gt;# Comments: 181&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
     <item>
       <title>[UX Stack Exchange] Are UX researchers expected to do hands-on design work now with AI tools and tighter job markets? [closed]</title>
@@ -1462,42 +1560,6 @@ Would love to hear from folks currently hiring or working on lean product teams�
       <description>Um recrutador costuma olhar um currículo por poucos segundos antes de decidir se continua lendo. Nesse tempo curto, o seu documento precisa mostrar com clareza quem você é, o que&amp;#8230;</description>
       <category>Brasil</category>
       <source url="https://www.designculture.com.br/feed">Design Culture</source>
-    </item>
-    <item>
-      <title>[Sidebar (curadoria diária)] Product design in an AI world</title>
-      <link>https://sidebar.io/out/25093?ref=rss</link>
-      <guid isPermaLink="true">https://sidebar.io/out/25093?ref=rss</guid>
-      <pubDate>Mon, 07 Dec 2026 09:12:01 GMT</pubDate>
-      <description>&lt;p&gt;Mass production still leaves room for taste, why I won’t miss the busywork, and how AI moves designers up a level.&lt;/p&gt;</description>
-      <category>Publicações internacionais</category>
-      <source url="https://sidebar.io/feed.xml">Sidebar (curadoria diária)</source>
-    </item>
-    <item>
-      <title>[Sidebar (curadoria diária)] Polykatamari</title>
-      <link>https://sidebar.io/out/25092?ref=rss</link>
-      <guid isPermaLink="true">https://sidebar.io/out/25092?ref=rss</guid>
-      <pubDate>Mon, 07 Dec 2026 09:11:24 GMT</pubDate>
-      <description>&lt;p&gt;Roll up the world. Every pickup adds a vertex to your polyhedron until you’re a perfect sphere.&lt;/p&gt;</description>
-      <category>Publicações internacionais</category>
-      <source url="https://sidebar.io/feed.xml">Sidebar (curadoria diária)</source>
-    </item>
-    <item>
-      <title>[Sidebar (curadoria diária)] Designing Google for the AI era</title>
-      <link>https://sidebar.io/out/25091?ref=rss</link>
-      <guid isPermaLink="true">https://sidebar.io/out/25091?ref=rss</guid>
-      <pubDate>Mon, 07 Dec 2026 09:10:52 GMT</pubDate>
-      <description>&lt;p&gt;How Google crafted a unified visual language for the AI era, blending hue-shifted colors, dynamic icons, and refined typography.&lt;/p&gt;</description>
-      <category>Publicações internacionais</category>
-      <source url="https://sidebar.io/feed.xml">Sidebar (curadoria diária)</source>
-    </item>
-    <item>
-      <title>[Sidebar (curadoria diária)] Every AI word of 2026</title>
-      <link>https://sidebar.io/out/25090?ref=rss</link>
-      <guid isPermaLink="true">https://sidebar.io/out/25090?ref=rss</guid>
-      <pubDate>Mon, 07 Dec 2026 09:10:17 GMT</pubDate>
-      <description>&lt;p&gt;Words on Hacker News, GitHub and AI Engineer talks since 2023, and which ones are still growing&lt;/p&gt;</description>
-      <category>Publicações internacionais</category>
-      <source url="https://sidebar.io/feed.xml">Sidebar (curadoria diária)</source>
     </item>
   </channel>
 </rss>
