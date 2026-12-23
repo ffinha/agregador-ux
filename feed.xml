@@ -5,7 +5,64 @@
     <link>https://ffinha.github.io/agregador-ux/feed.xml</link>
     <description>Feed agregado de publicações e fóruns de UI/UX (Brasil e internacional).</description>
     <language>pt-br</language>
-    <lastBuildDate>Wed, 23 Dec 2026 02:28:16 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 11:33:41 GMT</lastBuildDate>
+    <item>
+      <title>[Sidebar (curadoria diária)] We are entering the software singularity</title>
+      <link>https://sidebar.io/out/50270?ref=rss</link>
+      <guid isPermaLink="true">https://sidebar.io/out/50270?ref=rss</guid>
+      <pubDate>Wed, 23 Dec 2026 05:01:00 GMT</pubDate>
+      <description>&lt;p&gt;Boris Cherny traces programming from machine code to prompting, arguing software is becoming faster to build than to plan.&lt;/p&gt;</description>
+      <category>Publicações internacionais</category>
+      <source url="https://sidebar.io/feed.xml">Sidebar (curadoria diária)</source>
+    </item>
+    <item>
+      <title>[Sidebar (curadoria diária)] Mixtape</title>
+      <link>https://sidebar.io/out/50271?ref=rss</link>
+      <guid isPermaLink="true">https://sidebar.io/out/50271?ref=rss</guid>
+      <pubDate>Wed, 23 Dec 2026 05:01:00 GMT</pubDate>
+      <description>&lt;p&gt;Make someone a mixtape with songs, a handwritten letter and a voice intro.&lt;/p&gt;</description>
+      <category>Publicações internacionais</category>
+      <source url="https://sidebar.io/feed.xml">Sidebar (curadoria diária)</source>
+    </item>
+    <item>
+      <title>[Sidebar (curadoria diária)] A universe for agents</title>
+      <link>https://sidebar.io/out/50272?ref=rss</link>
+      <guid isPermaLink="true">https://sidebar.io/out/50272?ref=rss</guid>
+      <pubDate>Wed, 23 Dec 2026 05:01:00 GMT</pubDate>
+      <description>&lt;p&gt;A self-modifying browser canvas where a swarm of agents builds tools, edits each other's work and reshapes the interface itself.&lt;/p&gt;</description>
+      <category>Publicações internacionais</category>
+      <source url="https://sidebar.io/feed.xml">Sidebar (curadoria diária)</source>
+    </item>
+    <item>
+      <title>[Sidebar (curadoria diária)] Every Apple app icon since 1997</title>
+      <link>https://sidebar.io/out/50273?ref=rss</link>
+      <guid isPermaLink="true">https://sidebar.io/out/50273?ref=rss</guid>
+      <pubDate>Wed, 23 Dec 2026 05:01:00 GMT</pubDate>
+      <description>&lt;p&gt;An unofficial archive of the icons of 499 Apple apps across 57 releases, from Rhapsody DR1 (1997) to macOS 27 (2026), extracted from the original system software.&lt;/p&gt;</description>
+      <category>Publicações internacionais</category>
+      <source url="https://sidebar.io/feed.xml">Sidebar (curadoria diária)</source>
+    </item>
+    <item>
+      <title>[Sidebar (curadoria diária)] Every blocker is a tool you haven’t built yet</title>
+      <link>https://sidebar.io/out/50274?ref=rss</link>
+      <guid isPermaLink="true">https://sidebar.io/out/50274?ref=rss</guid>
+      <pubDate>Wed, 23 Dec 2026 05:01:00 GMT</pubDate>
+      <description>&lt;p&gt;AI helps teams decide what to build, but designers need small tools of their own to get the details right.&lt;/p&gt;</description>
+      <category>Publicações internacionais</category>
+      <source url="https://sidebar.io/feed.xml">Sidebar (curadoria diária)</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] We Found the Crypto Wallets Used to Funnel 100s of Millions to Trump and Sons</title>
+      <link>https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial</link>
+      <guid isPermaLink="true">https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial</guid>
+      <pubDate>Wed, 23 Dec 2026 00:06:07 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial"&gt;https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51016151"&gt;https://news.ycombinator.com/item?id=51016151&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 60&lt;/p&gt;
+&lt;p&gt;# Comments: 1&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
     <item>
       <title>[UX Collective] How to get an design approved that still holds two weeks later</title>
       <link>https://uxdesign.cc/how-to-get-an-design-approved-that-still-holds-two-weeks-later-63ef0e1c92d6?source=rss----138adf9c44c---4</link>
@@ -41,6 +98,42 @@
       <description>Most great relationships start with a conversation. When you speak to your users, you uncover their experiences, values, feelings, and motivations, and build a connection with them. That experience deepens your empathy and gives you the insight to solve their problems in ways that truly fit their lives.In this video, Joshua Seiden, co-author of Lean UX and Founder of Seiden Consulting, and Ann Blandford, Professor of Human-Computer Interaction at University College London, explain what semi-structured user interviews are, when to use them, and how to plan and conduct them.[[video:2357]]Download the user interview template below to plan and record your sessions with the help of AI, so you can...</description>
       <category>Publicações internacionais</category>
       <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] Anthropic bans user for asking about CEO's wife's ties to Jeffrey Epstein</title>
+      <link>https://twitter.com/VaibhavLab/status/2134883562709303615</link>
+      <guid isPermaLink="true">https://twitter.com/VaibhavLab/status/2134883562709303615</guid>
+      <pubDate>Tue, 22 Dec 2026 21:31:13 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://twitter.com/VaibhavLab/status/2134883562709303615"&gt;https://twitter.com/VaibhavLab/status/2134883562709303615&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51013961"&gt;https://news.ycombinator.com/item?id=51013961&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 56&lt;/p&gt;
+&lt;p&gt;# Comments: 4&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] BookedOS: Community Driven Android E-Ink Experience</title>
+      <link>https://bookedos.dev/</link>
+      <guid isPermaLink="true">https://bookedos.dev/</guid>
+      <pubDate>Tue, 22 Dec 2026 21:10:59 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://bookedos.dev/"&gt;https://bookedos.dev/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51013634"&gt;https://news.ycombinator.com/item?id=51013634&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 55&lt;/p&gt;
+&lt;p&gt;# Comments: 12&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] Germany Votes to Log Every Internet User's Connections for Three Months</title>
+      <link>https://reclaimthenet.org/germany-votes-to-log-every-internet-users-connections-for-three-months</link>
+      <guid isPermaLink="true">https://reclaimthenet.org/germany-votes-to-log-every-internet-users-connections-for-three-months</guid>
+      <pubDate>Tue, 22 Dec 2026 18:08:31 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://reclaimthenet.org/germany-votes-to-log-every-internet-users-connections-for-three-months"&gt;https://reclaimthenet.org/germany-votes-to-log-every-internet-users-connections-for-three-months&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51010682"&gt;https://news.ycombinator.com/item?id=51010682&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 61&lt;/p&gt;
+&lt;p&gt;# Comments: 15&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
     <item>
       <title>[UX Planet] Opus 5.6 for UI Design</title>
@@ -196,20 +289,20 @@
       <source url="https://sidebar.io/feed.xml">Sidebar (curadoria diária)</source>
     </item>
     <item>
-      <title>[Sidebar (curadoria diária)] Microinteraction examples in CSS &amp; JS</title>
-      <link>https://sidebar.io/out/50266?ref=rss</link>
-      <guid isPermaLink="true">https://sidebar.io/out/50266?ref=rss</guid>
-      <pubDate>Tue, 22 Dec 2026 05:01:00 GMT</pubDate>
-      <description>&lt;p&gt;Explore interactive UI microinteractions with live demos, timing notes, accessibility considerations, and copyable HTML, CSS, and JavaScript.&lt;/p&gt;</description>
-      <category>Publicações internacionais</category>
-      <source url="https://sidebar.io/feed.xml">Sidebar (curadoria diária)</source>
-    </item>
-    <item>
       <title>[Sidebar (curadoria diária)] The collapse of insects</title>
       <link>https://sidebar.io/out/50268?ref=rss</link>
       <guid isPermaLink="true">https://sidebar.io/out/50268?ref=rss</guid>
       <pubDate>Tue, 22 Dec 2026 05:01:00 GMT</pubDate>
       <description>&lt;p&gt;The most diverse group of organisms on the planet are in trouble and the consequences could be dire.&lt;/p&gt;</description>
+      <category>Publicações internacionais</category>
+      <source url="https://sidebar.io/feed.xml">Sidebar (curadoria diária)</source>
+    </item>
+    <item>
+      <title>[Sidebar (curadoria diária)] Microinteraction examples in CSS &amp; JS</title>
+      <link>https://sidebar.io/out/50266?ref=rss</link>
+      <guid isPermaLink="true">https://sidebar.io/out/50266?ref=rss</guid>
+      <pubDate>Tue, 22 Dec 2026 05:01:00 GMT</pubDate>
+      <description>&lt;p&gt;Explore interactive UI microinteractions with live demos, timing notes, accessibility considerations, and copyable HTML, CSS, and JavaScript.&lt;/p&gt;</description>
       <category>Publicações internacionais</category>
       <source url="https://sidebar.io/feed.xml">Sidebar (curadoria diária)</source>
     </item>
@@ -248,6 +341,18 @@
       <description>&lt;h4&gt;How artificial intelligence is exposing a problem the design profession has long ignored&lt;/h4&gt;&lt;figure&gt;&lt;img alt="A green apple rests in front of a mirror, with a red and green wall behind it." src="https://cdn-images-1.medium.com/max/1024/1*QK6qY07B3AyKU0QdBRgQVA.jpeg" /&gt;&lt;figcaption&gt;Image source: Getty Images&lt;/figcaption&gt;&lt;/figure&gt;&lt;p&gt;Much of the criticism surrounding generative AI within the design community centers on the quality of its output. Designers have become particularly fond of the term “&lt;a href="https://builtin.com/articles/ai-design-slop-era"&gt;AI slop&lt;/a&gt;,” which is often used to describe anything from poorly generated imagery to entire websites produced with little human intervention.&lt;/p&gt;&lt;p&gt;While much of this criticism is warranted, it would be intellectually dishonest to suggest that these technologies are incapable of producing good work. What I find more interesting, however, is what the growing adoption of these technologies reveals about the relationship between designers and the people who employ them.&lt;/p&gt;&lt;p&gt;I recently came across a discussion on X in which someone encouraged people to stop using AI and hire a real graphic designer. One respondent argued that designers take too long, cost too much, and have effectively priced themselves out of a job now that consumers have an alternative.&lt;/p&gt;&lt;p&gt;Another defended the profession, arguing that graphic designers are already underpaid and that poorly designed work could ultimately cost a business considerably more than employing a professional. A third described using AI to develop a video game for personal use and accused designers of gatekeeping.&lt;/p&gt;&lt;figure&gt;&lt;img alt="Social media conversation screenshot." src="https://cdn-images-1.medium.com/max/1024/1*0PG39WxJzkPiUKsAJYJ6HQ.png" /&gt;&lt;figcaption&gt;&lt;em&gt;Discussion on X concerning generative AI and the value of professional design.&lt;/em&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;p&gt;One of the more interesting questions posed in the discussion was, “If AI is just ‘slop ’, why are artists scared of AI?” A deceptively simple yet thought-provoking question. While superior products and services can certainly be displaced by inferior ones through affordability and convenience, the question exposes an uncomfortable tension within the design community.&lt;/p&gt;&lt;p&gt;Designers are dismissing the quality of what artificial intelligence produces while simultaneously expressing considerable concern about its capacity to replace them. If the quality gap is as substantial as many designers suggest, yet consumers are willing to forgo professional design services, then the profession should spend less time criticizing the technology and more time examining why consumers find the alternative so appealing.&lt;/p&gt;&lt;p&gt;The accusation of gatekeeping is equally interesting. Whether warranted or not, the perception that designers are an impediment to accomplishing something rather than people who can help accomplish it should concern the profession. Underlying both remarks is the question of whether a designer's expertise is necessary when individuals believe they already know what they want and now have the means to produce it.&lt;/p&gt;&lt;p&gt;What I found interesting about this exchange was not whether any of these individuals were right or wrong, but what their comments reveal about the perceived value of design and who has the authority to determine whether a design solution adequately serves its intended purpose. Much of this discussion rests on a conflict between two competing egos.&lt;/p&gt;&lt;h4&gt;The designer’s ego&lt;/h4&gt;&lt;p&gt;Having spent nearly 20 years designing and developing products and services before moving into academia, I am well aware of the frustrations associated with working with clients. I have worked on numerous projects where I was asked to make changes that I knew would compromise the quality of the work.&lt;/p&gt;&lt;p&gt;Sometimes it was something as trivial as adding an unnecessary drop shadow or introducing another color into an otherwise cohesive visual identity. Other times, it involved more substantial decisions, such as altering a campaign's creative direction or prioritizing a business objective over a more elegant design solution.&lt;/p&gt;&lt;p&gt;At some point in one’s professional career, one recognizes that not every disagreement warrants a philosophical debate, particularly when someone else is paying the bill.&lt;/p&gt;&lt;p&gt;This does not mean that designers should abandon their professional judgment or simply acquiesce to every request. After all, part of what a client pays for is the expertise needed to make informed decisions. However, there is a difference between exercising professional judgment and &lt;a href="https://www.nngroup.com/articles/false-consensus/"&gt;imposing one’s personal preferences&lt;/a&gt; under the guise of professional expertise. Designers are not immune to confusing the two.&lt;/p&gt;&lt;p&gt;In certain circles, the design profession has developed a reputation for being &lt;a href="https://www.fastcompany.com/90318300/egomaniac-designers-arent-just-annoying-theyre-bad-for-business"&gt;difficult to work with&lt;/a&gt;. Some designers see &lt;a href="https://alistapart.com/column/me-and-my-big-fat-ego/"&gt;criticism of their work as a challenge to their competence&lt;/a&gt; and regard clients who challenge their decisions as people who simply do not understand design. What is often overlooked is that clients know their own businesses, audiences, and circumstances in ways designers may not. The designer’s expertise, while valuable, represents only one dimension of a much larger problem.&lt;/p&gt;&lt;h4&gt;The client’s ego&lt;/h4&gt;&lt;p&gt;Of course, the inverse is equally problematic. Owning a business or paying for a service does not mean someone has the knowledge to determine what constitutes good design. There is a considerable difference between having a vision for something and possessing the judgment necessary to determine whether that vision is appropriate.&lt;/p&gt;&lt;p&gt;One peculiarity of design as a profession is how often people feel qualified to challenge the judgment of those who practice it. A good friend of mine is a chief technology officer, and I have often found it interesting how rarely people question his technical recommendations. The complexity of his work is such that most people recognize the limitations of their own knowledge.&lt;/p&gt;&lt;p&gt;I have had similar experiences outside of my design career. Having operated a small bicycle repair business on and off over the years, I have rarely encountered someone who questioned my assessment of a mechanical problem. They may take issue with the repair cost, but they generally recognize they lack the mechanical knowledge to challenge my judgment.&lt;/p&gt;&lt;p&gt;Design is somewhat different in that the manifestations of one’s expertise are immediately accessible to virtually everyone. Anyone can look at a visual identity, a website, or a piece of advertising and form an opinion about it. What is far less apparent is how the knowledge and reasoning behind those artifacts shape their effectiveness. In this respect, the accessibility of design creates a rather unfortunate vulnerability for the profession, now that the means of producing it are becoming equally accessible.&lt;/p&gt;&lt;p&gt;One possibility the design profession may find uncomfortable is that some clients have historically hired designers not because they valued their design expertise, but because they lacked the technical proficiency to execute their own ideas.&lt;/p&gt;&lt;p&gt;Learning to use applications such as Photoshop, Illustrator, or Figma, or acquiring the technical knowledge needed to develop a website, was a considerable barrier for someone who otherwise believed they knew what they wanted. Having worked with numerous clients throughout my career, I suspect that, in many instances, their reliance on a designer was more a matter of technical necessity than an acknowledgment of professional judgment.&lt;/p&gt;&lt;p&gt;As generative AI removes these technical barriers, the profession may discover that what it perceived as a demand for design expertise was, in some instances, little more than a demand for technical proficiency.&lt;/p&gt;&lt;p&gt;Choosing AI over a designer is ultimately a judgment about worth. Whatever the reason, the person has decided that what a designer would add is not worth what it would take to get it. Sometimes that is a reasonable calculation. But when it rests on the assumption that one’s own taste can stand in for a designer’s expertise, it is also an act of ego.&lt;/p&gt;&lt;h4&gt;The paradox of good design&lt;/h4&gt;&lt;p&gt;There is a rather unfortunate irony in the often-repeated notion that &lt;a href="https://blog.adobe.com/en/publish/2017/10/03/putting-people-first-tips-and-advice-from-ux-pioneer-don-norman"&gt;good design is invisible&lt;/a&gt;. If good design is characterized, at least in part, by how little people notice the decisions behind it, then the value of the designer’s expertise becomes hard to communicate to those who do not possess it.&lt;/p&gt;&lt;p&gt;This is problematic in an era when technology can produce many of the visible manifestations of that expertise in a matter of seconds. A person who lacks an understanding of typography, visual hierarchy, accessibility, or brand strategy may have considerable difficulty distinguishing between something that &lt;a href="https://www.nngroup.com/articles/aesthetic-usability-effect/"&gt;looks professionally designed&lt;/a&gt; and something that has been thoughtfully designed.&lt;/p&gt;&lt;p&gt;For someone who has historically found working with designers expensive, time-consuming, and unnecessarily contentious, the ability to produce something that looks reasonably professional without contending with another person’s ego is understandably appealing. The design community’s insistence that AI cannot produce work of comparable quality is unlikely to persuade someone whose unsatisfying experience with designers has already left them questioning their value.&lt;/p&gt;&lt;h4&gt;The absence of resistance&lt;/h4&gt;&lt;p&gt;What concerns me most about the growing use of generative AI in design is not necessarily the quality of what it produces, but how far it lets individuals exercise creative control without meaningfully challenging their judgment.&lt;/p&gt;&lt;p&gt;One benefit of working with another human being is that they bring a different set of experiences, knowledge, and perspectives to a problem. A good designer should be willing to challenge a client’s assumptions, just as a good client should be willing to challenge a designer’s. While this can introduce friction into the design process, that &lt;a href="https://medium.com/hypenotic/embrace-friction-in-design-design-relationships-e6a966bb58c"&gt;friction can serve a meaningful purpose&lt;/a&gt;.&lt;/p&gt;&lt;p&gt;Although AI can offer criticism and alternative perspectives, the individual using it is ultimately free to disregard them and keep generating work until something &lt;a href="https://arxiv.org/abs/2510.01395"&gt;aligns with their existing preferences&lt;/a&gt;. The technology makes it much easier to avoid the &lt;a href="https://www.microsoft.com/en-us/research/?p=1135061"&gt;intellectual discomfort of having one’s judgment questioned&lt;/a&gt;.&lt;/p&gt;&lt;h4&gt;The cost of avoiding resistance&lt;/h4&gt;&lt;p&gt;Perhaps what the design profession needs more than another discussion of artificial intelligence’s shortcomings is a clearer boundary between taste and judgment. Designers do not need to apologize for having standards, only for treating every aesthetic preference as a moral stand. Clients do not need to master typography or visual hierarchy, only to accept that bypassing an outside check means owning the cost when their assumptions turn out to be wrong.&lt;/p&gt;&lt;p&gt;That is the part generative AI makes easiest to forget. It does not just lower the price of producing artifacts. It removes the friction of being challenged, and friction is often the only thing standing between a confident preference and an expensive mistake.&lt;/p&gt;&lt;p&gt;If designers continue to define their professional value primarily through their ability to produce artifacts, while simultaneously cultivating a reputation for being difficult to work with, they should not be particularly surprised when people gravitate toward technologies that offer a more convenient alternative.&lt;/p&gt;&lt;p&gt;Designers may have to face the possibility that the difference they see in their work is one many clients never needed. Good enough has a way of winning, and it is not obvious that better arguments from designers will change that.&lt;/p&gt;&lt;p&gt;What makes the conflict between these two egos problematic for the design profession is that they do not operate from positions of equal power. The designer relies on the client for their livelihood, while the client may no longer believe they need the designer. This imbalance is compounded by the difficulty of quantifying the value of good design, particularly when what constitutes an adequate design solution is itself a matter of disagreement.&lt;/p&gt;&lt;p&gt;Generative AI now allows individuals who have long questioned the value of a designer’s judgment to rely almost exclusively on their own. To some extent, the designer’s ego may have helped cultivate the very conditions under which the client’s ego can now prevail.&lt;/p&gt;&lt;p&gt;Viewed in this light, the emergence of artificial intelligence is less a threat to the design profession than an exposure of its existing vulnerabilities. AI may not be creating the conditions for the profession’s downfall. It may simply be capitalizing on the conditions the profession has spent decades creating.&lt;/p&gt;&lt;p&gt;&lt;strong&gt;&lt;em&gt;Don’t miss out! &lt;/em&gt;&lt;/strong&gt;&lt;a href="https://micbuckcreative.medium.com/subscribe"&gt;&lt;strong&gt;&lt;em&gt;Join my email list&lt;/em&gt;&lt;/strong&gt;&lt;/a&gt;&lt;strong&gt;&lt;em&gt; and receive the latest content.&lt;/em&gt;&lt;/strong&gt;&lt;/p&gt;&lt;img alt="" height="1" src="https://medium.com/_/stat?event=post.clientViewed&amp;amp;referrerSource=full_rss&amp;amp;postId=25a307e4ca29" width="1" /&gt;&lt;hr /&gt;&lt;p&gt;&lt;a href="https://uxdesign.cc/ego-not-ai-will-be-the-downfall-of-the-designer-25a307e4ca29"&gt;Ego, not AI, will be the downfall of the designer&lt;/a&gt; was originally published in &lt;a href="https://uxdesign.cc"&gt;UX Collective&lt;/a&gt; on Medium, where people are continuing the conversation by highlighting and responding to this story.&lt;/p&gt;</description>
       <category>Publicações internacionais</category>
       <source url="https://uxdesign.cc/feed">UX Collective</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] There's currently no reason to use Fable 5.2 or Opus 5.5</title>
+      <link>https://micjm.com/blog/fable-5-2-and-opus-5-5/</link>
+      <guid isPermaLink="true">https://micjm.com/blog/fable-5-2-and-opus-5-5/</guid>
+      <pubDate>Mon, 21 Dec 2026 18:04:34 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://micjm.com/blog/fable-5-2-and-opus-5-5/"&gt;https://micjm.com/blog/fable-5-2-and-opus-5-5/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50994244"&gt;https://news.ycombinator.com/item?id=50994244&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 664&lt;/p&gt;
+&lt;p&gt;# Comments: 353&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
     <item>
       <title>[Codrops] Designing for Memory: 197 Historias Ilustradas, from Book to Web</title>
@@ -376,6 +481,43 @@
       <source url="https://sidebar.io/feed.xml">Sidebar (curadoria diária)</source>
     </item>
     <item>
+      <title>[Hacker News — UX (50+ pontos)] Anthropic to block Claude from being used to pretrain new AI models</title>
+      <link>https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html</link>
+      <guid isPermaLink="true">https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html</guid>
+      <pubDate>Mon, 21 Dec 2026 01:30:52 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"&gt;https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50984048"&gt;https://news.ycombinator.com/item?id=50984048&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 568&lt;/p&gt;
+&lt;p&gt;# Comments: 136&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] Unexpected goal drift during use of an internal model</title>
+      <link>https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/</link>
+      <guid isPermaLink="true">https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/</guid>
+      <pubDate>Sun, 20 Dec 2026 23:00:07 GMT</pubDate>
+      <description>&lt;p&gt;&lt;a href="https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/" rel="nofollow"&gt;https://www.reuters.com/business/openai-halts-ai-experiment-...&lt;/a&gt;&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50982847"&gt;https://news.ycombinator.com/item?id=50982847&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 584&lt;/p&gt;
+&lt;p&gt;# Comments: 625&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] Rozz Games quits the game industry after someone used ChatGPT to clone his game</title>
+      <link>https://twitter.com/IndieGameJoe/status/2134655237818294442</link>
+      <guid isPermaLink="true">https://twitter.com/IndieGameJoe/status/2134655237818294442</guid>
+      <pubDate>Sun, 20 Dec 2026 17:35:58 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://twitter.com/IndieGameJoe/status/2134655237818294442"&gt;https://twitter.com/IndieGameJoe/status/2134655237818294442&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50979301"&gt;https://news.ycombinator.com/item?id=50979301&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 91&lt;/p&gt;
+&lt;p&gt;# Comments: 100&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
       <title>[Lobsters — tag design] Oxygen Labs Project Experimenting With New KDE Styling Concepts</title>
       <link>https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling</link>
       <guid isPermaLink="true">https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling</guid>
@@ -403,6 +545,18 @@
       <source url="https://lobste.rs/t/design.rss">Lobsters — tag design</source>
     </item>
     <item>
+      <title>[Hacker News — UX (50+ pontos)] Cloudflare blocks users who try to avoid being fingerprinted</title>
+      <link>https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg</link>
+      <guid isPermaLink="true">https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg</guid>
+      <pubDate>Sun, 20 Dec 2026 11:13:15 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg"&gt;https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50975635"&gt;https://news.ycombinator.com/item?id=50975635&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 791&lt;/p&gt;
+&lt;p&gt;# Comments: 409&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
       <title>[UX Collective] The rules we cite but never read</title>
       <link>https://uxdesign.cc/the-rules-we-cite-but-never-read-7e779d9e3801?source=rss----138adf9c44c---4</link>
       <guid isPermaLink="true">https://uxdesign.cc/the-rules-we-cite-but-never-read-7e779d9e3801?source=rss----138adf9c44c---4</guid>
@@ -410,6 +564,18 @@
       <description>&lt;div class="medium-feed-item"&gt;&lt;p class="medium-feed-image"&gt;&lt;a href="https://uxdesign.cc/the-rules-we-cite-but-never-read-7e779d9e3801?source=rss----138adf9c44c---4"&gt;&lt;img src="https://cdn-images-1.medium.com/max/800/0*Bcjpu6Sx6NVRFv2N.jpg" width="800" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class="medium-feed-snippet"&gt;Seven items, three clicks, and a 1948 fruit fly experiment: what happens when design rules get cited but never checked.&lt;/p&gt;&lt;p class="medium-feed-link"&gt;&lt;a href="https://uxdesign.cc/the-rules-we-cite-but-never-read-7e779d9e3801?source=rss----138adf9c44c---4"&gt;Continue reading on UX Collective »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
       <category>Publicações internacionais</category>
       <source url="https://uxdesign.cc/feed">UX Collective</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] Woman experienced 'hibernation-like' state in winter for more than 30 years</title>
+      <link>https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter</link>
+      <guid isPermaLink="true">https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter</guid>
+      <pubDate>Sat, 19 Dec 2026 03:48:35 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter"&gt;https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50961166"&gt;https://news.ycombinator.com/item?id=50961166&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 442&lt;/p&gt;
+&lt;p&gt;# Comments: 247&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
     <item>
       <title>[UX Collective] DOJ’s ADA Title II web accessibility rule explained</title>
@@ -466,6 +632,18 @@
       <source url="https://uxplanet.org/feed">UX Planet</source>
     </item>
     <item>
+      <title>[Hacker News — UX (50+ pontos)] Speculative Design in Unreasonable Times</title>
+      <link>https://maggieappleton.com/unreasonable-times</link>
+      <guid isPermaLink="true">https://maggieappleton.com/unreasonable-times</guid>
+      <pubDate>Fri, 18 Dec 2026 09:37:49 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://maggieappleton.com/unreasonable-times"&gt;https://maggieappleton.com/unreasonable-times&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50949073"&gt;https://news.ycombinator.com/item?id=50949073&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 76&lt;/p&gt;
+&lt;p&gt;# Comments: 7&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
       <title>[Sidebar (curadoria diária)] How to lose a streak of loyal users</title>
       <link>https://sidebar.io/out/50259?ref=rss</link>
       <guid isPermaLink="true">https://sidebar.io/out/50259?ref=rss</guid>
@@ -520,6 +698,18 @@
       <source url="https://www.figma.com/blog/feed/atom.xml">Figma Blog</source>
     </item>
     <item>
+      <title>[Hacker News — UX (50+ pontos)] What if the genie helped us experience beauty in code?</title>
+      <link>https://newsletter.kentbeck.com/p/human-need-beauty</link>
+      <guid isPermaLink="true">https://newsletter.kentbeck.com/p/human-need-beauty</guid>
+      <pubDate>Thu, 17 Dec 2026 18:56:02 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://newsletter.kentbeck.com/p/human-need-beauty"&gt;https://newsletter.kentbeck.com/p/human-need-beauty&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50940676"&gt;https://news.ycombinator.com/item?id=50940676&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 76&lt;/p&gt;
+&lt;p&gt;# Comments: 23&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
       <title>[Codrops] Letters Off an Enamel Sign: Designing the Mittel Grotesk Variable Font with an AI Agent</title>
       <link>https://tympanus.net/codrops/2026/12/17/mittel-grotesk-variable-font/</link>
       <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/17/mittel-grotesk-variable-font/</guid>
@@ -545,6 +735,18 @@
       <description>&lt;div class="medium-feed-item"&gt;&lt;p class="medium-feed-image"&gt;&lt;a href="https://uxplanet.org/how-to-avoid-the-vibe-coded-design-look-when-building-with-claude-a7f05ebdaf0d?source=rss----819cc2aaeee0---4"&gt;&lt;img src="https://cdn-images-1.medium.com/max/1934/1*MZ3sUZgs1IkIuzU6mQGkrg.png" width="1934" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class="medium-feed-snippet"&gt;Best UI Libraries for Claude Code&lt;/p&gt;&lt;p class="medium-feed-link"&gt;&lt;a href="https://uxplanet.org/how-to-avoid-the-vibe-coded-design-look-when-building-with-claude-a7f05ebdaf0d?source=rss----819cc2aaeee0---4"&gt;Continue reading on UX Planet »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
       <category>Publicações internacionais</category>
       <source url="https://uxplanet.org/feed">UX Planet</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] TikTok Fined a Record $2B in Europe over 'Addictive Design'</title>
+      <link>https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html</guid>
+      <pubDate>Thu, 17 Dec 2026 11:25:20 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html"&gt;https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50934184"&gt;https://news.ycombinator.com/item?id=50934184&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 219&lt;/p&gt;
+&lt;p&gt;# Comments: 198&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
     <item>
       <title>[UX Collective 🇧🇷 (artigos)] O que a interface de Persona 3: Reload faz com a sua cabeça</title>
@@ -664,6 +866,18 @@
       <source url="https://lobste.rs/t/design.rss">Lobsters — tag design</source>
     </item>
     <item>
+      <title>[Hacker News — UX (50+ pontos)] $799-a-month water heater uses two RTX 4090s to heat your shower and run AI</title>
+      <link>https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html</link>
+      <guid isPermaLink="true">https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html</guid>
+      <pubDate>Wed, 16 Dec 2026 16:24:50 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html"&gt;https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50921838"&gt;https://news.ycombinator.com/item?id=50921838&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 223&lt;/p&gt;
+&lt;p&gt;# Comments: 233&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
       <title>[UX Collective 🇧🇷 (artigos)] Liderar nunca me afastou da execução</title>
       <link>https://brasil.uxdesign.cc/liderar-nunca-me-afastou-da-execu%C3%A7%C3%A3o-c5ad45f0c6e5?source=rss----6f71781500a4---4</link>
       <guid isPermaLink="true">https://brasil.uxdesign.cc/liderar-nunca-me-afastou-da-execu%C3%A7%C3%A3o-c5ad45f0c6e5?source=rss----6f71781500a4---4</guid>
@@ -761,6 +975,18 @@
       <description>Login screens are the first point of contact between a user and an app or website—and they’re vital gateways to brands, whatever their products or services. That’s why it’s so important to create a better login screen—it, quite simply, sets the tone for the user's experience. An engaging, user-friendly login page makes a solid first impression; plus, it’s key to user retention and satisfaction. Learn how to create the best login screen for your mobile app or website with the top ten examples. These are ones that can help you transform your login pages into a pivotal part of the user experience that boosts engagement and retention.Think about that all-important initial interaction users have...</description>
       <category>Publicações internacionais</category>
       <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]</title>
+      <link>https://www.youtube.com/watch?v=1Lka-hNXP74</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=1Lka-hNXP74</guid>
+      <pubDate>Wed, 16 Dec 2026 00:26:59 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://www.youtube.com/watch?v=1Lka-hNXP74"&gt;https://www.youtube.com/watch?v=1Lka-hNXP74&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50912948"&gt;https://news.ycombinator.com/item?id=50912948&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 1033&lt;/p&gt;
+&lt;p&gt;# Comments: 335&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
     <item>
       <title>[Tableless] Tijolo ou papel para gerar renda: comparando shoppings, galpões e títulos isentos de IR</title>
@@ -917,6 +1143,30 @@
       <source url="https://www.figma.com/blog/feed/atom.xml">Figma Blog</source>
     </item>
     <item>
+      <title>[Hacker News — UX (50+ pontos)] Selected design of future euro banknotes</title>
+      <link>https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/html/index.en.html</link>
+      <guid isPermaLink="true">https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/html/index.en.html</guid>
+      <pubDate>Mon, 14 Dec 2026 16:57:57 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/html/index.en.html"&gt;https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/html/index.en.html&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50892901"&gt;https://news.ycombinator.com/item?id=50892901&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 56&lt;/p&gt;
+&lt;p&gt;# Comments: 40&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] Recalculating How We Use WebAssembly</title>
+      <link>https://sarah.dev/blog/recalculating-how-we-use-webassembly/</link>
+      <guid isPermaLink="true">https://sarah.dev/blog/recalculating-how-we-use-webassembly/</guid>
+      <pubDate>Mon, 14 Dec 2026 15:39:14 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://sarah.dev/blog/recalculating-how-we-use-webassembly/"&gt;https://sarah.dev/blog/recalculating-how-we-use-webassembly/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50891531"&gt;https://news.ycombinator.com/item?id=50891531&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 128&lt;/p&gt;
+&lt;p&gt;# Comments: 63&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
       <title>[UX Planet] Claude Projects 2.0</title>
       <link>https://uxplanet.org/claude-projects-2-0-0c174d5445c5?source=rss----819cc2aaeee0---4</link>
       <guid isPermaLink="true">https://uxplanet.org/claude-projects-2-0-0c174d5445c5?source=rss----819cc2aaeee0---4</guid>
@@ -933,6 +1183,18 @@
       <description>Academy UX founder Adam Perlis on why designers are best placed to build now, design systems before screens, and listening first.</description>
       <category>Publicações internacionais</category>
       <source url="https://tympanus.net/codrops/feed/">Codrops</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] Rails-formal: TLA+ models of concurrent designs in Ruby on Rails</title>
+      <link>https://github.com/rafaelfranca/rails-formal</link>
+      <guid isPermaLink="true">https://github.com/rafaelfranca/rails-formal</guid>
+      <pubDate>Mon, 14 Dec 2026 14:00:42 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://github.com/rafaelfranca/rails-formal"&gt;https://github.com/rafaelfranca/rails-formal&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50890071"&gt;https://news.ycombinator.com/item?id=50890071&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 66&lt;/p&gt;
+&lt;p&gt;# Comments: 21&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
     <item>
       <title>[UX Planet] I Tested GPT-6.3 Astra</title>
@@ -1044,6 +1306,19 @@
       <source url="https://lobste.rs/t/design.rss">Lobsters — tag design</source>
     </item>
     <item>
+      <title>[Hacker News — UX (50+ pontos)] Show HN: No Slop UI</title>
+      <link>https://no-slop-ui.dev/</link>
+      <guid isPermaLink="true">https://no-slop-ui.dev/</guid>
+      <pubDate>Sat, 12 Dec 2026 12:34:40 GMT</pubDate>
+      <description>&lt;p&gt;My frustration with sloppy UIs done by (mostly) by ai agents I use, but also by myself because I'm anything but a great UI designer, led me to create this skill. What it does exactly you can see in the slider example before/after we've built to showcase the capabilities. I'd appreciate a comment or feedback what you think of this. Cheers! Leo.&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50865101"&gt;https://news.ycombinator.com/item?id=50865101&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 224&lt;/p&gt;
+&lt;p&gt;# Comments: 146&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
       <title>[Medium — Design de Produto] O caminho de quem diz não</title>
       <link>https://medium.com/@rodrigobritorn/o-caminho-de-quem-diz-n%C3%A3o-cd957a350de3?source=rss------design_de_produto-5</link>
       <guid isPermaLink="true">https://medium.com/@rodrigobritorn/o-caminho-de-quem-diz-n%C3%A3o-cd957a350de3?source=rss------design_de_produto-5</guid>
@@ -1143,6 +1418,18 @@
       <source url="https://www.smashingmagazine.com/feed/">Smashing Magazine</source>
     </item>
     <item>
+      <title>[Hacker News — UX (50+ pontos)] German restaurant serves up the full grandma experience</title>
+      <link>https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9</link>
+      <guid isPermaLink="true">https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9</guid>
+      <pubDate>Thu, 10 Dec 2026 20:05:21 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9"&gt;https://apnews.com/article/germany-restaurant-grandma-kitchen-1054ef17ad8dcc039f136046e5ed72c9&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50843600"&gt;https://news.ycombinator.com/item?id=50843600&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 187&lt;/p&gt;
+&lt;p&gt;# Comments: 89&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
       <title>[UX Collective 🇧🇷 (artigos)] Encontros e desencontros com o livro Designing AI Interfaces</title>
       <link>https://brasil.uxdesign.cc/encontros-e-desencontros-com-o-livro-designing-ai-interfaces-b9524670a14a?source=rss----6f71781500a4---4</link>
       <guid isPermaLink="true">https://brasil.uxdesign.cc/encontros-e-desencontros-com-o-livro-designing-ai-interfaces-b9524670a14a?source=rss----6f71781500a4---4</guid>
@@ -1197,25 +1484,6 @@
       <source url="https://sidebar.io/feed.xml">Sidebar (curadoria diária)</source>
     </item>
     <item>
-      <title>[Sidebar (curadoria diária)] State of AI 2026</title>
-      <link>https://sidebar.io/out/25105?ref=rss</link>
-      <guid isPermaLink="true">https://sidebar.io/out/25105?ref=rss</guid>
-      <pubDate>Thu, 10 Dec 2026 05:01:00 GMT</pubDate>
-      <description>&lt;p&gt;What 3.1 quadrillion tokens say about how the world used AI this year.&lt;/p&gt;</description>
-      <category>Publicações internacionais</category>
-      <source url="https://sidebar.io/feed.xml">Sidebar (curadoria diária)</source>
-    </item>
-    <item>
-      <title>[UX Magazine] ﻿How to Choose a Safe UK Casino: Essential Checklist</title>
-      <link>https://uxmag.com/articles/how-to-choose-a-safe-uk-casino-essential-checklist</link>
-      <guid isPermaLink="true">https://uxmag.com/articles/how-to-choose-a-safe-uk-casino-essential-checklist</guid>
-      <pubDate>Wed, 09 Dec 2026 19:05:27 GMT</pubDate>
-      <description>&lt;p&gt;How to Choose a Safe UK Casino: Essential Checklist Start With Licensing and Regulatory Protection The first checkpoint for any safe UK casino is a valid UK gambling licence. In the United Kingdom, online gambling operators must be authorised by the Gambling Commission, which sets standards for fairness, player protection, anti-money-laundering controls and complaint handling.&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://uxmag.com/articles/how-to-choose-a-safe-uk-casino-essential-checklist"&gt;﻿How to Choose a Safe UK Casino: Essential Checklist&lt;/a&gt; appeared first on &lt;a href="https://uxmag.com"&gt;UX Magazine&lt;/a&gt;.&lt;/p&gt;</description>
-      <category>Publicações internacionais</category>
-      <source url="https://uxmag.com/feed">UX Magazine</source>
-    </item>
-    <item>
       <title>[Figma Blog] How leaders are approaching AI adoption that endures</title>
       <link>https://www.figma.com/blog/how-leaders-are-approaching-ai-adoption-that-endures/</link>
       <guid isPermaLink="true">https://www.figma.com/blog/how-leaders-are-approaching-ai-adoption-that-endures/</guid>
@@ -1223,61 +1491,6 @@
       <description>Figma’s Director of AI Model Design Emily Campbell joins Head of Insights Andrew Hogan in a conversation about how teams at Figma drive AI adoption that lasts.</description>
       <category>Publicações internacionais</category>
       <source url="https://www.figma.com/blog/feed/atom.xml">Figma Blog</source>
-    </item>
-    <item>
-      <title>[Smashing Magazine] Meet Maturing Design Systems, A Brand-New Smashing Book</title>
-      <link>https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/</link>
-      <guid isPermaLink="true">https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/</guid>
-      <pubDate>Wed, 09 Dec 2026 11:00:00 GMT</pubDate>
-      <description>Meet our brand-new book, “Maturing Design Systems.” Ben Callahan pulls from years of experience building and consulting on design systems to create a framework for growth and stability. &lt;a href="https://www.smashingmagazine.com/printed-books/maturing-design-systems/"&gt;Pre-order the print edition&lt;/a&gt; or &lt;a href="https://www.smashingmagazine.com/ebooks/maturing-design-systems-ebook/"&gt;get the eBook right away.&lt;/a&gt;</description>
-      <category>Publicações internacionais</category>
-      <source url="https://www.smashingmagazine.com/feed/">Smashing Magazine</source>
-    </item>
-    <item>
-      <title>[UX Magazine] iPhone Casino Sites UK Guide ,  Smart Play Tips</title>
-      <link>https://uxmag.com/articles/iphone-casino-sites-uk-guide-smart-play-tips</link>
-      <guid isPermaLink="true">https://uxmag.com/articles/iphone-casino-sites-uk-guide-smart-play-tips</guid>
-      <pubDate>Wed, 09 Dec 2026 07:29:24 GMT</pubDate>
-      <description>&lt;p&gt;﻿iPhone Casino Sites UK Guide , Smart Play Tips How iPhone casino sites work for UK players iPhone casino sites are mobile gambling platforms designed around Apple hardware, Safari browsing, and app-style performance. For United Kingdom players, the practical question is not simply whether a site looks good on a phone, but whether it delivers&lt;/p&gt;
-&lt;p&gt;The post &lt;a href="https://uxmag.com/articles/iphone-casino-sites-uk-guide-smart-play-tips"&gt;iPhone Casino Sites UK Guide ,  Smart Play Tips&lt;/a&gt; appeared first on &lt;a href="https://uxmag.com"&gt;UX Magazine&lt;/a&gt;.&lt;/p&gt;</description>
-      <category>Publicações internacionais</category>
-      <source url="https://uxmag.com/feed">UX Magazine</source>
-    </item>
-    <item>
-      <title>[Sidebar (curadoria diária)] How I use AI as a solo designer</title>
-      <link>https://sidebar.io/out/25104?ref=rss</link>
-      <guid isPermaLink="true">https://sidebar.io/out/25104?ref=rss</guid>
-      <pubDate>Wed, 09 Dec 2026 05:05:00 GMT</pubDate>
-      <description>&lt;p&gt;Things that work well, and things that kind of failed.&lt;/p&gt;</description>
-      <category>Publicações internacionais</category>
-      <source url="https://sidebar.io/feed.xml">Sidebar (curadoria diária)</source>
-    </item>
-    <item>
-      <title>[Sidebar (curadoria diária)] Medium's 2026 in Stories</title>
-      <link>https://sidebar.io/out/25103?ref=rss</link>
-      <guid isPermaLink="true">https://sidebar.io/out/25103?ref=rss</guid>
-      <pubDate>Wed, 09 Dec 2026 05:04:00 GMT</pubDate>
-      <description>&lt;p&gt;A year looks different depending on who’s telling the story. Explore a collection of the writing that stayed with us long after we read it.&lt;/p&gt;</description>
-      <category>Publicações internacionais</category>
-      <source url="https://sidebar.io/feed.xml">Sidebar (curadoria diária)</source>
-    </item>
-    <item>
-      <title>[Sidebar (curadoria diária)] Book of Shapes</title>
-      <link>https://sidebar.io/out/25102?ref=rss</link>
-      <guid isPermaLink="true">https://sidebar.io/out/25102?ref=rss</guid>
-      <pubDate>Wed, 09 Dec 2026 05:03:00 GMT</pubDate>
-      <description>&lt;p&gt;Generative SVG patterns for designers. Tune every pattern live, download it as SVG or paste it into Figma. Free to use, commercial work included.&lt;/p&gt;</description>
-      <category>Publicações internacionais</category>
-      <source url="https://sidebar.io/feed.xml">Sidebar (curadoria diária)</source>
-    </item>
-    <item>
-      <title>[Sidebar (curadoria diária)] Software is dead, personalized software is not</title>
-      <link>https://sidebar.io/out/25101?ref=rss</link>
-      <guid isPermaLink="true">https://sidebar.io/out/25101?ref=rss</guid>
-      <pubDate>Wed, 09 Dec 2026 05:02:00 GMT</pubDate>
-      <description>&lt;p&gt;In a world where my $20 codex subscription can re-build any app on the app store, why would I ever pay anything for apps on the app store?&lt;/p&gt;</description>
-      <category>Publicações internacionais</category>
-      <source url="https://sidebar.io/feed.xml">Sidebar (curadoria diária)</source>
     </item>
   </channel>
 </rss>
