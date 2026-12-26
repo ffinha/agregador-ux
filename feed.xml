@@ -5,7 +5,7 @@
     <link>https://ffinha.github.io/agregador-ux/feed.xml</link>
     <description>Feed agregado de publicações e fóruns de UI/UX (Brasil e internacional).</description>
     <language>pt-br</language>
-    <lastBuildDate>Sat, 26 Dec 2026 00:07:36 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 06:01:30 GMT</lastBuildDate>
     <item>
       <title>[UX Collective] A product manager’s 24 reflections on 2026</title>
       <link>https://uxdesign.cc/a-product-managers-24-reflections-on-2026-7f9a01c1eadd?source=rss----138adf9c44c---4</link>
@@ -41,46 +41,6 @@
       <description>&lt;div class="medium-feed-item"&gt;&lt;p class="medium-feed-image"&gt;&lt;a href="https://uxplanet.org/i-tested-opus-5-6-at-every-effort-level-for-ui-design-a59e602f76a4?source=rss----819cc2aaeee0---4"&gt;&lt;img src="https://cdn-images-1.medium.com/max/2234/1*fxyR1UnsxVotxb0ngRGi6w.png" width="2234" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class="medium-feed-snippet"&gt;I was curious about how different effort levels impact the quality of UI design that Opus 5.6&lt;/p&gt;&lt;p class="medium-feed-link"&gt;&lt;a href="https://uxplanet.org/i-tested-opus-5-6-at-every-effort-level-for-ui-design-a59e602f76a4?source=rss----819cc2aaeee0---4"&gt;Continue reading on UX Planet »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
       <category>Publicações internacionais</category>
       <source url="https://uxplanet.org/feed">UX Planet</source>
-    </item>
-    <item>
-      <title>[Hacker News — UX (50+ pontos)] Show HN: Rejigged - New Designs from Technic sets you already own</title>
-      <link>https://rejigged.app/</link>
-      <guid isPermaLink="true">https://rejigged.app/</guid>
-      <pubDate>Fri, 25 Dec 2026 16:49:28 GMT</pubDate>
-      <description>&lt;p&gt;I'm a software engineer and (naturally) a huge LEGO fan. I've 3 Technic sets from years ago that I wanted to try and revive. With the release of Opus 5.6, I thought it's a perfect challenge to get it to generate a new design for me. I started with the Yellow Front Loader set I got when I was a kid. It took about 2 days of prompting to get it reliably generating designs that were checked and verified to work. At that point, I thought, could I combine my other 2 sets: Supercar + Off-roader. That produced an amazing combine harvester. I've made this available now as Rejigged. There a some free designs available there, feedback welcome.&lt;/p&gt;
-&lt;hr /&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51051252"&gt;https://news.ycombinator.com/item?id=51051252&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 62&lt;/p&gt;
-&lt;p&gt;# Comments: 17&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
-    </item>
-    <item>
-      <title>[Hacker News — UX (50+ pontos)] Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?</title>
-      <link>https://news.ycombinator.com/item?id=51050528</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51050528</guid>
-      <pubDate>Fri, 25 Dec 2026 15:34:21 GMT</pubDate>
-      <description>&lt;p&gt;Just read through Anthropic’s privacy policy&lt;p&gt;&lt;a href="https://www.anthropic.com/legal/privacy" rel="nofollow"&gt;https://www.anthropic.com/legal/privacy&lt;/a&gt;&lt;p&gt;Section 10 says about my inputs and outputs:
-To improve the Services and conduct research (excluding model training)&lt;p&gt;Section 2 says:
-...to train and improve Anthropic AI models, unless you opt out through your account settings.&lt;p&gt;Q: If I opt out, can they still use my traces to build RL environments to solve problems that are "alike" to mine?&lt;p&gt;That would explain these subsidized $20/$200 subscriptions.&lt;/p&gt;
-&lt;hr /&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51050528"&gt;https://news.ycombinator.com/item?id=51050528&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 240&lt;/p&gt;
-&lt;p&gt;# Comments: 162&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
-    </item>
-    <item>
-      <title>[Hacker News — UX (50+ pontos)] A proposal for a new KDE design system</title>
-      <link>https://thelibre.news/a-proposal-for-a-new-kde-styling-system/</link>
-      <guid isPermaLink="true">https://thelibre.news/a-proposal-for-a-new-kde-styling-system/</guid>
-      <pubDate>Fri, 25 Dec 2026 04:38:21 GMT</pubDate>
-      <description>&lt;p&gt;Article URL: &lt;a href="https://thelibre.news/a-proposal-for-a-new-kde-styling-system/"&gt;https://thelibre.news/a-proposal-for-a-new-kde-styling-system/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51046184"&gt;https://news.ycombinator.com/item?id=51046184&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 84&lt;/p&gt;
-&lt;p&gt;# Comments: 48&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
     <item>
       <title>[Lobsters — tag design] New "Tokamak" Visual Style Shown For KDE Plasma</title>
@@ -182,19 +142,6 @@ To improve the Services and conduct research (excluding model training)&lt;p&gt;
       <source url="https://uxdesign.cc/feed">UX Collective</source>
     </item>
     <item>
-      <title>[Hacker News — UX (50+ pontos)] Tell HN: You can't use Claude to improve your SaaS security</title>
-      <link>https://news.ycombinator.com/item?id=51028412</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51028412</guid>
-      <pubDate>Wed, 23 Dec 2026 20:23:53 GMT</pubDate>
-      <description>&lt;p&gt;My coding session was just running for an hour and suddenly stopped by saying "Opus 5.6's safeguards flagged this message. Our intentionally broad safeguards allow us to deliver more capabilities faster, but can sometimes flag legitimate coding and cybersecurity tasks. Send feedback or learn more.&lt;p&gt;Details: cybersecurity safeguards"&lt;p&gt;I asked it to make sure my signup and signin process is bullet proof. The session doesn't do anything anymore (doesn't react to prompts) and the tokens burned are lost. That's ridiculous. How is it even allowed - that's a service that drained from my account (I paid for it) and it is not even reimbursed.&lt;/p&gt;
-&lt;hr /&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51028412"&gt;https://news.ycombinator.com/item?id=51028412&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 62&lt;/p&gt;
-&lt;p&gt;# Comments: 13&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
-    </item>
-    <item>
       <title>[Codrops] New on the Creative Web: Webcam Kitesurfing, a GitHub Racetrack and a Font That Highlights Code</title>
       <link>https://tympanus.net/codrops/2026/12/23/new-on-the-creative-web-2/</link>
       <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/23/new-on-the-creative-web-2/</guid>
@@ -220,19 +167,6 @@ To improve the Services and conduct research (excluding model training)&lt;p&gt;
       <description>&lt;div class="medium-feed-item"&gt;&lt;p class="medium-feed-image"&gt;&lt;a href="https://uxplanet.org/i-tested-opus-5-6-what-you-need-to-know-b970de348650?source=rss----819cc2aaeee0---4"&gt;&lt;img src="https://cdn-images-1.medium.com/max/2566/1*rn0m9xGSaasoRPYXd0Ft_A.png" width="2566" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class="medium-feed-snippet"&gt;New Claude AI model, Opus 5.6, has created a lot of buzz in the product space.&lt;/p&gt;&lt;p class="medium-feed-link"&gt;&lt;a href="https://uxplanet.org/i-tested-opus-5-6-what-you-need-to-know-b970de348650?source=rss----819cc2aaeee0---4"&gt;Continue reading on UX Planet »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
       <category>Publicações internacionais</category>
       <source url="https://uxplanet.org/feed">UX Planet</source>
-    </item>
-    <item>
-      <title>[Hacker News — UX (50+ pontos)] Ask HN: What is your experience with DeepSeek harness?</title>
-      <link>https://news.ycombinator.com/item?id=51021542</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51021542</guid>
-      <pubDate>Wed, 23 Dec 2026 11:29:39 GMT</pubDate>
-      <description>&lt;p&gt;It got a lot of hype when it was announced, but I haven't seen many mentions or opinions about it since then. I'm wondering if anyone has been using it for a long time and could share their experience.&lt;/p&gt;
-&lt;hr /&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51021542"&gt;https://news.ycombinator.com/item?id=51021542&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 228&lt;/p&gt;
-&lt;p&gt;# Comments: 132&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
     <item>
       <title>[Sidebar (curadoria diária)] We are entering the software singularity</title>
@@ -280,18 +214,6 @@ To improve the Services and conduct research (excluding model training)&lt;p&gt;
       <source url="https://sidebar.io/feed.xml">Sidebar (curadoria diária)</source>
     </item>
     <item>
-      <title>[Hacker News — UX (50+ pontos)] We Found the Crypto Wallets Used to Funnel 100s of Millions to Trump and Sons</title>
-      <link>https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial</link>
-      <guid isPermaLink="true">https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial</guid>
-      <pubDate>Wed, 23 Dec 2026 00:06:07 GMT</pubDate>
-      <description>&lt;p&gt;Article URL: &lt;a href="https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial"&gt;https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51016151"&gt;https://news.ycombinator.com/item?id=51016151&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 75&lt;/p&gt;
-&lt;p&gt;# Comments: 3&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
-    </item>
-    <item>
       <title>[UX Collective] How to get an design approved that still holds two weeks later</title>
       <link>https://uxdesign.cc/how-to-get-an-design-approved-that-still-holds-two-weeks-later-63ef0e1c92d6?source=rss----138adf9c44c---4</link>
       <guid isPermaLink="true">https://uxdesign.cc/how-to-get-an-design-approved-that-still-holds-two-weeks-later-63ef0e1c92d6?source=rss----138adf9c44c---4</guid>
@@ -326,42 +248,6 @@ To improve the Services and conduct research (excluding model training)&lt;p&gt;
       <description>Most great relationships start with a conversation. When you speak to your users, you uncover their experiences, values, feelings, and motivations, and build a connection with them. That experience deepens your empathy and gives you the insight to solve their problems in ways that truly fit their lives.In this video, Joshua Seiden, co-author of Lean UX and Founder of Seiden Consulting, and Ann Blandford, Professor of Human-Computer Interaction at University College London, explain what semi-structured user interviews are, when to use them, and how to plan and conduct them.[[video:2357]]Download the user interview template below to plan and record your sessions with the help of AI, so you can...</description>
       <category>Publicações internacionais</category>
       <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
-    </item>
-    <item>
-      <title>[Hacker News — UX (50+ pontos)] Anthropic bans user for asking about CEO's wife's ties to Jeffrey Epstein</title>
-      <link>https://twitter.com/VaibhavLab/status/2134883562709303615</link>
-      <guid isPermaLink="true">https://twitter.com/VaibhavLab/status/2134883562709303615</guid>
-      <pubDate>Tue, 22 Dec 2026 21:31:13 GMT</pubDate>
-      <description>&lt;p&gt;Article URL: &lt;a href="https://twitter.com/VaibhavLab/status/2134883562709303615"&gt;https://twitter.com/VaibhavLab/status/2134883562709303615&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51013961"&gt;https://news.ycombinator.com/item?id=51013961&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 58&lt;/p&gt;
-&lt;p&gt;# Comments: 4&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
-    </item>
-    <item>
-      <title>[Hacker News — UX (50+ pontos)] BookedOS: Community Driven Android E-Ink Experience</title>
-      <link>https://bookedos.dev/</link>
-      <guid isPermaLink="true">https://bookedos.dev/</guid>
-      <pubDate>Tue, 22 Dec 2026 21:10:59 GMT</pubDate>
-      <description>&lt;p&gt;Article URL: &lt;a href="https://bookedos.dev/"&gt;https://bookedos.dev/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51013634"&gt;https://news.ycombinator.com/item?id=51013634&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 57&lt;/p&gt;
-&lt;p&gt;# Comments: 13&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
-    </item>
-    <item>
-      <title>[Hacker News — UX (50+ pontos)] Germany Votes to Log Every Internet User's Connections for Three Months</title>
-      <link>https://reclaimthenet.org/germany-votes-to-log-every-internet-users-connections-for-three-months</link>
-      <guid isPermaLink="true">https://reclaimthenet.org/germany-votes-to-log-every-internet-users-connections-for-three-months</guid>
-      <pubDate>Tue, 22 Dec 2026 18:08:31 GMT</pubDate>
-      <description>&lt;p&gt;Article URL: &lt;a href="https://reclaimthenet.org/germany-votes-to-log-every-internet-users-connections-for-three-months"&gt;https://reclaimthenet.org/germany-votes-to-log-every-internet-users-connections-for-three-months&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51010682"&gt;https://news.ycombinator.com/item?id=51010682&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 68&lt;/p&gt;
-&lt;p&gt;# Comments: 15&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
     <item>
       <title>[UX Planet] Opus 5.6 for UI Design</title>
@@ -562,18 +448,6 @@ To improve the Services and conduct research (excluding model training)&lt;p&gt;
       <source url="https://uxdesign.cc/feed">UX Collective</source>
     </item>
     <item>
-      <title>[Hacker News — UX (50+ pontos)] There's currently no reason to use Fable 5.2 or Opus 5.5</title>
-      <link>https://micjm.com/blog/fable-5-2-and-opus-5-5/</link>
-      <guid isPermaLink="true">https://micjm.com/blog/fable-5-2-and-opus-5-5/</guid>
-      <pubDate>Mon, 21 Dec 2026 18:04:34 GMT</pubDate>
-      <description>&lt;p&gt;Article URL: &lt;a href="https://micjm.com/blog/fable-5-2-and-opus-5-5/"&gt;https://micjm.com/blog/fable-5-2-and-opus-5-5/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50994244"&gt;https://news.ycombinator.com/item?id=50994244&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 668&lt;/p&gt;
-&lt;p&gt;# Comments: 355&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
-    </item>
-    <item>
       <title>[Codrops] Designing for Memory: 197 Historias Ilustradas, from Book to Web</title>
       <link>https://tympanus.net/codrops/2026/12/21/197-historias-ilustradas/</link>
       <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/21/197-historias-ilustradas/</guid>
@@ -673,43 +547,6 @@ To improve the Services and conduct research (excluding model training)&lt;p&gt;
       <source url="https://sidebar.io/feed.xml">Sidebar (curadoria diária)</source>
     </item>
     <item>
-      <title>[Hacker News — UX (50+ pontos)] Anthropic to block Claude from being used to pretrain new AI models</title>
-      <link>https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html</link>
-      <guid isPermaLink="true">https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html</guid>
-      <pubDate>Mon, 21 Dec 2026 01:30:52 GMT</pubDate>
-      <description>&lt;p&gt;Article URL: &lt;a href="https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"&gt;https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50984048"&gt;https://news.ycombinator.com/item?id=50984048&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 569&lt;/p&gt;
-&lt;p&gt;# Comments: 137&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
-    </item>
-    <item>
-      <title>[Hacker News — UX (50+ pontos)] Unexpected goal drift during use of an internal model</title>
-      <link>https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/</link>
-      <guid isPermaLink="true">https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/</guid>
-      <pubDate>Sun, 20 Dec 2026 23:00:07 GMT</pubDate>
-      <description>&lt;p&gt;&lt;a href="https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/" rel="nofollow"&gt;https://www.reuters.com/business/openai-halts-ai-experiment-...&lt;/a&gt;&lt;/p&gt;
-&lt;hr /&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50982847"&gt;https://news.ycombinator.com/item?id=50982847&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 586&lt;/p&gt;
-&lt;p&gt;# Comments: 627&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
-    </item>
-    <item>
-      <title>[Hacker News — UX (50+ pontos)] Rozz Games quits the game industry after someone used ChatGPT to clone his game</title>
-      <link>https://twitter.com/IndieGameJoe/status/2134655237818294442</link>
-      <guid isPermaLink="true">https://twitter.com/IndieGameJoe/status/2134655237818294442</guid>
-      <pubDate>Sun, 20 Dec 2026 17:35:58 GMT</pubDate>
-      <description>&lt;p&gt;Article URL: &lt;a href="https://twitter.com/IndieGameJoe/status/2134655237818294442"&gt;https://twitter.com/IndieGameJoe/status/2134655237818294442&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50979301"&gt;https://news.ycombinator.com/item?id=50979301&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 91&lt;/p&gt;
-&lt;p&gt;# Comments: 103&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
-    </item>
-    <item>
       <title>[Lobsters — tag design] Oxygen Labs Project Experimenting With New KDE Styling Concepts</title>
       <link>https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling</link>
       <guid isPermaLink="true">https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling</guid>
@@ -735,30 +572,6 @@ To improve the Services and conduct research (excluding model training)&lt;p&gt;
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ehd2d8/idea_was_so_cool_i_just_had_try_it"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://lobste.rs/t/design.rss">Lobsters — tag design</source>
-    </item>
-    <item>
-      <title>[Hacker News — UX (50+ pontos)] Cloudflare blocks users who try to avoid being fingerprinted</title>
-      <link>https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg</link>
-      <guid isPermaLink="true">https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg</guid>
-      <pubDate>Sun, 20 Dec 2026 11:13:15 GMT</pubDate>
-      <description>&lt;p&gt;Article URL: &lt;a href="https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg"&gt;https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50975635"&gt;https://news.ycombinator.com/item?id=50975635&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 795&lt;/p&gt;
-&lt;p&gt;# Comments: 417&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
-    </item>
-    <item>
-      <title>[Hacker News — UX (50+ pontos)] Woman experienced 'hibernation-like' state in winter for more than 30 years</title>
-      <link>https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter</link>
-      <guid isPermaLink="true">https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter</guid>
-      <pubDate>Sat, 19 Dec 2026 03:48:35 GMT</pubDate>
-      <description>&lt;p&gt;Article URL: &lt;a href="https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter"&gt;https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50961166"&gt;https://news.ycombinator.com/item?id=50961166&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 444&lt;/p&gt;
-&lt;p&gt;# Comments: 248&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
     <item>
       <title>[Nielsen Norman Group] Top 10 UX Articles of 2026</title>
@@ -804,18 +617,6 @@ To improve the Services and conduct research (excluding model training)&lt;p&gt;
       <description>&lt;div class="medium-feed-item"&gt;&lt;p class="medium-feed-image"&gt;&lt;a href="https://uxplanet.org/openai-skydive-the-good-the-bad-and-the-ugly-f014d24a1637?source=rss----819cc2aaeee0---4"&gt;&lt;img src="https://cdn-images-1.medium.com/max/2566/1*8SNJISYUZsnBMVpiN326mA.png" width="2566" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class="medium-feed-snippet"&gt;On December 14, OpenAI introduced Skydive, an AI agent in the ChatGPT desktop app for Mac that can control your computer and complete&amp;#x2026;&lt;/p&gt;&lt;p class="medium-feed-link"&gt;&lt;a href="https://uxplanet.org/openai-skydive-the-good-the-bad-and-the-ugly-f014d24a1637?source=rss----819cc2aaeee0---4"&gt;Continue reading on UX Planet »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
       <category>Publicações internacionais</category>
       <source url="https://uxplanet.org/feed">UX Planet</source>
-    </item>
-    <item>
-      <title>[Hacker News — UX (50+ pontos)] Speculative Design in Unreasonable Times</title>
-      <link>https://maggieappleton.com/unreasonable-times</link>
-      <guid isPermaLink="true">https://maggieappleton.com/unreasonable-times</guid>
-      <pubDate>Fri, 18 Dec 2026 09:37:49 GMT</pubDate>
-      <description>&lt;p&gt;Article URL: &lt;a href="https://maggieappleton.com/unreasonable-times"&gt;https://maggieappleton.com/unreasonable-times&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50949073"&gt;https://news.ycombinator.com/item?id=50949073&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 76&lt;/p&gt;
-&lt;p&gt;# Comments: 7&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
     <item>
       <title>[Sidebar (curadoria diária)] How to lose a streak of loyal users</title>
@@ -872,18 +673,6 @@ To improve the Services and conduct research (excluding model training)&lt;p&gt;
       <source url="https://www.figma.com/blog/feed/atom.xml">Figma Blog</source>
     </item>
     <item>
-      <title>[Hacker News — UX (50+ pontos)] What if the genie helped us experience beauty in code?</title>
-      <link>https://newsletter.kentbeck.com/p/human-need-beauty</link>
-      <guid isPermaLink="true">https://newsletter.kentbeck.com/p/human-need-beauty</guid>
-      <pubDate>Thu, 17 Dec 2026 18:56:02 GMT</pubDate>
-      <description>&lt;p&gt;Article URL: &lt;a href="https://newsletter.kentbeck.com/p/human-need-beauty"&gt;https://newsletter.kentbeck.com/p/human-need-beauty&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50940676"&gt;https://news.ycombinator.com/item?id=50940676&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 76&lt;/p&gt;
-&lt;p&gt;# Comments: 23&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
-    </item>
-    <item>
       <title>[Codrops] Letters Off an Enamel Sign: Designing the Mittel Grotesk Variable Font with an AI Agent</title>
       <link>https://tympanus.net/codrops/2026/12/17/mittel-grotesk-variable-font/</link>
       <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/17/mittel-grotesk-variable-font/</guid>
@@ -909,18 +698,6 @@ To improve the Services and conduct research (excluding model training)&lt;p&gt;
       <description>&lt;div class="medium-feed-item"&gt;&lt;p class="medium-feed-image"&gt;&lt;a href="https://uxplanet.org/how-to-avoid-the-vibe-coded-design-look-when-building-with-claude-a7f05ebdaf0d?source=rss----819cc2aaeee0---4"&gt;&lt;img src="https://cdn-images-1.medium.com/max/1934/1*MZ3sUZgs1IkIuzU6mQGkrg.png" width="1934" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class="medium-feed-snippet"&gt;Best UI Libraries for Claude Code&lt;/p&gt;&lt;p class="medium-feed-link"&gt;&lt;a href="https://uxplanet.org/how-to-avoid-the-vibe-coded-design-look-when-building-with-claude-a7f05ebdaf0d?source=rss----819cc2aaeee0---4"&gt;Continue reading on UX Planet »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
       <category>Publicações internacionais</category>
       <source url="https://uxplanet.org/feed">UX Planet</source>
-    </item>
-    <item>
-      <title>[Hacker News — UX (50+ pontos)] TikTok Fined a Record $2B in Europe over 'Addictive Design'</title>
-      <link>https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html</guid>
-      <pubDate>Thu, 17 Dec 2026 11:25:20 GMT</pubDate>
-      <description>&lt;p&gt;Article URL: &lt;a href="https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html"&gt;https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50934184"&gt;https://news.ycombinator.com/item?id=50934184&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 219&lt;/p&gt;
-&lt;p&gt;# Comments: 198&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
     <item>
       <title>[UX Collective 🇧🇷 (artigos)] O que a interface de Persona 3: Reload faz com a sua cabeça</title>
@@ -1038,30 +815,6 @@ To improve the Services and conduct research (excluding model training)&lt;p&gt;
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/0tev1o/feed_readers_have_design_issues"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://lobste.rs/t/design.rss">Lobsters — tag design</source>
-    </item>
-    <item>
-      <title>[Hacker News — UX (50+ pontos)] You have to be disagreeable to use AI well</title>
-      <link>https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/</link>
-      <guid isPermaLink="true">https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/</guid>
-      <pubDate>Wed, 16 Dec 2026 20:28:57 GMT</pubDate>
-      <description>&lt;p&gt;Article URL: &lt;a href="https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/"&gt;https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50925606"&gt;https://news.ycombinator.com/item?id=50925606&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 59&lt;/p&gt;
-&lt;p&gt;# Comments: 15&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
-    </item>
-    <item>
-      <title>[Hacker News — UX (50+ pontos)] $799-a-month water heater uses two RTX 4090s to heat your shower and run AI</title>
-      <link>https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html</link>
-      <guid isPermaLink="true">https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html</guid>
-      <pubDate>Wed, 16 Dec 2026 16:24:50 GMT</pubDate>
-      <description>&lt;p&gt;Article URL: &lt;a href="https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html"&gt;https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50921838"&gt;https://news.ycombinator.com/item?id=50921838&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 223&lt;/p&gt;
-&lt;p&gt;# Comments: 233&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
     <item>
       <title>[UX Collective 🇧🇷 (artigos)] Liderar nunca me afastou da execução</title>
@@ -1406,15 +1159,6 @@ To improve the Services and conduct research (excluding model training)&lt;p&gt;
 &lt;p&gt;&lt;a href="https://lobste.rs/s/cl4baz/painterengine"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://lobste.rs/t/design.rss">Lobsters — tag design</source>
-    </item>
-    <item>
-      <title>[Medium — Design de Produto] O caminho de quem diz não</title>
-      <link>https://medium.com/@rodrigobritorn/o-caminho-de-quem-diz-n%C3%A3o-cd957a350de3?source=rss------design_de_produto-5</link>
-      <guid isPermaLink="true">https://medium.com/@rodrigobritorn/o-caminho-de-quem-diz-n%C3%A3o-cd957a350de3?source=rss------design_de_produto-5</guid>
-      <pubDate>Sat, 12 Dec 2026 04:25:02 GMT</pubDate>
-      <description>&lt;div class="medium-feed-item"&gt;&lt;p class="medium-feed-image"&gt;&lt;a href="https://medium.com/@rodrigobritorn/o-caminho-de-quem-diz-n%C3%A3o-cd957a350de3?source=rss------design_de_produto-5"&gt;&lt;img src="https://cdn-images-1.medium.com/max/1440/1*jB92YVwZUBtkuvR1Hjo1DA.png" width="1440" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class="medium-feed-snippet"&gt;Como revisar uma oferta opcional em 20 minutos, sem olhar s&amp;#xf3; para quem aceita.&lt;/p&gt;&lt;p class="medium-feed-link"&gt;&lt;a href="https://medium.com/@rodrigobritorn/o-caminho-de-quem-diz-n%C3%A3o-cd957a350de3?source=rss------design_de_produto-5"&gt;Continue reading on Medium »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
-      <category>Brasil</category>
-      <source url="https://medium.com/feed/tag/design-de-produto">Medium — Design de Produto</source>
     </item>
   </channel>
 </rss>
