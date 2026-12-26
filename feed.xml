@@ -5,7 +5,7 @@
     <link>https://ffinha.github.io/agregador-ux/feed.xml</link>
     <description>Feed agregado de publicações e fóruns de UI/UX (Brasil e internacional).</description>
     <language>pt-br</language>
-    <lastBuildDate>Fri, 25 Dec 2026 19:54:15 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 00:07:36 GMT</lastBuildDate>
     <item>
       <title>[UX Collective] A product manager’s 24 reflections on 2026</title>
       <link>https://uxdesign.cc/a-product-managers-24-reflections-on-2026-7f9a01c1eadd?source=rss----138adf9c44c---4</link>
@@ -25,6 +25,15 @@
       <source url="https://uxdesign.cc/feed">UX Collective</source>
     </item>
     <item>
+      <title>[Nielsen Norman Group] Top 10 UX Videos of 2026</title>
+      <link>https://www.nngroup.com/articles/top-videos-2026/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication</link>
+      <guid isPermaLink="true">https://www.nngroup.com/articles/top-videos-2026/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication</guid>
+      <pubDate>Fri, 25 Dec 2026 18:00:00 GMT</pubDate>
+      <description>The videos published in 2026 that were most popular at launch</description>
+      <category>Publicações internacionais</category>
+      <source url="https://www.nngroup.com/feed/rss/">Nielsen Norman Group</source>
+    </item>
+    <item>
       <title>[UX Planet] I Tested Opus 5.6 at Every Effort Level for UI Design</title>
       <link>https://uxplanet.org/i-tested-opus-5-6-at-every-effort-level-for-ui-design-a59e602f76a4?source=rss----819cc2aaeee0---4</link>
       <guid isPermaLink="true">https://uxplanet.org/i-tested-opus-5-6-at-every-effort-level-for-ui-design-a59e602f76a4?source=rss----819cc2aaeee0---4</guid>
@@ -34,14 +43,15 @@
       <source url="https://uxplanet.org/feed">UX Planet</source>
     </item>
     <item>
-      <title>[Hacker News — UX (50+ pontos)] Inference Cooperative is AI under users' control</title>
-      <link>https://docs.inference.coop/</link>
-      <guid isPermaLink="true">https://docs.inference.coop/</guid>
-      <pubDate>Fri, 25 Dec 2026 15:49:54 GMT</pubDate>
-      <description>&lt;p&gt;Article URL: &lt;a href="https://docs.inference.coop/"&gt;https://docs.inference.coop/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51050669"&gt;https://news.ycombinator.com/item?id=51050669&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 179&lt;/p&gt;
-&lt;p&gt;# Comments: 69&lt;/p&gt;</description>
+      <title>[Hacker News — UX (50+ pontos)] Show HN: Rejigged - New Designs from Technic sets you already own</title>
+      <link>https://rejigged.app/</link>
+      <guid isPermaLink="true">https://rejigged.app/</guid>
+      <pubDate>Fri, 25 Dec 2026 16:49:28 GMT</pubDate>
+      <description>&lt;p&gt;I'm a software engineer and (naturally) a huge LEGO fan. I've 3 Technic sets from years ago that I wanted to try and revive. With the release of Opus 5.6, I thought it's a perfect challenge to get it to generate a new design for me. I started with the Yellow Front Loader set I got when I was a kid. It took about 2 days of prompting to get it reliably generating designs that were checked and verified to work. At that point, I thought, could I combine my other 2 sets: Supercar + Off-roader. That produced an amazing combine harvester. I've made this available now as Rejigged. There a some free designs available there, feedback welcome.&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51051252"&gt;https://news.ycombinator.com/item?id=51051252&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 62&lt;/p&gt;
+&lt;p&gt;# Comments: 17&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
@@ -55,8 +65,20 @@ To improve the Services and conduct research (excluding model training)&lt;p&gt;
 ...to train and improve Anthropic AI models, unless you opt out through your account settings.&lt;p&gt;Q: If I opt out, can they still use my traces to build RL environments to solve problems that are "alike" to mine?&lt;p&gt;That would explain these subsidized $20/$200 subscriptions.&lt;/p&gt;
 &lt;hr /&gt;
 &lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51050528"&gt;https://news.ycombinator.com/item?id=51050528&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 180&lt;/p&gt;
-&lt;p&gt;# Comments: 123&lt;/p&gt;</description>
+&lt;p&gt;Points: 240&lt;/p&gt;
+&lt;p&gt;# Comments: 162&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] A proposal for a new KDE design system</title>
+      <link>https://thelibre.news/a-proposal-for-a-new-kde-styling-system/</link>
+      <guid isPermaLink="true">https://thelibre.news/a-proposal-for-a-new-kde-styling-system/</guid>
+      <pubDate>Fri, 25 Dec 2026 04:38:21 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://thelibre.news/a-proposal-for-a-new-kde-styling-system/"&gt;https://thelibre.news/a-proposal-for-a-new-kde-styling-system/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51046184"&gt;https://news.ycombinator.com/item?id=51046184&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 84&lt;/p&gt;
+&lt;p&gt;# Comments: 48&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
@@ -264,7 +286,7 @@ To improve the Services and conduct research (excluding model training)&lt;p&gt;
       <pubDate>Wed, 23 Dec 2026 00:06:07 GMT</pubDate>
       <description>&lt;p&gt;Article URL: &lt;a href="https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial"&gt;https://www.propublica.org/article/trump-crypto-transactions-world-liberty-financial&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51016151"&gt;https://news.ycombinator.com/item?id=51016151&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 74&lt;/p&gt;
+&lt;p&gt;Points: 75&lt;/p&gt;
 &lt;p&gt;# Comments: 3&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
@@ -1139,18 +1161,6 @@ To improve the Services and conduct research (excluding model training)&lt;p&gt;
       <description>Login screens are the first point of contact between a user and an app or website—and they’re vital gateways to brands, whatever their products or services. That’s why it’s so important to create a better login screen—it, quite simply, sets the tone for the user's experience. An engaging, user-friendly login page makes a solid first impression; plus, it’s key to user retention and satisfaction. Learn how to create the best login screen for your mobile app or website with the top ten examples. These are ones that can help you transform your login pages into a pivotal part of the user experience that boosts engagement and retention.Think about that all-important initial interaction users have...</description>
       <category>Publicações internacionais</category>
       <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
-    </item>
-    <item>
-      <title>[Hacker News — UX (50+ pontos)] Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]</title>
-      <link>https://www.youtube.com/watch?v=1Lka-hNXP74</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=1Lka-hNXP74</guid>
-      <pubDate>Wed, 16 Dec 2026 00:26:59 GMT</pubDate>
-      <description>&lt;p&gt;Article URL: &lt;a href="https://www.youtube.com/watch?v=1Lka-hNXP74"&gt;https://www.youtube.com/watch?v=1Lka-hNXP74&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50912948"&gt;https://news.ycombinator.com/item?id=50912948&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 1033&lt;/p&gt;
-&lt;p&gt;# Comments: 335&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
     <item>
       <title>[Tableless] Tijolo ou papel para gerar renda: comparando shoppings, galpões e títulos isentos de IR</title>
