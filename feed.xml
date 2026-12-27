@@ -5,7 +5,7 @@
     <link>https://ffinha.github.io/agregador-ux/feed.xml</link>
     <description>Feed agregado de publicações e fóruns de UI/UX (Brasil e internacional).</description>
     <language>pt-br</language>
-    <lastBuildDate>Sun, 27 Dec 2026 18:54:20 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 23:59:15 GMT</lastBuildDate>
     <item>
       <title>[UX Planet] Stop Using Claude Like It’s 2026</title>
       <link>https://uxplanet.org/stop-using-claude-like-its-2026-7b2f0bcd1f5c?source=rss----819cc2aaeee0---4</link>
@@ -23,6 +23,30 @@
       <description>&lt;h4&gt;Why even factually accurate AI-generated summaries can mislead product teams, and how to safeguard the reasoning behind their decisions.&lt;/h4&gt;&lt;figure&gt;&lt;img alt="A large vermilion geometric structure incorporates fragments of black-and-white photographs of people, observed by a solitary figure." src="https://cdn-images-1.medium.com/max/1024/1*YlwIT__WZHVHQKpSlVyN6A.jpeg" /&gt;&lt;figcaption&gt;&lt;em&gt;A coherent synthesis can conceal the complexity of the evidence from which it was constructed. (Photo: AI-generated illustration)&lt;/em&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;p&gt;As a UX practitioner, I have seen the gains in research efficiency firsthand. For one consumer-facing client in the fast-moving consumer goods (FMCG) sector, a few hundred user surveys once took a team of ten researchers a week to review. Today, AI can process thousands of such surveys in less than an afternoon.&lt;/p&gt;&lt;p&gt;The gains extend beyond surveys. With multimodal models, research materials that once required extensive manual analysis, such as user interview recordings, can now be processed at scale. Research cycles that previously spanned months can be completed within weeks, while the volume of user feedback a product team can examine has multiplied. It is understandable that more organizations are building research pipelines with AI at their core.&lt;/p&gt;&lt;p&gt;These improvements in efficiency are real. Whether they translate into improvements in research quality is a separate question.&lt;/p&gt;&lt;p&gt;A harder-to-detect danger is that a synthesis can contain only accurate statements and still misrepresent the research as a whole. Once that synthesis leaves the research team, its interpretations may be treated as established findings, while the judgments that produced them become increasingly difficult to examine.&lt;/p&gt;&lt;p&gt;To be clear, this is not an argument against using AI in UX research, nor does it assume that human researchers are inherently more reliable. The concern is whether an organization can still challenge, evaluate, and trace the judgments made between what users said and what the product team decided to build.&lt;/p&gt;&lt;h3&gt;“Synthesis” is four jobs hiding behind one word&lt;/h3&gt;&lt;figure&gt;&lt;img alt="A hand positions an orange shape among grayscale geometric blocks beside a measuring instrument, contrasting measurement with interpretation." src="https://cdn-images-1.medium.com/max/1024/1*ex4bBAALBJ2y-Cr9pKwhig.jpeg" /&gt;&lt;figcaption&gt;&lt;em&gt;Verifying what users said and determining what it means require different forms of judgment. (Photo: AI-generated illustration)&lt;/em&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;p&gt;In product teams, what is commonly referred to as research synthesis often spans four distinct activities: extracting evidence from research materials, identifying patterns and relationships across that evidence, interpreting what those patterns mean, and determining which findings should influence product decisions.&lt;/p&gt;&lt;figure&gt;&lt;img alt="A matrix comparing extraction, analysis, interpretation, and prioritization across evaluation criteria, AI roles, and human responsibilities. Human judgment and decision ownership are highlighted." src="https://cdn-images-1.medium.com/max/1024/1*ZmOz5138VC2PlxBnt262qg.png" /&gt;&lt;figcaption&gt;The four layers of research synthesis require distinct evaluation criteria, different forms of AI assistance, and corresponding human responsibilities. &lt;em&gt;(Photo: Original exhibit by the author)&lt;/em&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;p&gt;While these activities are interdependent, their outputs require different forms of evaluation.&lt;/p&gt;&lt;p&gt;An extracted quotation can be checked against a transcript. A numerical claim can be recalculated. An interpretation or recommendation requires a different kind of scrutiny. It must be weighed against the context in which the evidence was collected, what the research materials may not contain, and alternative explanations that could account for the same observations.&lt;/p&gt;&lt;p&gt;The absence of a single correct answer does not make these outputs impossible to evaluate. Their quality depends on the strength of the supporting evidence, the reasoning involved, and the consideration of plausible alternatives.&lt;/p&gt;&lt;p&gt;This distinction echoes the observations of &lt;a href="https://www.nngroup.com/articles/research-with-ai/"&gt;Kate Moran and Maria Rosala at Nielsen Norman Group&lt;/a&gt;, who recommend treating AI-assisted qualitative coding as an initial analytical step while retaining human responsibility for interpreting the data in context.&lt;/p&gt;&lt;p&gt;Available research suggests that this is also where AI models remain less dependable. &lt;a href="https://www.pyxlabs.ai/blog/new-benchmark-shows-ai-doesnt-always-understand-employee-feedback"&gt;PYX-Voice&lt;/a&gt;, a benchmark released in July 2026 by PYX Labs, a research lab sponsored by Perceptyx, evaluated seven frontier models across 84 employee feedback tasks using criteria developed by industrial-organizational psychologists. Employee feedback is not UX research, but the analytical challenges share important similarities: researchers must interpret quantitative data and open-ended responses to develop meaningful recommendations.&lt;/p&gt;&lt;p&gt;Synthesis was the weakest measured capability across all seven models, with pass rates ranging from 14% to 57%.&lt;/p&gt;&lt;p&gt;However, I would not build the argument on those numbers. Two months later, a &lt;a href="https://www.pyxlabs.ai/blog/pyx-voice-leaderboard-refresh-what-13-new-models-tell-us-about-ai-and-employee-surveys"&gt;refresh of the same benchmark&lt;/a&gt; recorded one model passing six of its seven synthesis tasks. The category contains relatively few tasks, and although some models are improving, synthesis remains the weakest and most variable capability in the benchmark.&lt;/p&gt;&lt;p&gt;What doesn’t change, even as model capabilities improve, is the nature of the output. A sound interpretation and a flawed one can appear equally convincing in a research report. Without access to the evidence and reasoning behind them, a reader may struggle to distinguish between the two.&lt;/p&gt;&lt;h3&gt;Three ways an accurate-looking synthesis can mislead&lt;/h3&gt;&lt;figure&gt;&lt;img alt="An orange rectangular frame encloses part of a collage of black-and-white photographs, leaving other scenes outside the frame." src="https://cdn-images-1.medium.com/max/1024/1*tXC10TYe8AZR7S-TDubEdA.jpeg" /&gt;&lt;figcaption&gt;&lt;em&gt;What falls outside the frame can change the meaning of everything within it. (Photo: AI-generated illustration)&lt;/em&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;p&gt;Consider a real but anonymized case involving a large international FMCG brand. Despite having its own application, the brand struggled to encourage customers to use it.&lt;/p&gt;&lt;p&gt;In interviews with twelve participants, none reported using the application. Their explanations revealed four distinct barriers:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Three participants were unaware that the application could be used to pay for drinks or participate in a stamp-based loyalty program. They paid with their digital wallets instead and saw little benefit in using the application.&lt;/li&gt;&lt;li&gt;Four found the payment experience cumbersome. They had to launch and open the application before paying, while Apple Pay let them complete the transaction with a touch.&lt;/li&gt;&lt;li&gt;Two questioned its usefulness because it only worked with vending machines directly managed by the brand.&lt;/li&gt;&lt;li&gt;Three typically bought drinks in large packs at supermarkets, while the application’s benefits were limited to vending machine purchases.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Suppose these twelve interview transcripts were handed to an AI pipeline with a relatively open-ended instruction: explain why users are not using the application.&lt;/p&gt;&lt;p&gt;The following examples illustrate three ways in which the original evidence could become distorted as it moves through that pipeline.&lt;/p&gt;&lt;h4&gt;Evidence selection: accuracy does not establish coverage&lt;/h4&gt;&lt;p&gt;Qualitative research contains conflicting, unevenly distributed, and occasionally contradictory information. Deciding which observations to carry forward is one of the earliest judgments in the synthesis process.&lt;/p&gt;&lt;p&gt;AI models can be sensitive to how research materials are presented and ordered. In their &lt;a href="https://aclanthology.org/2025.naacl-long.442/"&gt;2025 study of long-form summarization&lt;/a&gt;, Wan and colleagues identified a U-shaped pattern across six datasets. Generated summaries tended to be more faithful to information near the beginning and end of their inputs than to information in the middle. When important documents were moved toward the middle of the input, summarization faithfulness declined.&lt;/p&gt;&lt;p&gt;Consider what this could mean for the FMCG study. The least frequently expressed barrier came from two participants who questioned the application’s limited compatibility with vending machines. Depending on how their transcripts were positioned within the research materials, an automated synthesis could carry forward accurate quotations about digital wallets and application launch times while overlooking the machine coverage problem.&lt;/p&gt;&lt;p&gt;The resulting report might contain no fabricated information. Yet its representation of the research would be incomplete.&lt;/p&gt;&lt;p&gt;This exposes a limitation of verification at the extraction layer. Individual observations can be checked against their sources, but verifying the accuracy of what was extracted does not establish the extraction’s completeness. This risk is especially hard to detect when reviewers interact only with the synthesized report rather than the underlying research materials.&lt;/p&gt;&lt;h4&gt;Contextual compression: similar words, different problems&lt;/h4&gt;&lt;p&gt;Synthesis requires reducing the complexity of individual observations into a more manageable structure. Similar language, however, does not necessarily indicate similar underlying needs.&lt;/p&gt;&lt;p&gt;Seven of the twelve participants described their behavior in similar terms: they paid using a digital wallet rather than the brand’s application. A model clustering responses around this behavior could produce a seemingly coherent theme: users prefer paying with their digital wallets.&lt;/p&gt;&lt;p&gt;The theme captures a shared behavior, but it obscures an important distinction. Four participants understood the application’s payment functionality and found it less convenient than Apple Pay. Three were unaware that the application supported payments in the first place.&lt;/p&gt;&lt;p&gt;Across the study, four distinct barriers emerge, each carrying different implications for the organization. Awareness points toward communication. Payment friction points toward the product experience. Machine coverage points toward operations. Purchase channel points toward the underlying business model.&lt;/p&gt;&lt;p&gt;The same caution applies to multimodal research. A model may identify a pause, hesitation, or change in facial expression during a usability test. Detecting the observable behavior does not, on its own, establish what caused it or what it means.&lt;/p&gt;&lt;p&gt;Contextual compression becomes problematic when observations that appear similar are treated as evidence of the same underlying problem, prematurely narrowing the range of interpretations available to the product team.&lt;/p&gt;&lt;h4&gt;Interpretive weighting: frequency is not importance&lt;/h4&gt;&lt;p&gt;Frequency tells us how often a problem surfaced within a study. On its own, it establishes neither the severity of that problem nor its strategic importance.&lt;/p&gt;&lt;p&gt;A frequently reported visual inconvenience may warrant less attention than an infrequently reported problem that prevents a particular user group from completing a critical task. Depending on the research objectives, prioritization may require consideration of severity, affected user segments, business consequences, or accessibility implications alongside frequency.&lt;/p&gt;&lt;p&gt;When a model is asked to prioritize findings without explicitly defined criteria, it may embed assumptions about importance that the research and product teams have never agreed upon.&lt;/p&gt;&lt;p&gt;In the FMCG case, grouping participants by their use of digital wallets produces a theme shared by seven of the twelve interviewees. Examining their underlying barriers separately changes the picture considerably. Payment friction is the most frequently reported barrier, with four participants, followed by awareness and purchase channel, with three participants each.&lt;/p&gt;&lt;p&gt;Applying different prioritization criteria could produce different conclusions. Awareness may be relatively inexpensive to address. Purchase channel may carry broader strategic implications, because improvements to the application are unlikely to reach customers who buy their drinks at supermarkets, while its benefits remain limited to vending machines.&lt;/p&gt;&lt;p&gt;An automated recommendation ranked primarily by frequency can therefore present one prioritization criterion as though it were the natural conclusion of the research.&lt;/p&gt;&lt;p&gt;There is also a risk of drawing conclusions beyond what the findings support. In a &lt;a href="https://doi.org/10.1098/rsos.241776"&gt;2025 study published in Royal Society Open Science&lt;/a&gt;, Uwe Peters and Benjamin Chin-Yee examined approximately 4,900 AI-generated summaries of scientific research. In a direct comparison, the odds of excessively broad generalizations in AI-generated summaries were nearly five times those in human-authored summaries. Explicitly prompting models for accuracy did not reliably prevent this tendency.&lt;/p&gt;&lt;p&gt;A related concern appears in the &lt;a href="https://www.pyxlabs.ai/blog/pyx-voice-leaderboard-refresh-what-13-new-models-tell-us-about-ai-and-employee-surveys"&gt;September 2026 PYX-Voice benchmark&lt;/a&gt;, where every evaluated model produced at least one overclaim that exceeded what the available evidence supported. Even infrequent errors become consequential when the resulting interpretations inform product decisions.&lt;/p&gt;&lt;p&gt;These distortions can occur without a fabricated statistic or quotation. That is precisely why checking the accuracy of individual statements is insufficient.&lt;/p&gt;&lt;h3&gt;The organizational danger: when a research report becomes a product roadmap&lt;/h3&gt;&lt;figure&gt;&lt;img alt="An irregularly stacked concrete structure with a small orange wedge near its base, observed by a solitary figure." src="https://cdn-images-1.medium.com/max/1024/1*j5Np-jkAQQYfaUbYYg3BpA.jpeg" /&gt;&lt;figcaption&gt;&lt;em&gt;A single unsupported assumption can shape an entire structure of subsequent decisions. (Photo: AI-generated illustration)&lt;/em&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;p&gt;Research reports rarely remain isolated within the research function. Their findings influence design explorations, inform product requirements and prioritization, and help justify how organizations allocate resources.&lt;/p&gt;&lt;p&gt;As these findings move between researchers, designers, product managers, and business stakeholders, the distinction between an original observation and its subsequent interpretation can become harder to discern.&lt;/p&gt;&lt;p&gt;The people furthest from the original evidence may also have fewer opportunities to challenge the interpretation. In a &lt;a href="https://arxiv.org/abs/2512.15944"&gt;2025 interview study&lt;/a&gt; with 21 UX researchers, product managers, and designers at a large global company, Heloisa Candello and colleagues identified organizational tensions around adopting generative AI in UX research. Researchers expressed concerns about the reliability of AI-generated results, while product managers tended to overestimate AI capabilities, contributing to pressure to accelerate research processes.&lt;/p&gt;&lt;p&gt;The apparent coherence of a research report can conceal the uncertainties, contradictory observations, and methodological decisions involved in producing it. An interpretation that initially represented one possible explanation may then become embedded in the product team’s understanding of the problem.&lt;/p&gt;&lt;figure&gt;&lt;img alt="A flowchart showing how four distinct barriers identified across twelve interviews are compressed into a seven-participant digital-wallet theme, leading to a hypothetical payment redesign despite only four participants reporting payment friction." src="https://cdn-images-1.medium.com/max/1024/1*uZJGuGxz5OfDM06IydJF_g.png" /&gt;&lt;figcaption&gt;&lt;em&gt;An illustrative synthesis of twelve customer interviews demonstrates how distinct user barriers can become compressed into a single interpretation, subsequently influencing product decisions. (Photo: Original exhibit by the author)&lt;/em&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;p&gt;Each step in this chain seems reasonable in isolation. Yet the transition from an observation about digital wallet usage to an interpretation about payment performance conceals the distinction between awareness and convenience.&lt;/p&gt;&lt;p&gt;The product team could consequently commit to a rebuild whose rationale is directly supported by only four of the twelve interviews. Payment performance also fits more readily within the application team’s existing responsibilities than distribution coverage or purchase-channel strategy, making it easier to translate into a roadmap.&lt;/p&gt;&lt;p&gt;The organizational danger is that the interpretation not only seems plausible but also conveniently aligns with the work the team is already equipped to undertake.&lt;/p&gt;&lt;h4&gt;Human researchers are biased too&lt;/h4&gt;&lt;p&gt;A product leader could reasonably argue that human researchers face many of the same failures, including confirmation bias, selective attention, and misinterpretation. In resource-constrained organizations, AI-assisted synthesis may provide a more comprehensive examination of the available evidence than a limited human-only process. It may also surface patterns a researcher missed or challenge their initial interpretation.&lt;/p&gt;&lt;p&gt;These are legitimate advantages.&lt;/p&gt;&lt;p&gt;What changes with automation is how errors can be identified and challenged. A collaborative research process creates opportunities for researchers to question why two themes were merged, recall observations that don’t fit, and challenge one another’s interpretations.&lt;/p&gt;&lt;p&gt;Some of the time saved through automation may therefore have served an analytical purpose. When a pipeline replaces these exchanges with a single synthesized report, the organization needs to deliberately preserve those opportunities for scrutiny.&lt;/p&gt;&lt;p&gt;The effectiveness of AI-assisted research depends, in part, on whether the process keeps analytical and interpretive judgments open to examination.&lt;/p&gt;&lt;h3&gt;Delegate the work, retain accountability for the judgment&lt;/h3&gt;&lt;figure&gt;&lt;img alt="A hand adjusts an orange alignment guide on a gray paper-processing machine." src="https://cdn-images-1.medium.com/max/1024/1*nfRez2cFx-iUStlBW-h85A.jpeg" /&gt;&lt;figcaption&gt;&lt;em&gt;The execution of analytical work can be delegated, while accountability for the resulting judgment remains human. (Photo: AI-generated illustration)&lt;/em&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;p&gt;Removing AI from the research process would forgo genuine opportunities to increase its scale and efficiency. A more constructive approach is to establish a research workflow in which oversight for each activity matches the nature and consequences of its output.&lt;/p&gt;&lt;p&gt;A similar principle underpins &lt;a href="https://www.uxrinstitute.com/blog/ai-tools-ux-research"&gt;Leo Hoar’s approach to AI-supported qualitative analysis&lt;/a&gt;: researchers should define the analytical process and use AI within it, rather than allow the tool to dictate the process.&lt;/p&gt;&lt;p&gt;Four operating principles follow.&lt;/p&gt;&lt;h4&gt;1. Define the analytical mandate&lt;/h4&gt;&lt;p&gt;Before research materials reach an AI model, researchers and product teams should establish the research questions, relevant context, units of analysis, and evaluation criteria.&lt;/p&gt;&lt;p&gt;They should also explicitly define the activity the model is expected to perform. Extracting observations, identifying patterns, exploring interpretations, and advising on priorities are different analytical mandates, each requiring a different degree of oversight.&lt;/p&gt;&lt;p&gt;In particular, teams should avoid delegating open-ended prioritization before agreeing on what makes a finding important. In the FMCG case, an instruction to rank barriers by frequency would lead to a different analytical direction than an instruction to distinguish issues the application team could address from those requiring broader business decisions.&lt;/p&gt;&lt;p&gt;Both approaches could be supported by the same twelve interviews. The right one depends on the research purpose and the decision it is intended to inform.&lt;/p&gt;&lt;h4&gt;2. Preserve the chain of evidence&lt;/h4&gt;&lt;p&gt;Every substantive research finding should be traceable to its supporting source materials, whether through participant identifiers, transcript excerpts, recording timestamps, or other relevant study context.&lt;/p&gt;&lt;p&gt;This provenance must survive successive rounds of analysis and summarization. A research report should distinguish between directly supported observations, interpretations derived from those observations, and proposed recommendations.&lt;/p&gt;&lt;p&gt;Traceability alone, however, is insufficient. A quotation may support a particular interpretation without establishing that it is the only reasonable interpretation. Similarly, a collection of accurate citations does not demonstrate that relevant evidence has been comprehensively represented.&lt;/p&gt;&lt;p&gt;Alongside source verification, researchers should examine the synthesis’s coverage, paying particular attention to participants, observations, and user segments absent from its findings.&lt;/p&gt;&lt;h4&gt;3. Use AI to challenge interpretations&lt;/h4&gt;&lt;p&gt;Rather than asking an AI model to converge immediately on a definitive synthesis, researchers can use it to explore competing interpretations of the available evidence.&lt;/p&gt;&lt;p&gt;This includes asking the model to identify contradictory observations, examine responses that do not fit established themes, surface potentially underrepresented user segments, and consider alternative explanations.&lt;/p&gt;&lt;p&gt;In the FMCG case, a particularly useful line of inquiry would be to examine which participants don’t fit the digital wallet theme and whether the seven participants who share that behavior describe the same underlying problem.&lt;/p&gt;&lt;p&gt;Researchers can then examine the competing interpretations against the original evidence instead of choosing whichever generated report appears most coherent.&lt;/p&gt;&lt;p&gt;This gives AI a role in expanding the research team’s perspective before narrowing it into a recommendation.&lt;/p&gt;&lt;h4&gt;4. Backward-test consequential decisions&lt;/h4&gt;&lt;p&gt;Before a research-derived recommendation becomes a consequential product decision, the reasoning behind it should be tested backward against the original evidence.&lt;/p&gt;&lt;p&gt;Starting from the proposed decision, the product and research teams should examine four questions:&lt;/p&gt;&lt;ol&gt;&lt;li&gt;Does the proposed decision follow reasonably from the recommendation and its underlying interpretation?&lt;/li&gt;&lt;li&gt;Is that interpretation supported by the original observations?&lt;/li&gt;&lt;li&gt;Have contradictory evidence and plausible alternative explanations been addressed?&lt;/li&gt;&lt;li&gt;Is further research or experimentation required before committing resources?&lt;/li&gt;&lt;/ol&gt;&lt;p&gt;In the FMCG case, the proposed redesign follows from a recommendation to improve payment convenience. That recommendation, in turn, follows from the interpretation that the application’s payment experience cannot compete with digital wallets.&lt;/p&gt;&lt;p&gt;The chain becomes problematic when the original observations are examined against that interpretation. Four participants reported payment-related friction. Three of the seven who used digital wallets were unaware of the application’s payment functionality, while the remaining five participants described barriers that a faster payment experience would not directly address.&lt;/p&gt;&lt;figure&gt;&lt;img alt="A diagram tracing a proposed payment redesign from original evidence to a product decision, then backward through four checks examining its reasoning, supporting evidence, alternative explanations, and validation needs." src="https://cdn-images-1.medium.com/max/1024/1*JARCkg9Iwj1QXNffwXwx9Q.png" /&gt;&lt;figcaption&gt;&lt;em&gt;The evidence-to-decision loop tests a proposed product decision against its underlying reasoning, original evidence, and competing explanations before resources are committed. (Photo: Original exhibit by the author)&lt;/em&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;p&gt;Read down the left column to follow how the research findings became a product decision, then up the right column to examine the reasoning against the original evidence.&lt;/p&gt;&lt;p&gt;The rigor of this scrutiny should be proportionate to the consequences of the decision. An exploratory design decision that can be reversed in the next sprint does not require the same level of verification as a redesign that commits a product team for an entire quarter.&lt;/p&gt;&lt;p&gt;The intention is not to have researchers manually repeat every task performed by AI. Doing so would undermine the efficiency gains that justified its adoption. Human verification should instead focus on the points where analytical outputs become consequential judgments.&lt;/p&gt;&lt;p&gt;Backward testing evaluates the reasoning behind a proposed decision. It does not replace subsequent testing of whether the proposed solution actually works.&lt;/p&gt;&lt;h3&gt;A faster report is not a better decision&lt;/h3&gt;&lt;figure&gt;&lt;img alt="A solitary figure walks along a gray path toward a concrete wall with an orange doorway." src="https://cdn-images-1.medium.com/max/1024/1*d9l6P7U9IcGAaJ02fXtbSg.jpeg" /&gt;&lt;figcaption&gt;&lt;em&gt;The value of a faster research process ultimately depends on where it leads. (Photo: AI-generated illustration)&lt;/em&gt;&lt;/figcaption&gt;&lt;/figure&gt;&lt;p&gt;As AI becomes more capable, organizations will be able to delegate increasingly complex parts of UX research. The responsibilities of designers and researchers will evolve accordingly, toward defining analytical mandates, evaluating competing interpretations, and maintaining accountability for the decisions that follow.&lt;/p&gt;&lt;p&gt;What organizations should retain is their ability to explain why a research finding became a product decision.&lt;/p&gt;&lt;p&gt;The success of AI-assisted research should ultimately be measured by the quality of the decisions it enables, not simply by the speed at which it produces reports.&lt;/p&gt;&lt;h3&gt;References&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;Candello, H., et al. (2025). &lt;a href="https://arxiv.org/abs/2512.15944"&gt;The Emerging Use of GenAI for UX Research in Software Development: Challenges and Opportunities&lt;/a&gt;. arXiv preprint.&lt;/li&gt;&lt;li&gt;Hoar, L. (2024). &lt;a href="https://www.uxrinstitute.com/blog/ai-tools-ux-research"&gt;How to use AI for UX research: Build an AI-supported analysis workflow&lt;/a&gt;. &lt;em&gt;UX Research Institute.&lt;/em&gt;&lt;/li&gt;&lt;li&gt;Moran, K., &amp;amp; Rosala, M. (2024). &lt;a href="https://www.nngroup.com/articles/research-with-ai/"&gt;Accelerating research with AI&lt;/a&gt;. &lt;em&gt;Nielsen Norman Group.&lt;/em&gt;&lt;/li&gt;&lt;li&gt;Peters, U., &amp;amp; Chin-Yee, B. (2025). &lt;a href="https://doi.org/10.1098/rsos.241776"&gt;Generalization bias in large language model summarization of scientific research&lt;/a&gt;. &lt;em&gt;Royal Society Open Science.&lt;/em&gt;&lt;/li&gt;&lt;li&gt;PYX Labs. (2026). &lt;a href="https://www.pyxlabs.ai/assets/pyx-voice-white-paper.pdf"&gt;PYX-Voice white paper&lt;/a&gt;; &lt;a href="https://www.pyxlabs.ai/blog/new-benchmark-shows-ai-doesnt-always-understand-employee-feedback"&gt;July 2026 release&lt;/a&gt;; &lt;a href="https://www.pyxlabs.ai/blog/pyx-voice-leaderboard-refresh-what-13-new-models-tell-us-about-ai-and-employee-surveys"&gt;September 2026 leaderboard refresh&lt;/a&gt;.&lt;/li&gt;&lt;li&gt;Wan, D., Vig, J., Bansal, M., &amp;amp; Joty, S. (2025). &lt;a href="https://aclanthology.org/2025.naacl-long.442/"&gt;On Positional Bias of Faithfulness for Long-form Summarization&lt;/a&gt;. &lt;em&gt;Proceedings of NAACL 2025.&lt;/em&gt;&lt;/li&gt;&lt;/ul&gt;&lt;img alt="" height="1" src="https://medium.com/_/stat?event=post.clientViewed&amp;amp;referrerSource=full_rss&amp;amp;postId=d743f4f0b51e" width="1" /&gt;&lt;hr /&gt;&lt;p&gt;&lt;a href="https://uxdesign.cc/the-danger-of-delegating-ux-research-synthesis-to-ai-d743f4f0b51e"&gt;The danger of delegating UX research synthesis to AI&lt;/a&gt; was originally published in &lt;a href="https://uxdesign.cc"&gt;UX Collective&lt;/a&gt; on Medium, where people are continuing the conversation by highlighting and responding to this story.&lt;/p&gt;</description>
       <category>Publicações internacionais</category>
       <source url="https://uxdesign.cc/feed">UX Collective</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023</title>
+      <link>https://epoch.ai/data-insights/nvidia-euv-capacity-share</link>
+      <guid isPermaLink="true">https://epoch.ai/data-insights/nvidia-euv-capacity-share</guid>
+      <pubDate>Sun, 27 Dec 2026 13:29:24 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://epoch.ai/data-insights/nvidia-euv-capacity-share"&gt;https://epoch.ai/data-insights/nvidia-euv-capacity-share&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51073598"&gt;https://news.ycombinator.com/item?id=51073598&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 335&lt;/p&gt;
+&lt;p&gt;# Comments: 265&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] Proxmox VE flaw lets container console users run commands as root on the host</title>
+      <link>https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root</link>
+      <guid isPermaLink="true">https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root</guid>
+      <pubDate>Sat, 26 Dec 2026 17:35:31 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root"&gt;https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51063954"&gt;https://news.ycombinator.com/item?id=51063954&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 215&lt;/p&gt;
+&lt;p&gt;# Comments: 100&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
     <item>
       <title>[UX Collective] A product manager’s 24 reflections on 2026</title>
@@ -59,6 +83,46 @@
       <description>&lt;div class="medium-feed-item"&gt;&lt;p class="medium-feed-image"&gt;&lt;a href="https://uxplanet.org/i-tested-opus-5-6-at-every-effort-level-for-ui-design-a59e602f76a4?source=rss----819cc2aaeee0---4"&gt;&lt;img src="https://cdn-images-1.medium.com/max/2234/1*fxyR1UnsxVotxb0ngRGi6w.png" width="2234" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class="medium-feed-snippet"&gt;I was curious about how different effort levels impact the quality of UI design that Opus 5.6&lt;/p&gt;&lt;p class="medium-feed-link"&gt;&lt;a href="https://uxplanet.org/i-tested-opus-5-6-at-every-effort-level-for-ui-design-a59e602f76a4?source=rss----819cc2aaeee0---4"&gt;Continue reading on UX Planet »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
       <category>Publicações internacionais</category>
       <source url="https://uxplanet.org/feed">UX Planet</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] Show HN: Rejigged - New Designs from Technic sets you already own</title>
+      <link>https://rejigged.app/</link>
+      <guid isPermaLink="true">https://rejigged.app/</guid>
+      <pubDate>Fri, 25 Dec 2026 16:49:28 GMT</pubDate>
+      <description>&lt;p&gt;I'm a software engineer and (naturally) a huge LEGO fan. I've 3 Technic sets from years ago that I wanted to try and revive. With the release of Opus 5.6, I thought it's a perfect challenge to get it to generate a new design for me. I started with the Yellow Front Loader set I got when I was a kid. It took about 2 days of prompting to get it reliably generating designs that were checked and verified to work. At that point, I thought, could I combine my other 2 sets: Supercar + Off-roader. That produced an amazing combine harvester. I've made this available now as Rejigged. There a some free designs available there, feedback welcome.&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51051252"&gt;https://news.ycombinator.com/item?id=51051252&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 91&lt;/p&gt;
+&lt;p&gt;# Comments: 26&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?</title>
+      <link>https://news.ycombinator.com/item?id=51050528</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51050528</guid>
+      <pubDate>Fri, 25 Dec 2026 15:34:21 GMT</pubDate>
+      <description>&lt;p&gt;Just read through Anthropic’s privacy policy&lt;p&gt;&lt;a href="https://www.anthropic.com/legal/privacy" rel="nofollow"&gt;https://www.anthropic.com/legal/privacy&lt;/a&gt;&lt;p&gt;Section 10 says about my inputs and outputs:
+To improve the Services and conduct research (excluding model training)&lt;p&gt;Section 2 says:
+...to train and improve Anthropic AI models, unless you opt out through your account settings.&lt;p&gt;Q: If I opt out, can they still use my traces to build RL environments to solve problems that are "alike" to mine?&lt;p&gt;That would explain these subsidized $20/$200 subscriptions.&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51050528"&gt;https://news.ycombinator.com/item?id=51050528&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 349&lt;/p&gt;
+&lt;p&gt;# Comments: 244&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] A proposal for a new KDE design system</title>
+      <link>https://thelibre.news/a-proposal-for-a-new-kde-styling-system/</link>
+      <guid isPermaLink="true">https://thelibre.news/a-proposal-for-a-new-kde-styling-system/</guid>
+      <pubDate>Fri, 25 Dec 2026 04:38:21 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://thelibre.news/a-proposal-for-a-new-kde-styling-system/"&gt;https://thelibre.news/a-proposal-for-a-new-kde-styling-system/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51046184"&gt;https://news.ycombinator.com/item?id=51046184&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 377&lt;/p&gt;
+&lt;p&gt;# Comments: 192&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
     <item>
       <title>[Lobsters — tag design] New "Tokamak" Visual Style Shown For KDE Plasma</title>
@@ -160,6 +224,19 @@
       <source url="https://uxdesign.cc/feed">UX Collective</source>
     </item>
     <item>
+      <title>[Hacker News — UX (50+ pontos)] Tell HN: You can't use Claude to improve your SaaS security</title>
+      <link>https://news.ycombinator.com/item?id=51028412</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51028412</guid>
+      <pubDate>Wed, 23 Dec 2026 20:23:53 GMT</pubDate>
+      <description>&lt;p&gt;My coding session was just running for an hour and suddenly stopped by saying "Opus 5.6's safeguards flagged this message. Our intentionally broad safeguards allow us to deliver more capabilities faster, but can sometimes flag legitimate coding and cybersecurity tasks. Send feedback or learn more.&lt;p&gt;Details: cybersecurity safeguards"&lt;p&gt;I asked it to make sure my signup and signin process is bullet proof. The session doesn't do anything anymore (doesn't react to prompts) and the tokens burned are lost. That's ridiculous. How is it even allowed - that's a service that drained from my account (I paid for it) and it is not even reimbursed.&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51028412"&gt;https://news.ycombinator.com/item?id=51028412&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 63&lt;/p&gt;
+&lt;p&gt;# Comments: 14&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
       <title>[Codrops] New on the Creative Web: Webcam Kitesurfing, a GitHub Racetrack and a Font That Highlights Code</title>
       <link>https://tympanus.net/codrops/2026/12/23/new-on-the-creative-web-2/</link>
       <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/23/new-on-the-creative-web-2/</guid>
@@ -185,6 +262,19 @@
       <description>&lt;div class="medium-feed-item"&gt;&lt;p class="medium-feed-image"&gt;&lt;a href="https://uxplanet.org/i-tested-opus-5-6-what-you-need-to-know-b970de348650?source=rss----819cc2aaeee0---4"&gt;&lt;img src="https://cdn-images-1.medium.com/max/2566/1*rn0m9xGSaasoRPYXd0Ft_A.png" width="2566" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class="medium-feed-snippet"&gt;New Claude AI model, Opus 5.6, has created a lot of buzz in the product space.&lt;/p&gt;&lt;p class="medium-feed-link"&gt;&lt;a href="https://uxplanet.org/i-tested-opus-5-6-what-you-need-to-know-b970de348650?source=rss----819cc2aaeee0---4"&gt;Continue reading on UX Planet »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
       <category>Publicações internacionais</category>
       <source url="https://uxplanet.org/feed">UX Planet</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] Ask HN: What is your experience with DeepSeek harness?</title>
+      <link>https://news.ycombinator.com/item?id=51021542</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51021542</guid>
+      <pubDate>Wed, 23 Dec 2026 11:29:39 GMT</pubDate>
+      <description>&lt;p&gt;It got a lot of hype when it was announced, but I haven't seen many mentions or opinions about it since then. I'm wondering if anyone has been using it for a long time and could share their experience.&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51021542"&gt;https://news.ycombinator.com/item?id=51021542&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 229&lt;/p&gt;
+&lt;p&gt;# Comments: 132&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
     <item>
       <title>[Sidebar (curadoria diária)] We are entering the software singularity</title>
@@ -266,6 +356,42 @@
       <description>Most great relationships start with a conversation. When you speak to your users, you uncover their experiences, values, feelings, and motivations, and build a connection with them. That experience deepens your empathy and gives you the insight to solve their problems in ways that truly fit their lives.In this video, Joshua Seiden, co-author of Lean UX and Founder of Seiden Consulting, and Ann Blandford, Professor of Human-Computer Interaction at University College London, explain what semi-structured user interviews are, when to use them, and how to plan and conduct them.[[video:2357]]Download the user interview template below to plan and record your sessions with the help of AI, so you can...</description>
       <category>Publicações internacionais</category>
       <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] Anthropic bans user for asking about CEO's wife's ties to Jeffrey Epstein</title>
+      <link>https://twitter.com/VaibhavLab/status/2134883562709303615</link>
+      <guid isPermaLink="true">https://twitter.com/VaibhavLab/status/2134883562709303615</guid>
+      <pubDate>Tue, 22 Dec 2026 21:31:13 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://twitter.com/VaibhavLab/status/2134883562709303615"&gt;https://twitter.com/VaibhavLab/status/2134883562709303615&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51013961"&gt;https://news.ycombinator.com/item?id=51013961&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 58&lt;/p&gt;
+&lt;p&gt;# Comments: 4&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] BookedOS: Community Driven Android E-Ink Experience</title>
+      <link>https://bookedos.dev/</link>
+      <guid isPermaLink="true">https://bookedos.dev/</guid>
+      <pubDate>Tue, 22 Dec 2026 21:10:59 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://bookedos.dev/"&gt;https://bookedos.dev/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51013634"&gt;https://news.ycombinator.com/item?id=51013634&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 57&lt;/p&gt;
+&lt;p&gt;# Comments: 13&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] Germany Votes to Log Every Internet User's Connections for Three Months</title>
+      <link>https://reclaimthenet.org/germany-votes-to-log-every-internet-users-connections-for-three-months</link>
+      <guid isPermaLink="true">https://reclaimthenet.org/germany-votes-to-log-every-internet-users-connections-for-three-months</guid>
+      <pubDate>Tue, 22 Dec 2026 18:08:31 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://reclaimthenet.org/germany-votes-to-log-every-internet-users-connections-for-three-months"&gt;https://reclaimthenet.org/germany-votes-to-log-every-internet-users-connections-for-three-months&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51010682"&gt;https://news.ycombinator.com/item?id=51010682&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 69&lt;/p&gt;
+&lt;p&gt;# Comments: 15&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
     <item>
       <title>[UX Planet] Opus 5.6 for UI Design</title>
@@ -457,6 +583,18 @@
       <source url="https://www.designculture.com.br/feed">Design Culture</source>
     </item>
     <item>
+      <title>[Hacker News — UX (50+ pontos)] There's currently no reason to use Fable 5.2 or Opus 5.5</title>
+      <link>https://micjm.com/blog/fable-5-2-and-opus-5-5/</link>
+      <guid isPermaLink="true">https://micjm.com/blog/fable-5-2-and-opus-5-5/</guid>
+      <pubDate>Mon, 21 Dec 2026 18:04:34 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://micjm.com/blog/fable-5-2-and-opus-5-5/"&gt;https://micjm.com/blog/fable-5-2-and-opus-5-5/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50994244"&gt;https://news.ycombinator.com/item?id=50994244&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 669&lt;/p&gt;
+&lt;p&gt;# Comments: 356&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
       <title>[Codrops] Designing for Memory: 197 Historias Ilustradas, from Book to Web</title>
       <link>https://tympanus.net/codrops/2026/12/21/197-historias-ilustradas/</link>
       <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/21/197-historias-ilustradas/</guid>
@@ -556,6 +694,31 @@
       <source url="https://sidebar.io/feed.xml">Sidebar (curadoria diária)</source>
     </item>
     <item>
+      <title>[Hacker News — UX (50+ pontos)] Unexpected goal drift during use of an internal model</title>
+      <link>https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/</link>
+      <guid isPermaLink="true">https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/</guid>
+      <pubDate>Sun, 20 Dec 2026 23:00:07 GMT</pubDate>
+      <description>&lt;p&gt;&lt;a href="https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/" rel="nofollow"&gt;https://www.reuters.com/business/openai-halts-ai-experiment-...&lt;/a&gt;&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50982847"&gt;https://news.ycombinator.com/item?id=50982847&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 588&lt;/p&gt;
+&lt;p&gt;# Comments: 627&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] Rozz Games quits the game industry after someone used ChatGPT to clone his game</title>
+      <link>https://twitter.com/IndieGameJoe/status/2134655237818294442</link>
+      <guid isPermaLink="true">https://twitter.com/IndieGameJoe/status/2134655237818294442</guid>
+      <pubDate>Sun, 20 Dec 2026 17:35:58 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://twitter.com/IndieGameJoe/status/2134655237818294442"&gt;https://twitter.com/IndieGameJoe/status/2134655237818294442&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50979301"&gt;https://news.ycombinator.com/item?id=50979301&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 91&lt;/p&gt;
+&lt;p&gt;# Comments: 103&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
       <title>[Lobsters — tag design] Oxygen Labs Project Experimenting With New KDE Styling Concepts</title>
       <link>https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling</link>
       <guid isPermaLink="true">https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling</guid>
@@ -581,6 +744,30 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/ehd2d8/idea_was_so_cool_i_just_had_try_it"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://lobste.rs/t/design.rss">Lobsters — tag design</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] Cloudflare blocks users who try to avoid being fingerprinted</title>
+      <link>https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg</link>
+      <guid isPermaLink="true">https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg</guid>
+      <pubDate>Sun, 20 Dec 2026 11:13:15 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg"&gt;https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50975635"&gt;https://news.ycombinator.com/item?id=50975635&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 797&lt;/p&gt;
+&lt;p&gt;# Comments: 419&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] Woman experienced 'hibernation-like' state in winter for more than 30 years</title>
+      <link>https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter</link>
+      <guid isPermaLink="true">https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter</guid>
+      <pubDate>Sat, 19 Dec 2026 03:48:35 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter"&gt;https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50961166"&gt;https://news.ycombinator.com/item?id=50961166&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 444&lt;/p&gt;
+&lt;p&gt;# Comments: 248&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
     <item>
       <title>[Nielsen Norman Group] Top 10 UX Articles of 2026</title>
@@ -626,6 +813,18 @@
       <description>&lt;div class="medium-feed-item"&gt;&lt;p class="medium-feed-image"&gt;&lt;a href="https://uxplanet.org/openai-skydive-the-good-the-bad-and-the-ugly-f014d24a1637?source=rss----819cc2aaeee0---4"&gt;&lt;img src="https://cdn-images-1.medium.com/max/2566/1*8SNJISYUZsnBMVpiN326mA.png" width="2566" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class="medium-feed-snippet"&gt;On December 14, OpenAI introduced Skydive, an AI agent in the ChatGPT desktop app for Mac that can control your computer and complete&amp;#x2026;&lt;/p&gt;&lt;p class="medium-feed-link"&gt;&lt;a href="https://uxplanet.org/openai-skydive-the-good-the-bad-and-the-ugly-f014d24a1637?source=rss----819cc2aaeee0---4"&gt;Continue reading on UX Planet »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
       <category>Publicações internacionais</category>
       <source url="https://uxplanet.org/feed">UX Planet</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] Speculative Design in Unreasonable Times</title>
+      <link>https://maggieappleton.com/unreasonable-times</link>
+      <guid isPermaLink="true">https://maggieappleton.com/unreasonable-times</guid>
+      <pubDate>Fri, 18 Dec 2026 09:37:49 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://maggieappleton.com/unreasonable-times"&gt;https://maggieappleton.com/unreasonable-times&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50949073"&gt;https://news.ycombinator.com/item?id=50949073&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 76&lt;/p&gt;
+&lt;p&gt;# Comments: 7&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
     <item>
       <title>[Sidebar (curadoria diária)] How to lose a streak of loyal users</title>
@@ -682,6 +881,18 @@
       <source url="https://www.figma.com/blog/feed/atom.xml">Figma Blog</source>
     </item>
     <item>
+      <title>[Hacker News — UX (50+ pontos)] What if the genie helped us experience beauty in code?</title>
+      <link>https://newsletter.kentbeck.com/p/human-need-beauty</link>
+      <guid isPermaLink="true">https://newsletter.kentbeck.com/p/human-need-beauty</guid>
+      <pubDate>Thu, 17 Dec 2026 18:56:02 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://newsletter.kentbeck.com/p/human-need-beauty"&gt;https://newsletter.kentbeck.com/p/human-need-beauty&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50940676"&gt;https://news.ycombinator.com/item?id=50940676&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 76&lt;/p&gt;
+&lt;p&gt;# Comments: 23&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
       <title>[Codrops] Letters Off an Enamel Sign: Designing the Mittel Grotesk Variable Font with an AI Agent</title>
       <link>https://tympanus.net/codrops/2026/12/17/mittel-grotesk-variable-font/</link>
       <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/17/mittel-grotesk-variable-font/</guid>
@@ -707,6 +918,18 @@
       <description>&lt;div class="medium-feed-item"&gt;&lt;p class="medium-feed-image"&gt;&lt;a href="https://uxplanet.org/how-to-avoid-the-vibe-coded-design-look-when-building-with-claude-a7f05ebdaf0d?source=rss----819cc2aaeee0---4"&gt;&lt;img src="https://cdn-images-1.medium.com/max/1934/1*MZ3sUZgs1IkIuzU6mQGkrg.png" width="1934" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class="medium-feed-snippet"&gt;Best UI Libraries for Claude Code&lt;/p&gt;&lt;p class="medium-feed-link"&gt;&lt;a href="https://uxplanet.org/how-to-avoid-the-vibe-coded-design-look-when-building-with-claude-a7f05ebdaf0d?source=rss----819cc2aaeee0---4"&gt;Continue reading on UX Planet »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
       <category>Publicações internacionais</category>
       <source url="https://uxplanet.org/feed">UX Planet</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] TikTok Fined a Record $2B in Europe over 'Addictive Design'</title>
+      <link>https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html</guid>
+      <pubDate>Thu, 17 Dec 2026 11:25:20 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html"&gt;https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50934184"&gt;https://news.ycombinator.com/item?id=50934184&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 219&lt;/p&gt;
+&lt;p&gt;# Comments: 199&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
     <item>
       <title>[UX Collective 🇧🇷 (artigos)] O que a interface de Persona 3: Reload faz com a sua cabeça</title>
@@ -1061,6 +1284,18 @@
       <source url="https://www.figma.com/blog/feed/atom.xml">Figma Blog</source>
     </item>
     <item>
+      <title>[Hacker News — UX (50+ pontos)] Selected design of future euro banknotes</title>
+      <link>https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/html/index.en.html</link>
+      <guid isPermaLink="true">https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/html/index.en.html</guid>
+      <pubDate>Mon, 14 Dec 2026 16:57:57 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/html/index.en.html"&gt;https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/html/index.en.html&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50892901"&gt;https://news.ycombinator.com/item?id=50892901&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 56&lt;/p&gt;
+&lt;p&gt;# Comments: 40&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
       <title>[Codrops] If You Speak Design: Adam Perlis on Building Alone, Listening First and the Designer’s Advantage</title>
       <link>https://tympanus.net/codrops/2026/12/14/adam-perlis-if-you-speak-design/</link>
       <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/14/adam-perlis-if-you-speak-design/</guid>
@@ -1068,6 +1303,18 @@
       <description>Academy UX founder Adam Perlis on why designers are best placed to build now, design systems before screens, and listening first.</description>
       <category>Publicações internacionais</category>
       <source url="https://tympanus.net/codrops/feed/">Codrops</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] Rails-formal: TLA+ models of concurrent designs in Ruby on Rails</title>
+      <link>https://github.com/rafaelfranca/rails-formal</link>
+      <guid isPermaLink="true">https://github.com/rafaelfranca/rails-formal</guid>
+      <pubDate>Mon, 14 Dec 2026 14:00:42 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://github.com/rafaelfranca/rails-formal"&gt;https://github.com/rafaelfranca/rails-formal&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50890071"&gt;https://news.ycombinator.com/item?id=50890071&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 66&lt;/p&gt;
+&lt;p&gt;# Comments: 21&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
     <item>
       <title>[Design Culture] Como Designers e Estúdios Podem Cobrar Projetos, Fees Mensais e Clientes no Exterior com a Whop</title>
