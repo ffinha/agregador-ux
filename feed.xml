@@ -5,7 +5,31 @@
     <link>https://ffinha.github.io/agregador-ux/feed.xml</link>
     <description>Feed agregado de publicações e fóruns de UI/UX (Brasil e internacional).</description>
     <language>pt-br</language>
-    <lastBuildDate>Sun, 27 Dec 2026 23:59:15 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 06:47:52 GMT</lastBuildDate>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] Researchers use RH lean formalization to leap frog Qwens's math abilities</title>
+      <link>https://arxiv.org/abs/2612.32252</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.32252</guid>
+      <pubDate>Mon, 28 Dec 2026 01:49:16 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://arxiv.org/abs/2612.32252"&gt;https://arxiv.org/abs/2612.32252&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51080492"&gt;https://news.ycombinator.com/item?id=51080492&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 73&lt;/p&gt;
+&lt;p&gt;# Comments: 36&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] Why people don't use RSS readers</title>
+      <link>https://dynomight.net/feed-readers/</link>
+      <guid isPermaLink="true">https://dynomight.net/feed-readers/</guid>
+      <pubDate>Mon, 28 Dec 2026 01:08:01 GMT</pubDate>
+      <description>&lt;p&gt;Article URL: &lt;a href="https://dynomight.net/feed-readers/"&gt;https://dynomight.net/feed-readers/&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51080118"&gt;https://news.ycombinator.com/item?id=51080118&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 106&lt;/p&gt;
+&lt;p&gt;# Comments: 43&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
     <item>
       <title>[UX Planet] Stop Using Claude Like It’s 2026</title>
       <link>https://uxplanet.org/stop-using-claude-like-its-2026-7b2f0bcd1f5c?source=rss----819cc2aaeee0---4</link>
@@ -31,8 +55,8 @@
       <pubDate>Sun, 27 Dec 2026 13:29:24 GMT</pubDate>
       <description>&lt;p&gt;Article URL: &lt;a href="https://epoch.ai/data-insights/nvidia-euv-capacity-share"&gt;https://epoch.ai/data-insights/nvidia-euv-capacity-share&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51073598"&gt;https://news.ycombinator.com/item?id=51073598&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 335&lt;/p&gt;
-&lt;p&gt;# Comments: 265&lt;/p&gt;</description>
+&lt;p&gt;Points: 393&lt;/p&gt;
+&lt;p&gt;# Comments: 304&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
@@ -43,8 +67,22 @@
       <pubDate>Sat, 26 Dec 2026 17:35:31 GMT</pubDate>
       <description>&lt;p&gt;Article URL: &lt;a href="https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root"&gt;https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51063954"&gt;https://news.ycombinator.com/item?id=51063954&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 215&lt;/p&gt;
-&lt;p&gt;# Comments: 100&lt;/p&gt;</description>
+&lt;p&gt;Points: 219&lt;/p&gt;
+&lt;p&gt;# Comments: 101&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
+    </item>
+    <item>
+      <title>[Hacker News — UX (50+ pontos)] Ask HN: How to use left over tokens of LLM subscriptions</title>
+      <link>https://news.ycombinator.com/item?id=51053043</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51053043</guid>
+      <pubDate>Fri, 25 Dec 2026 19:42:37 GMT</pubDate>
+      <description>&lt;p&gt;Sometimes I still have larger amounts of tokens left over before the reset of my subscription plan.&lt;p&gt;Sometimes I come up with interesting and explorative projects I then implement.
+But sometimes I do not really have the time or motivation to come up with new projects, so I am looking for a useful way to use my tokens.&lt;p&gt;I thought about running a looped agents which improve my knowledge vault(verification of notes against sources), check my existing projects for bugs; does explorative work in fields I am interested, look for dead code, update documentations.&lt;p&gt;Do you have more interesting ideas?&lt;p&gt;Happy to hear about your strategies (maybe you dont even have this problem) and ideas :)&lt;/p&gt;
+&lt;hr /&gt;
+&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51053043"&gt;https://news.ycombinator.com/item?id=51053043&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;Points: 51&lt;/p&gt;
+&lt;p&gt;# Comments: 33&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
@@ -92,7 +130,7 @@
       <description>&lt;p&gt;I'm a software engineer and (naturally) a huge LEGO fan. I've 3 Technic sets from years ago that I wanted to try and revive. With the release of Opus 5.6, I thought it's a perfect challenge to get it to generate a new design for me. I started with the Yellow Front Loader set I got when I was a kid. It took about 2 days of prompting to get it reliably generating designs that were checked and verified to work. At that point, I thought, could I combine my other 2 sets: Supercar + Off-roader. That produced an amazing combine harvester. I've made this available now as Rejigged. There a some free designs available there, feedback welcome.&lt;/p&gt;
 &lt;hr /&gt;
 &lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51051252"&gt;https://news.ycombinator.com/item?id=51051252&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 91&lt;/p&gt;
+&lt;p&gt;Points: 92&lt;/p&gt;
 &lt;p&gt;# Comments: 26&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
@@ -119,7 +157,7 @@ To improve the Services and conduct research (excluding model training)&lt;p&gt;
       <pubDate>Fri, 25 Dec 2026 04:38:21 GMT</pubDate>
       <description>&lt;p&gt;Article URL: &lt;a href="https://thelibre.news/a-proposal-for-a-new-kde-styling-system/"&gt;https://thelibre.news/a-proposal-for-a-new-kde-styling-system/&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51046184"&gt;https://news.ycombinator.com/item?id=51046184&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 377&lt;/p&gt;
+&lt;p&gt;Points: 380&lt;/p&gt;
 &lt;p&gt;# Comments: 192&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
@@ -649,6 +687,15 @@ To improve the Services and conduct research (excluding model training)&lt;p&gt;
       <source url="https://brasil.uxdesign.cc/feed">UX Collective 🇧🇷 (artigos)</source>
     </item>
     <item>
+      <title>[IxDF — UX Daily] RockX Project Brief</title>
+      <link>https://ixdf.org/literature/article/rockx-project-brief</link>
+      <guid isPermaLink="true">https://ixdf.org/literature/article/rockx-project-brief</guid>
+      <pubDate>Mon, 21 Dec 2026 06:00:00 GMT</pubDate>
+      <description>Apply What You Learned From UX Magic and Project 1  In this second IxDF-provided project, you will be flying solo to create a new UX design from scratch. Unlike the first MatchDog exercise, where you could leverage project-specific grammar, prioritization, semantic grid, UX flow and game theory sample starter artifacts, with this project you don’t have that preliminary design work to serve as your co-pilot. You will practice the full Semantic IxD method as if you were hired by a new client to design a totally new web and mobile solution.    This unscaffolded approach for the second project is exactly how Professor Rosenberg teaches this material in person. You can and should refer back to ea...</description>
+      <category>Publicações internacionais</category>
+      <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
+    </item>
+    <item>
       <title>[Sidebar (curadoria diária)] My new job is figuring out my new job</title>
       <link>https://sidebar.io/out/50264?ref=rss</link>
       <guid isPermaLink="true">https://sidebar.io/out/50264?ref=rss</guid>
@@ -920,18 +967,6 @@ To improve the Services and conduct research (excluding model training)&lt;p&gt;
       <source url="https://uxplanet.org/feed">UX Planet</source>
     </item>
     <item>
-      <title>[Hacker News — UX (50+ pontos)] TikTok Fined a Record $2B in Europe over 'Addictive Design'</title>
-      <link>https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html</guid>
-      <pubDate>Thu, 17 Dec 2026 11:25:20 GMT</pubDate>
-      <description>&lt;p&gt;Article URL: &lt;a href="https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html"&gt;https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50934184"&gt;https://news.ycombinator.com/item?id=50934184&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 219&lt;/p&gt;
-&lt;p&gt;# Comments: 199&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
-    </item>
-    <item>
       <title>[UX Collective 🇧🇷 (artigos)] O que a interface de Persona 3: Reload faz com a sua cabeça</title>
       <link>https://brasil.uxdesign.cc/o-que-a-interface-de-persona-3-reload-faz-com-a-sua-cabe%C3%A7a-a52d8fb7b904?source=rss----6f71781500a4---4</link>
       <guid isPermaLink="true">https://brasil.uxdesign.cc/o-que-a-interface-de-persona-3-reload-faz-com-a-sua-cabe%C3%A7a-a52d8fb7b904?source=rss----6f71781500a4---4</guid>
@@ -1038,15 +1073,6 @@ To improve the Services and conduct research (excluding model training)&lt;p&gt;
       <description>You get a UX task: "Fix the sign-up form. Too many people are dropping off." So you open your favorite design tool and start looking for things to improve. From your perspective, it feels too long, and the buttons could be clearer. But ask yourself: do you actually know why people are leaving?As Rafael Hernandez, Lead Product Designer at T. Rowe Price, shows you in this video, you can use the Double Diamond framework to identify the right UX design problem to solve, explore different ways to solve it, and test your ideas before you invest too much time in a potentially wrong solution.[[video:2343]]Try this: Think of a website or app you've found frustrating. Open it again and pay attention t...</description>
       <category>Publicações internacionais</category>
       <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
-    </item>
-    <item>
-      <title>[Lobsters — tag design] Feed readers have design issues</title>
-      <link>https://dynomight.net/feed-readers/</link>
-      <guid isPermaLink="true">https://dynomight.net/feed-readers/</guid>
-      <pubDate>Wed, 16 Dec 2026 21:10:20 GMT</pubDate>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/0tev1o/feed_readers_have_design_issues"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://lobste.rs/t/design.rss">Lobsters — tag design</source>
     </item>
     <item>
       <title>[UX Collective 🇧🇷 (artigos)] Liderar nunca me afastou da execução</title>
@@ -1194,15 +1220,6 @@ To improve the Services and conduct research (excluding model training)&lt;p&gt;
       <source url="https://lobste.rs/t/design.rss">Lobsters — tag design</source>
     </item>
     <item>
-      <title>[IxDF — UX Daily] MatchDog Build Your Portfolio Project: Game Theory</title>
-      <link>https://ixdf.org/literature/article/matchdog-build-your-portfolio-project-game-theory</link>
-      <guid isPermaLink="true">https://ixdf.org/literature/article/matchdog-build-your-portfolio-project-game-theory</guid>
-      <pubDate>Tue, 15 Dec 2026 13:00:00 GMT</pubDate>
-      <description>There are many ways that game theory could be applied in the MatchDog supplemental project. We also recommend that you defer trying to introduce game theory while building the first iteration of your interactive prototype. Introducing game theory is both subtle and difficult. It is also not appropriate until the underlying design foundation is solid.    Project Brief   Review the full project brief for MatchDog again, now with an eye to what you want information which you could manipulate and possible system owner priority goals to intentionally steer users towards.    You may draw ideas from the examples in the book regarding MatchDog’s utilization of game theory. The book intentionally sca...</description>
-      <category>Publicações internacionais</category>
-      <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
-    </item>
-    <item>
       <title>[UX Collective 🇧🇷 (artigos)] Filtros parecem detalhes de interface  —  até custarem conversão e gerarem tickets no suporte</title>
       <link>https://brasil.uxdesign.cc/filtros-parecem-detalhes-de-interface-at%C3%A9-custarem-convers%C3%A3o-e-gerarem-tickets-no-suporte-c642f70a565d?source=rss----6f71781500a4---4</link>
       <guid isPermaLink="true">https://brasil.uxdesign.cc/filtros-parecem-detalhes-de-interface-at%C3%A9-custarem-convers%C3%A3o-e-gerarem-tickets-no-suporte-c642f70a565d?source=rss----6f71781500a4---4</guid>
@@ -1284,18 +1301,6 @@ To improve the Services and conduct research (excluding model training)&lt;p&gt;
       <source url="https://www.figma.com/blog/feed/atom.xml">Figma Blog</source>
     </item>
     <item>
-      <title>[Hacker News — UX (50+ pontos)] Selected design of future euro banknotes</title>
-      <link>https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/html/index.en.html</link>
-      <guid isPermaLink="true">https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/html/index.en.html</guid>
-      <pubDate>Mon, 14 Dec 2026 16:57:57 GMT</pubDate>
-      <description>&lt;p&gt;Article URL: &lt;a href="https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/html/index.en.html"&gt;https://www.ecb.europa.eu/euro/banknotes/future_banknotes/selected-design/html/index.en.html&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50892901"&gt;https://news.ycombinator.com/item?id=50892901&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 56&lt;/p&gt;
-&lt;p&gt;# Comments: 40&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
-    </item>
-    <item>
       <title>[Codrops] If You Speak Design: Adam Perlis on Building Alone, Listening First and the Designer’s Advantage</title>
       <link>https://tympanus.net/codrops/2026/12/14/adam-perlis-if-you-speak-design/</link>
       <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/14/adam-perlis-if-you-speak-design/</guid>
@@ -1303,18 +1308,6 @@ To improve the Services and conduct research (excluding model training)&lt;p&gt;
       <description>Academy UX founder Adam Perlis on why designers are best placed to build now, design systems before screens, and listening first.</description>
       <category>Publicações internacionais</category>
       <source url="https://tympanus.net/codrops/feed/">Codrops</source>
-    </item>
-    <item>
-      <title>[Hacker News — UX (50+ pontos)] Rails-formal: TLA+ models of concurrent designs in Ruby on Rails</title>
-      <link>https://github.com/rafaelfranca/rails-formal</link>
-      <guid isPermaLink="true">https://github.com/rafaelfranca/rails-formal</guid>
-      <pubDate>Mon, 14 Dec 2026 14:00:42 GMT</pubDate>
-      <description>&lt;p&gt;Article URL: &lt;a href="https://github.com/rafaelfranca/rails-formal"&gt;https://github.com/rafaelfranca/rails-formal&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=50890071"&gt;https://news.ycombinator.com/item?id=50890071&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 66&lt;/p&gt;
-&lt;p&gt;# Comments: 21&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
     <item>
       <title>[Design Culture] Como Designers e Estúdios Podem Cobrar Projetos, Fees Mensais e Clientes no Exterior com a Whop</title>
@@ -1385,15 +1378,6 @@ To improve the Services and conduct research (excluding model training)&lt;p&gt;
       <guid isPermaLink="true">https://sidebar.io/out/50235?ref=rss</guid>
       <pubDate>Mon, 14 Dec 2026 09:03:13 GMT</pubDate>
       <description>&lt;p&gt;My design process, step by step: from a scribble on paper to a coded prototype with comments on it.&lt;/p&gt;</description>
-      <category>Publicações internacionais</category>
-      <source url="https://sidebar.io/feed.xml">Sidebar (curadoria diária)</source>
-    </item>
-    <item>
-      <title>[Sidebar (curadoria diária)] What was I running from?</title>
-      <link>https://sidebar.io/out/25115?ref=rss</link>
-      <guid isPermaLink="true">https://sidebar.io/out/25115?ref=rss</guid>
-      <pubDate>Mon, 14 Dec 2026 05:01:00 GMT</pubDate>
-      <description>&lt;p&gt;We all run from something. Until running itself becomes the destination.&lt;/p&gt;</description>
       <category>Publicações internacionais</category>
       <source url="https://sidebar.io/feed.xml">Sidebar (curadoria diária)</source>
     </item>
