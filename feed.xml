@@ -5,7 +5,28 @@
     <link>https://ffinha.github.io/agregador-ux/feed.xml</link>
     <description>Feed agregado de publicações e fóruns de UI/UX (Brasil e internacional).</description>
     <language>pt-br</language>
-    <lastBuildDate>Wed, 30 Dec 2026 12:01:33 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 19:38:07 GMT</lastBuildDate>
+    <item>
+      <title>[Codrops] New on the Creative Web: Blender to the Web, a Motion-First Astro Starter and a Font That Highlights Code</title>
+      <link>https://tympanus.net/codrops/2026/12/30/new-on-the-creative-web-3/</link>
+      <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/30/new-on-the-creative-web-3/</guid>
+      <pubDate>Wed, 30 Dec 2026 14:44:00 GMT</pubDate>
+      <description>Our picks from the newest Discover entries, from a chicken running against highway traffic to clay stop-motion made in code.</description>
+      <category>Publicações internacionais</category>
+      <source url="https://tympanus.net/codrops/feed/">Codrops</source>
+    </item>
+    <item>
+      <title>[Lobsters — tag design] Kol-Ot: an OpenType font that adds spoken Hebrew vowels offline</title>
+      <link>https://kol-ot.org/en/</link>
+      <guid isPermaLink="true">https://kol-ot.org/en/</guid>
+      <pubDate>Wed, 30 Dec 2026 12:10:24 GMT</pubDate>
+      <description>&lt;p&gt;I built this after watching my kid struggle with the jump from pointed books to regular unpointed Hebrew. Seeing Say Sans (for English) made me wonder how far OpenType shaping tables could be pushed for an abjad.&lt;/p&gt;
+&lt;p&gt;The main constraint is that Hebrew stacks clitic prefixes (ו/ש/ה/ב/כ/ל/מ and combinations), so a flat dictionary runs into OpenType lookup limits quickly. Instead, the font runs a 3-pass GSUB prefix peeler over ~83k exact words and ~52k stems (~900k forms), plus &lt;a href="https://lobste.rs/~2" rel="ugc"&gt;~2&lt;/a&gt;,900 ChainContextSubst rules that peek left/right to disambiguate common homographs (like ספר or מדבר). The 5 spoken vowels and dagesh live on 0-UPM COLR v0 marks placed with GPOS, and the bold stress and grey silent glyphs match the base advance widths and PairPos kerning, so sliding the custom HELP axis from 100 to 0 causes 0px reflow. Dual-axis WOFF2 comes out to ~754 KB.&lt;/p&gt;
+&lt;p&gt;Limitations: OpenType can't parse syntax, so ambiguous sentences without a local neighbor cue fall back to the most frequent reading, and unknown names stay unmarked rather than guessing. Already-pointed text is left alone. The font binaries are SIL OFL 1.1 (derived from Heebo and Frank Ruhl Libre, data from Phonikud); the compiler is private. Curious if anyone hits HarfBuzz or CoreText shaping quirks on it.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://lobste.rs/s/qhmynj/kol_ot_opentype_font_adds_spoken_hebrew"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
+      <category>Fóruns e debates</category>
+      <source url="https://lobste.rs/t/design.rss">Lobsters — tag design</source>
+    </item>
     <item>
       <title>[Codrops] Tonami Komuro ’26: A Portfolio You Enter Through a Wall</title>
       <link>https://tympanus.net/codrops/2026/12/30/tonami-komuro-portfolio/</link>
@@ -86,15 +107,6 @@
       <description>&lt;div class="medium-feed-item"&gt;&lt;p class="medium-feed-image"&gt;&lt;a href="https://uxdesign.cc/my-favorite-design-in-the-japanese-new-year-07920fe20150?source=rss----138adf9c44c---4"&gt;&lt;img src="https://cdn-images-1.medium.com/max/2600/1*6m1d4kJcJ-i-bL6IL6gZQg.png" width="14473" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class="medium-feed-snippet"&gt;On not asking &amp;#x201c;Why?&amp;#x201d; five times&lt;/p&gt;&lt;p class="medium-feed-link"&gt;&lt;a href="https://uxdesign.cc/my-favorite-design-in-the-japanese-new-year-07920fe20150?source=rss----138adf9c44c---4"&gt;Continue reading on UX Collective »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
       <category>Publicações internacionais</category>
       <source url="https://uxdesign.cc/feed">UX Collective</source>
-    </item>
-    <item>
-      <title>[UX Collective 🇧🇷 (newsletter)] Sobre o que significa fazer um bom design, absorver atrito, e a dívida do vibe coding</title>
-      <link>https://brasiluxdesign.substack.com/p/sobre-o-que-significa-fazer-um-bom</link>
-      <guid isPermaLink="true">https://brasiluxdesign.substack.com/p/sobre-o-que-significa-fazer-um-bom</guid>
-      <pubDate>Mon, 28 Dec 2026 09:59:26 GMT</pubDate>
-      <description>Curadoria semanal para designers &amp;#8212; que pensam e criam.</description>
-      <category>Brasil</category>
-      <source url="https://brasiluxdesign.substack.com/feed">UX Collective 🇧🇷 (newsletter)</source>
     </item>
     <item>
       <title>[UX Collective 🇧🇷 (artigos)] Sobre o que significa fazer um bom design, absorver atrito, e a dívida do vibe coding</title>
@@ -358,6 +370,15 @@
       <source url="https://tympanus.net/codrops/feed/">Codrops</source>
     </item>
     <item>
+      <title>[Design Culture] Ferramentas online que todo designer gráfico deve conhecer e usar.</title>
+      <link>https://designculture.com.br/ferramentas-online-que-todo-designer-grafico-deve-conhecer-e-usar/</link>
+      <guid isPermaLink="true">https://designculture.com.br/ferramentas-online-que-todo-designer-grafico-deve-conhecer-e-usar/</guid>
+      <pubDate>Tue, 22 Dec 2026 13:13:52 GMT</pubDate>
+      <description>O campo do design gráfico está se tornando cada vez mais competitivo. Isso ocorre porque os designers estão dependendo cada vez mais de ferramentas online avançadas para criar designs profissionais&amp;#8230;</description>
+      <category>Brasil</category>
+      <source url="https://www.designculture.com.br/feed">Design Culture</source>
+    </item>
+    <item>
       <title>[Smashing Magazine] Designing AI Recommendations Users Can Own</title>
       <link>https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/</link>
       <guid isPermaLink="true">https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/</guid>
@@ -511,6 +532,15 @@
       <source url="https://sidebar.io/feed.xml">Sidebar (curadoria diária)</source>
     </item>
     <item>
+      <title>[Design Culture] O euro aposentou as pontes inventadas. No lugar entraram rios, pássaros e prédios de verdade</title>
+      <link>https://designculture.com.br/o-euro-aposentou-as-pontes-inventadas-no-lugar-entraram-rios-passaros-e-predios-de-verdade/</link>
+      <guid isPermaLink="true">https://designculture.com.br/o-euro-aposentou-as-pontes-inventadas-no-lugar-entraram-rios-passaros-e-predios-de-verdade/</guid>
+      <pubDate>Mon, 21 Dec 2026 23:22:37 GMT</pubDate>
+      <description>Série do Atelier Goppel-Toperngpong venceu um concurso com 1.241 inscritos e liderou duas pesquisas públicas. Na Itália, parte dos designers torceu o nariz. Abelharucos na frente da futura nota de&amp;#8230;</description>
+      <category>Brasil</category>
+      <source url="https://www.designculture.com.br/feed">Design Culture</source>
+    </item>
+    <item>
       <title>[Codrops] Designing for Memory: 197 Historias Ilustradas, from Book to Web</title>
       <link>https://tympanus.net/codrops/2026/12/21/197-historias-ilustradas/</link>
       <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/21/197-historias-ilustradas/</guid>
@@ -547,13 +577,13 @@
       <source url="https://brasil.uxdesign.cc/feed">UX Collective 🇧🇷 (artigos)</source>
     </item>
     <item>
-      <title>[UX Collective 🇧🇷 (newsletter)] Sobre liderança e execução, Persona 3: Reload, e testes com DESIGN.md</title>
-      <link>https://brasiluxdesign.substack.com/p/sobre-lideranca-e-execucao-persona</link>
-      <guid isPermaLink="true">https://brasiluxdesign.substack.com/p/sobre-lideranca-e-execucao-persona</guid>
-      <pubDate>Mon, 21 Dec 2026 09:59:29 GMT</pubDate>
-      <description>Curadoria semanal para designers &amp;#8212; que pensam e criam.</description>
+      <title>[Design Culture] Namoro em alta velocidade: sentimentos mais velozes</title>
+      <link>https://designculture.com.br/namoro-em-alta-velocidade-sentimentos-mais-velozes/</link>
+      <guid isPermaLink="true">https://designculture.com.br/namoro-em-alta-velocidade-sentimentos-mais-velozes/</guid>
+      <pubDate>Mon, 21 Dec 2026 11:28:12 GMT</pubDate>
+      <description>O ritmo da vida moderna é tão rápido que as formas tradicionais de conhecer pessoas estão ficando no passado. Com intermináveis tarefas profissionais e afazeres domésticos, muitas pessoas simplesmente não&amp;#8230;</description>
       <category>Brasil</category>
-      <source url="https://brasiluxdesign.substack.com/feed">UX Collective 🇧🇷 (newsletter)</source>
+      <source url="https://www.designculture.com.br/feed">Design Culture</source>
     </item>
     <item>
       <title>[UX Collective 🇧🇷 (artigos)] Sobre liderança e execução, Persona 3: Reload, e testes com DESIGN.md</title>
@@ -626,6 +656,15 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/k8cwwf/oxygen_labs_project_experimenting_with"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://lobste.rs/t/design.rss">Lobsters — tag design</source>
+    </item>
+    <item>
+      <title>[Design Culture] Roxo, simples e instantâneo: como o design dos bancos digitais mudou o jeito de pagar por entretenimento</title>
+      <link>https://designculture.com.br/roxo-simples-e-instantaneo-como-o-design-dos-bancos-digitais-mudou-o-jeito-de-pagar-por-entretenimento/</link>
+      <guid isPermaLink="true">https://designculture.com.br/roxo-simples-e-instantaneo-como-o-design-dos-bancos-digitais-mudou-o-jeito-de-pagar-por-entretenimento/</guid>
+      <pubDate>Sun, 20 Dec 2026 14:41:13 GMT</pubDate>
+      <description>Em 2014, um cartão roxo sem relevo, pedido pelo celular, parecia mais um objeto de design do que um produto financeiro. Era os dois. O Nubank mostrou ao mercado brasileiro&amp;#8230;</description>
+      <category>Brasil</category>
+      <source url="https://www.designculture.com.br/feed">Design Culture</source>
     </item>
     <item>
       <title>[Lobsters — tag design] The idea was so cool, I just had to try it</title>
@@ -860,33 +899,6 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/0tev1o/feed_readers_have_design_issues"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://lobste.rs/t/design.rss">Lobsters — tag design</source>
-    </item>
-    <item>
-      <title>[UX Collective 🇧🇷 (artigos)] Liderar nunca me afastou da execução</title>
-      <link>https://brasil.uxdesign.cc/liderar-nunca-me-afastou-da-execu%C3%A7%C3%A3o-c5ad45f0c6e5?source=rss----6f71781500a4---4</link>
-      <guid isPermaLink="true">https://brasil.uxdesign.cc/liderar-nunca-me-afastou-da-execu%C3%A7%C3%A3o-c5ad45f0c6e5?source=rss----6f71781500a4---4</guid>
-      <pubDate>Wed, 16 Dec 2026 13:37:29 GMT</pubDate>
-      <description>&lt;h4&gt;E descobri que isso faz diferença na hora de trabalhar com IA.&lt;/h4&gt;&lt;figure&gt;&lt;img alt="Ilustração de duas pessoas trabalhando lado a lado, com teclados e mouses individuais, diante de um monitor compartilhado que exibe uma interface de conversa com IA e alterações em código." src="https://cdn-images-1.medium.com/max/1024/1*EB8MhFFHGWezay5r0f3ovQ.png" /&gt;&lt;figcaption&gt;Ilustração inspirada em uma parceria real de trabalho: eu e um analista do meu time experimentando IA na prática.&lt;/figcaption&gt;&lt;/figure&gt;&lt;p&gt;Nos últimos meses, tenho experimentado bastante o uso de IA (afinal, quem não está nessa, né?) no meu trabalho, tanto na execução quanto na liderança de design. Nesse processo, fui percebendo algumas coisas sobre a minha própria forma de trabalhar que achei interessantes de compartilhar.&lt;/p&gt;&lt;p&gt;Zero com a intenção de ensinar como se deve trabalhar com IA, mas sim de &lt;strong&gt;dividir alguns aprendizados&lt;/strong&gt;. E muito do que vou contar aqui tem a ver com a trajetória que tive até hoje.&lt;/p&gt;&lt;p&gt;Bem, pra começar, minha formação não é em Design. Sou formada em Produção Multimídia e comecei minha carreira em UX como estagiária de uma startup, numa época em que a disciplina ainda era pouco conhecida.&lt;/p&gt;&lt;p&gt;Eu era a única estagiária de um time formado por pessoas muito mais experientes. Aprendi muito observando como elas trabalhavam, perguntando e tentando fazer também. Muitas vezes dava errado, então eu voltava, pedia ajuda e tentava de novo.&lt;/p&gt;&lt;p&gt;Acho que não ter uma formação tradicional em Design contribuiu para isso. Eu não conhecia tão bem os limites da disciplina e, se alguma coisa despertava minha curiosidade, queria entender e participar. Foi assim que acabei me envolvendo em assuntos de Produto, Tecnologia e outras áreas.&lt;/p&gt;&lt;p&gt;­&lt;/p&gt;&lt;h3&gt;O jeito que encontrei de ser líder&lt;/h3&gt;&lt;p&gt;Quando me tornei líder de UX no QuintoAndar, uma das minhas inseguranças era liderar pessoas que tinham mais experiência do que eu em determinadas habilidades.&lt;/p&gt;&lt;p&gt;Aos poucos, encontrei uma forma de trabalhar que fazia sentido para mim: &lt;strong&gt;atuar em dupla com designers&lt;/strong&gt;, como uma mão a mais para discutir problemas, construir soluções e executar junto.&lt;/p&gt;&lt;p&gt;Aprendia com quem tinha mais repertório em determinados assuntos e, com quem estava começando, compartilhava meu processo na prática.&lt;/p&gt;&lt;p&gt;Essa troca continuou fazendo parte do meu jeito de liderar, mesmo quando a IA começou a mudar nossa maneira de trabalhar.&lt;/p&gt;&lt;p&gt;­&lt;/p&gt;&lt;h3&gt;Como a IA entrou no meu processo&lt;/h3&gt;&lt;p&gt;Com o tempo, experimentar coisas fora do meu escopo já fazia parte da minha rotina. Então, quando as ferramentas de IA começaram a aparecer no nosso dia a dia, naturalmente quis testar também.&lt;/p&gt;&lt;p&gt;Começamos a experimentar diferentes maneiras de prototipar com Cursor, Figma, Claude e Codex (e, do jeito que tudo muda rápido, essa lista provavelmente vai ficar obsoleta em alguns meses…)&lt;/p&gt;&lt;p&gt;Aos poucos, fomos entendendo o que funcionava melhor em cada ferramenta e descobrindo outras maneiras de apresentar nossas ideias. Em alguns casos, conseguíamos criar protótipos mais completos, que ajudavam a discutir e validar soluções.&lt;/p&gt;&lt;figure&gt;&lt;img alt="Interface de uma ferramenta com casos de uso de uma experiência conversacional, como busca, comparação e detalhe de produto. Ao centro, uma simulação de tela mobile e, à direita, um painel com regras de funcionamento dos componentes." src="https://cdn-images-1.medium.com/max/1024/1*XWQGCtFPlAoGPVmD6-ZmKg.png" /&gt;&lt;figcaption&gt;Ferramenta criada para explorar e documentar as regras de uma experiência conversacional de compra.&lt;/figcaption&gt;&lt;/figure&gt;&lt;p&gt;Também passamos a explorar a possibilidade de fazer alterações diretamente no código com ajuda da IA.&lt;/p&gt;&lt;p&gt;Conversei com o time de Tecnologia para entender como poderíamos experimentar isso de forma segura e criar condições para que outros designers também participassem.&lt;/p&gt;&lt;figure&gt;&lt;img alt="Slide de uma apresentação interativa em espanhol, intitulado “El camino del cambio”, que representa o ambiente local de desenvolvimento e três alternativas de código que ainda não foram compartilhadas. A interface permite alternar entre português e espanhol." src="https://cdn-images-1.medium.com/max/900/1*1qPB01iLDctrv0jhdMcarA.gif" /&gt;&lt;figcaption&gt;Parte do material que preparamos para ajudar o time de UX a começar a trabalhar com código.&lt;/figcaption&gt;&lt;/figure&gt;&lt;h3&gt;O que liderar designers me ensinou sobre trabalhar com IA&lt;/h3&gt;&lt;p&gt;Liderando designers com diferentes níveis de experiência, fui aprendendo a dosar o contexto.&lt;/p&gt;&lt;p&gt;Uma pessoa que acabou de chegar à empresa, por exemplo, precisa de informações para trabalhar, mas despejar tudo de uma vez pode mais confundir do que ajudar.&lt;/p&gt;&lt;p&gt;Com IA, comecei a perceber algo parecido:&lt;/p&gt;&lt;blockquote&gt;Às vezes, passar informação demais de uma vez só, atrapalhava mais do que ajudava. Fui aprendendo a dividir melhor os problemas e dar contexto conforme precisava.&lt;/blockquote&gt;&lt;p&gt;O mesmo acontece com feedback. Quando reviso uma entrega, posso encontrar vários problemas, mas aprendi a identificar quais são os mais &lt;em&gt;estruturais&lt;/em&gt;. Não faz sentido começar corrigindo detalhes de interface se ainda precisamos rever a solução como um todo.&lt;/p&gt;&lt;p&gt;Passei a aplicar esse raciocínio com IA: em vez de apontar todos os erros de uma vez, tento entender quais correções precisam acontecer primeiro.&lt;/p&gt;&lt;p&gt;Muitas vezes, resolver um problema estrutural elimina vários outros e evita repetir feedback nas próximas iterações.&lt;/p&gt;&lt;p&gt;­&lt;/p&gt;&lt;h3&gt;Pensar em escala também faz parte&lt;/h3&gt;&lt;p&gt;Conforme fui experimentando, comecei a pensar também no que poderia ser aproveitado pelo restante do time. Você pode gastar horas e muitos tokens fazendo alguma coisa funcionar pela primeira vez. Faz parte. Mas também precisa entender o que vale a pena automatizar, reaproveitar ou transformar em uma ferramenta para outras pessoas.&lt;/p&gt;&lt;p&gt;Uma vez, criei um simulador de interfaces para que pessoas de Produto pudessem montar telas sem depender de acesso de edição ao Figma. A ideia parecia boa, mas logo percebi o quanto seria difícil manter os componentes atualizados e consistentes com o design system; não era &lt;em&gt;sustentável&lt;/em&gt;.&lt;/p&gt;&lt;figure&gt;&lt;img alt="Interface de um simulador de carrinho de supermercado, com seleção de produtos à esquerda, prévia de uma tela mobile ao centro e controles de preço, desconto e quantidade à direita. Parte do conteúdo está desfocada." src="https://cdn-images-1.medium.com/max/1024/1*SWDriQxlYrE81C_Z2tDTEg.png" /&gt;&lt;figcaption&gt;Simulador que decidimos não seguir adiante pelo custo de manutenção.&lt;/figcaption&gt;&lt;/figure&gt;&lt;p&gt;Já o plugin do Figma nasceu de um problema bem mais específico: garantir que valores e cálculos estivessem coerentes entre as telas de um checkout.&lt;/p&gt;&lt;p&gt;Nunca tinha criado um plugin antes e, em &lt;em&gt;um dia&lt;/em&gt; de experimentação, já tinha uma primeira versão funcionando.&lt;/p&gt;&lt;figure&gt;&lt;img alt="Cinco telas do plugin Especialista de Revenue, mostrando a apresentação da ferramenta, a configuração do caso de uso, o processamento da revisão, a identificação de um erro com sugestão de correção e o resultado de uma revisão sem erros." src="https://cdn-images-1.medium.com/max/1024/1*Gwm7hhqyg1z-p02Qw298iw.png" /&gt;&lt;figcaption&gt;Primeiras versões do plugin que seguimos evoluindo.&lt;/figcaption&gt;&lt;/figure&gt;&lt;blockquote&gt;Comecei a olhar para essas ferramentas do mesmo jeito que olho para os produtos em que trabalho:&lt;/blockquote&gt;&lt;blockquote&gt;Algumas ideias valem o esforço de continuar desenvolvendo. Outras até funcionam, mas o trabalho para mantê-las acaba sendo maior do que o benefício que oferecem.&lt;/blockquote&gt;&lt;h3&gt;Continuar aprendendo&lt;/h3&gt;&lt;p&gt;Não sei exatamente como vai ser trabalhar com UX daqui a alguns anos, mas nossa profissão já mudou bastante antes.&lt;/p&gt;&lt;p&gt;Houve um tempo em que muitos de nós éramos web designers, e nosso trabalho foi mudando junto com as ferramentas e os problemas que precisávamos resolver.&lt;/p&gt;&lt;p&gt;O curioso é perceber que minha maneira de aprender continua muito parecida com a de quando eu era estagiária. A diferença é que hoje, além de querer experimentar alguma coisa nova, também penso em como posso ajudar outras pessoas a fazer o mesmo.&lt;/p&gt;&lt;blockquote&gt;Aliás, se alguém estiver explorando novas formas de documentar design agora que nosso trabalho já não acontece só no Figma, adoraria tomar um café e trocar ideias.&lt;em&gt; ☕&lt;/em&gt;&lt;/blockquote&gt;&lt;img alt="" height="1" src="https://medium.com/_/stat?event=post.clientViewed&amp;amp;referrerSource=full_rss&amp;amp;postId=c5ad45f0c6e5" width="1" /&gt;&lt;hr /&gt;&lt;p&gt;&lt;a href="https://brasil.uxdesign.cc/liderar-nunca-me-afastou-da-execu%C3%A7%C3%A3o-c5ad45f0c6e5"&gt;Liderar nunca me afastou da execução&lt;/a&gt; was originally published in &lt;a href="https://brasil.uxdesign.cc"&gt;UX Collective 🇧🇷&lt;/a&gt; on Medium, where people are continuing the conversation by highlighting and responding to this story.&lt;/p&gt;</description>
-      <category>Brasil</category>
-      <source url="https://brasil.uxdesign.cc/feed">UX Collective 🇧🇷 (artigos)</source>
-    </item>
-    <item>
-      <title>[Codrops] Building a 3D Chess Game with Animated Characters in Three.js and WebGPU</title>
-      <link>https://tympanus.net/codrops/2026/12/16/3d-chess-game-threejs-webgpu/</link>
-      <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/16/3d-chess-game-threejs-webgpu/</guid>
-      <pubDate>Wed, 16 Dec 2026 13:04:56 GMT</pubDate>
-      <description>How Little Kingdom Chess was built with Three.js and WebGPU, from toon outlines and trampled grass to animated captures and a chess AI.</description>
-      <category>Publicações internacionais</category>
-      <source url="https://tympanus.net/codrops/feed/">Codrops</source>
-    </item>
-    <item>
-      <title>[IxDF — UX Daily] MatchDog Build Your Portfolio Project: Elegance</title>
-      <link>https://ixdf.org/literature/article/matchdog-build-your-portfolio-project-elegance</link>
-      <guid isPermaLink="true">https://ixdf.org/literature/article/matchdog-build-your-portfolio-project-elegance</guid>
-      <pubDate>Wed, 16 Dec 2026 13:00:00 GMT</pubDate>
-      <description>Project BriefYou don’t need to review the MatchDog project brief anymore; you have pushed beyond it by completing your UX prototype with or without gamification. Now we enter the level of polishing and fine-tuning your portfolio piece or, in real life, the actual product.From the good graphic design examples in the Elegance chapter, you can draw inspiration and insight. The bad examples can serve as anti-patterns. One efficient approach is to compare all of your screens side by side with the good examples and make sure they are exhibiting the same graphic principles and overall coherence as can be seen in the Amazon landing page sequence for layout, color usage and fonts.Infuse Elegance into...</description>
-      <category>Publicações internacionais</category>
-      <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
     </item>
   </channel>
 </rss>
