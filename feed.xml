@@ -5,7 +5,7 @@
     <link>https://ffinha.github.io/agregador-ux/feed.xml</link>
     <description>Feed agregado de publicações e fóruns de UI/UX (Brasil e internacional).</description>
     <language>pt-br</language>
-    <lastBuildDate>Wed, 30 Dec 2026 19:38:07 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 01:10:10 GMT</lastBuildDate>
     <item>
       <title>[Codrops] New on the Creative Web: Blender to the Web, a Motion-First Astro Starter and a Font That Highlights Code</title>
       <link>https://tympanus.net/codrops/2026/12/30/new-on-the-creative-web-3/</link>
@@ -107,6 +107,15 @@
       <description>&lt;div class="medium-feed-item"&gt;&lt;p class="medium-feed-image"&gt;&lt;a href="https://uxdesign.cc/my-favorite-design-in-the-japanese-new-year-07920fe20150?source=rss----138adf9c44c---4"&gt;&lt;img src="https://cdn-images-1.medium.com/max/2600/1*6m1d4kJcJ-i-bL6IL6gZQg.png" width="14473" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class="medium-feed-snippet"&gt;On not asking &amp;#x201c;Why?&amp;#x201d; five times&lt;/p&gt;&lt;p class="medium-feed-link"&gt;&lt;a href="https://uxdesign.cc/my-favorite-design-in-the-japanese-new-year-07920fe20150?source=rss----138adf9c44c---4"&gt;Continue reading on UX Collective »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
       <category>Publicações internacionais</category>
       <source url="https://uxdesign.cc/feed">UX Collective</source>
+    </item>
+    <item>
+      <title>[UX Collective 🇧🇷 (newsletter)] Sobre o que significa fazer um bom design, absorver atrito, e a dívida do vibe coding</title>
+      <link>https://brasiluxdesign.substack.com/p/sobre-o-que-significa-fazer-um-bom</link>
+      <guid isPermaLink="true">https://brasiluxdesign.substack.com/p/sobre-o-que-significa-fazer-um-bom</guid>
+      <pubDate>Mon, 28 Dec 2026 09:59:26 GMT</pubDate>
+      <description>Curadoria semanal para designers &amp;#8212; que pensam e criam.</description>
+      <category>Brasil</category>
+      <source url="https://brasiluxdesign.substack.com/feed">UX Collective 🇧🇷 (newsletter)</source>
     </item>
     <item>
       <title>[UX Collective 🇧🇷 (artigos)] Sobre o que significa fazer um bom design, absorver atrito, e a dívida do vibe coding</title>
@@ -370,15 +379,6 @@
       <source url="https://tympanus.net/codrops/feed/">Codrops</source>
     </item>
     <item>
-      <title>[Design Culture] Ferramentas online que todo designer gráfico deve conhecer e usar.</title>
-      <link>https://designculture.com.br/ferramentas-online-que-todo-designer-grafico-deve-conhecer-e-usar/</link>
-      <guid isPermaLink="true">https://designculture.com.br/ferramentas-online-que-todo-designer-grafico-deve-conhecer-e-usar/</guid>
-      <pubDate>Tue, 22 Dec 2026 13:13:52 GMT</pubDate>
-      <description>O campo do design gráfico está se tornando cada vez mais competitivo. Isso ocorre porque os designers estão dependendo cada vez mais de ferramentas online avançadas para criar designs profissionais&amp;#8230;</description>
-      <category>Brasil</category>
-      <source url="https://www.designculture.com.br/feed">Design Culture</source>
-    </item>
-    <item>
       <title>[Smashing Magazine] Designing AI Recommendations Users Can Own</title>
       <link>https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/</link>
       <guid isPermaLink="true">https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/</guid>
@@ -532,15 +532,6 @@
       <source url="https://sidebar.io/feed.xml">Sidebar (curadoria diária)</source>
     </item>
     <item>
-      <title>[Design Culture] O euro aposentou as pontes inventadas. No lugar entraram rios, pássaros e prédios de verdade</title>
-      <link>https://designculture.com.br/o-euro-aposentou-as-pontes-inventadas-no-lugar-entraram-rios-passaros-e-predios-de-verdade/</link>
-      <guid isPermaLink="true">https://designculture.com.br/o-euro-aposentou-as-pontes-inventadas-no-lugar-entraram-rios-passaros-e-predios-de-verdade/</guid>
-      <pubDate>Mon, 21 Dec 2026 23:22:37 GMT</pubDate>
-      <description>Série do Atelier Goppel-Toperngpong venceu um concurso com 1.241 inscritos e liderou duas pesquisas públicas. Na Itália, parte dos designers torceu o nariz. Abelharucos na frente da futura nota de&amp;#8230;</description>
-      <category>Brasil</category>
-      <source url="https://www.designculture.com.br/feed">Design Culture</source>
-    </item>
-    <item>
       <title>[Codrops] Designing for Memory: 197 Historias Ilustradas, from Book to Web</title>
       <link>https://tympanus.net/codrops/2026/12/21/197-historias-ilustradas/</link>
       <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/21/197-historias-ilustradas/</guid>
@@ -577,13 +568,13 @@
       <source url="https://brasil.uxdesign.cc/feed">UX Collective 🇧🇷 (artigos)</source>
     </item>
     <item>
-      <title>[Design Culture] Namoro em alta velocidade: sentimentos mais velozes</title>
-      <link>https://designculture.com.br/namoro-em-alta-velocidade-sentimentos-mais-velozes/</link>
-      <guid isPermaLink="true">https://designculture.com.br/namoro-em-alta-velocidade-sentimentos-mais-velozes/</guid>
-      <pubDate>Mon, 21 Dec 2026 11:28:12 GMT</pubDate>
-      <description>O ritmo da vida moderna é tão rápido que as formas tradicionais de conhecer pessoas estão ficando no passado. Com intermináveis tarefas profissionais e afazeres domésticos, muitas pessoas simplesmente não&amp;#8230;</description>
+      <title>[UX Collective 🇧🇷 (newsletter)] Sobre liderança e execução, Persona 3: Reload, e testes com DESIGN.md</title>
+      <link>https://brasiluxdesign.substack.com/p/sobre-lideranca-e-execucao-persona</link>
+      <guid isPermaLink="true">https://brasiluxdesign.substack.com/p/sobre-lideranca-e-execucao-persona</guid>
+      <pubDate>Mon, 21 Dec 2026 09:59:29 GMT</pubDate>
+      <description>Curadoria semanal para designers &amp;#8212; que pensam e criam.</description>
       <category>Brasil</category>
-      <source url="https://www.designculture.com.br/feed">Design Culture</source>
+      <source url="https://brasiluxdesign.substack.com/feed">UX Collective 🇧🇷 (newsletter)</source>
     </item>
     <item>
       <title>[UX Collective 🇧🇷 (artigos)] Sobre liderança e execução, Persona 3: Reload, e testes com DESIGN.md</title>
@@ -656,15 +647,6 @@
       <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/k8cwwf/oxygen_labs_project_experimenting_with"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
       <category>Fóruns e debates</category>
       <source url="https://lobste.rs/t/design.rss">Lobsters — tag design</source>
-    </item>
-    <item>
-      <title>[Design Culture] Roxo, simples e instantâneo: como o design dos bancos digitais mudou o jeito de pagar por entretenimento</title>
-      <link>https://designculture.com.br/roxo-simples-e-instantaneo-como-o-design-dos-bancos-digitais-mudou-o-jeito-de-pagar-por-entretenimento/</link>
-      <guid isPermaLink="true">https://designculture.com.br/roxo-simples-e-instantaneo-como-o-design-dos-bancos-digitais-mudou-o-jeito-de-pagar-por-entretenimento/</guid>
-      <pubDate>Sun, 20 Dec 2026 14:41:13 GMT</pubDate>
-      <description>Em 2014, um cartão roxo sem relevo, pedido pelo celular, parecia mais um objeto de design do que um produto financeiro. Era os dois. O Nubank mostrou ao mercado brasileiro&amp;#8230;</description>
-      <category>Brasil</category>
-      <source url="https://www.designculture.com.br/feed">Design Culture</source>
     </item>
     <item>
       <title>[Lobsters — tag design] The idea was so cool, I just had to try it</title>
@@ -890,15 +872,6 @@
       <description>You get a UX task: "Fix the sign-up form. Too many people are dropping off." So you open your favorite design tool and start looking for things to improve. From your perspective, it feels too long, and the buttons could be clearer. But ask yourself: do you actually know why people are leaving?As Rafael Hernandez, Lead Product Designer at T. Rowe Price, shows you in this video, you can use the Double Diamond framework to identify the right UX design problem to solve, explore different ways to solve it, and test your ideas before you invest too much time in a potentially wrong solution.[[video:2343]]Try this: Think of a website or app you've found frustrating. Open it again and pay attention t...</description>
       <category>Publicações internacionais</category>
       <source url="https://ixdf.org/rss/site_news.xml">IxDF — UX Daily</source>
-    </item>
-    <item>
-      <title>[Lobsters — tag design] Feed readers have design issues</title>
-      <link>https://dynomight.net/feed-readers/</link>
-      <guid isPermaLink="true">https://dynomight.net/feed-readers/</guid>
-      <pubDate>Wed, 16 Dec 2026 21:10:20 GMT</pubDate>
-      <description>&lt;p&gt;&lt;a href="https://lobste.rs/s/0tev1o/feed_readers_have_design_issues"&gt;Comments&lt;/a&gt;&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://lobste.rs/t/design.rss">Lobsters — tag design</source>
     </item>
   </channel>
 </rss>
