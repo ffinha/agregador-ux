@@ -5,7 +5,7 @@
     <link>https://ffinha.github.io/agregador-ux/feed.xml</link>
     <description>Feed agregado de publicações e fóruns de UI/UX (Brasil e internacional).</description>
     <language>pt-br</language>
-    <lastBuildDate>Sat, 02 Jan 2027 15:24:19 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 20:47:51 GMT</lastBuildDate>
     <item>
       <title>[UX Collective] Authenticity is nice until it becomes inconvenient</title>
       <link>https://uxdesign.cc/authenticity-is-nice-until-it-becomes-inconvenient-e970b829b8d3?source=rss----138adf9c44c---4</link>
@@ -16,18 +16,6 @@
       <source url="https://uxdesign.cc/feed">UX Collective</source>
     </item>
     <item>
-      <title>[Hacker News — UX (50+ pontos)] Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work</title>
-      <link>https://spacexsi.com/legal/terms-of-service</link>
-      <guid isPermaLink="true">https://spacexsi.com/legal/terms-of-service</guid>
-      <pubDate>Fri, 01 Jan 2027 21:44:14 GMT</pubDate>
-      <description>&lt;p&gt;Article URL: &lt;a href="https://spacexsi.com/legal/terms-of-service"&gt;https://spacexsi.com/legal/terms-of-service&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51152617"&gt;https://news.ycombinator.com/item?id=51152617&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 342&lt;/p&gt;
-&lt;p&gt;# Comments: 68&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
-    </item>
-    <item>
       <title>[Nielsen Norman Group] UX Quiz: 2026 Year in Review</title>
       <link>https://www.nngroup.com/articles/ux-quiz/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication</link>
       <guid isPermaLink="true">https://www.nngroup.com/articles/ux-quiz/?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=rss-syndication</guid>
@@ -35,30 +23,6 @@
       <description>Test your usability knowledge by taking our quiz. All questions and answers are based on articles that we published last year.</description>
       <category>Publicações internacionais</category>
       <source url="https://www.nngroup.com/feed/rss/">Nielsen Norman Group</source>
-    </item>
-    <item>
-      <title>[Hacker News — UX (50+ pontos)] Newer Claude seems more willing to implement user tracking</title>
-      <link>https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking</link>
-      <guid isPermaLink="true">https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking</guid>
-      <pubDate>Fri, 01 Jan 2027 16:38:30 GMT</pubDate>
-      <description>&lt;p&gt;Article URL: &lt;a href="https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking"&gt;https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51148557"&gt;https://news.ycombinator.com/item?id=51148557&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 328&lt;/p&gt;
-&lt;p&gt;# Comments: 118&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
-    </item>
-    <item>
-      <title>[Hacker News — UX (50+ pontos)] Crusader Kings III and AI Use</title>
-      <link>https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/</link>
-      <guid isPermaLink="true">https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/</guid>
-      <pubDate>Fri, 01 Jan 2027 16:24:32 GMT</pubDate>
-      <description>&lt;p&gt;Article URL: &lt;a href="https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/"&gt;https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51148392"&gt;https://news.ycombinator.com/item?id=51148392&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 120&lt;/p&gt;
-&lt;p&gt;# Comments: 156&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
     <item>
       <title>[UX Collective] Gems, games and guilt: my year of Duolingo</title>
@@ -115,19 +79,6 @@
       <source url="https://www.smashingmagazine.com/feed/">Smashing Magazine</source>
     </item>
     <item>
-      <title>[Hacker News — UX (50+ pontos)] SpaceX used Anthropic AI to train Grok</title>
-      <link>https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html</guid>
-      <pubDate>Wed, 30 Dec 2026 18:09:34 GMT</pubDate>
-      <description>&lt;p&gt;&lt;a href="https://archive.ph/G6gAj" rel="nofollow"&gt;https://archive.ph/G6gAj&lt;/a&gt;, &lt;a href="https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html" rel="nofollow"&gt;https://unwall.app/www.nytimes.com/2026/12/30/technology/ai-...&lt;/a&gt;&lt;p&gt;&lt;a href="https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/" rel="nofollow"&gt;https://www.reuters.com/business/media-telecom/spacex-covert...&lt;/a&gt;&lt;/p&gt;
-&lt;hr /&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51121955"&gt;https://news.ycombinator.com/item?id=51121955&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 572&lt;/p&gt;
-&lt;p&gt;# Comments: 447&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
-    </item>
-    <item>
       <title>[Codrops] New on the Creative Web: Blender to the Web, a Motion-First Astro Starter and a Font That Highlights Code</title>
       <link>https://tympanus.net/codrops/2026/12/30/new-on-the-creative-web-3/</link>
       <guid isPermaLink="true">https://tympanus.net/codrops/2026/12/30/new-on-the-creative-web-3/</guid>
@@ -176,42 +127,6 @@
       <source url="https://uxplanet.org/feed">UX Planet</source>
     </item>
     <item>
-      <title>[Hacker News — UX (50+ pontos)] Researcher Used an iPhone Camera and AI to Reconstruct Sound from a Vinyl Record</title>
-      <link>https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/</link>
-      <guid isPermaLink="true">https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/</guid>
-      <pubDate>Tue, 29 Dec 2026 13:33:18 GMT</pubDate>
-      <description>&lt;p&gt;Article URL: &lt;a href="https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/"&gt;https://petapixel.com/2026/12/28/researcher-used-an-iphone-camera-and-ai-to-reconstruct-sound-from-a-vinyl-record/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51103500"&gt;https://news.ycombinator.com/item?id=51103500&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 145&lt;/p&gt;
-&lt;p&gt;# Comments: 107&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
-    </item>
-    <item>
-      <title>[Hacker News — UX (50+ pontos)] Omnifixo: A Different Design Approach to "Helping Hands" for Soldering</title>
-      <link>https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering</link>
-      <guid isPermaLink="true">https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering</guid>
-      <pubDate>Tue, 29 Dec 2026 13:00:09 GMT</pubDate>
-      <description>&lt;p&gt;Article URL: &lt;a href="https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering"&gt;https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51103003"&gt;https://news.ycombinator.com/item?id=51103003&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 174&lt;/p&gt;
-&lt;p&gt;# Comments: 66&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
-    </item>
-    <item>
-      <title>[Hacker News — UX (50+ pontos)] Sony updates PlayStation privacy policy with AI rules users can't opt out of</title>
-      <link>https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html</link>
-      <guid isPermaLink="true">https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html</guid>
-      <pubDate>Tue, 29 Dec 2026 11:37:46 GMT</pubDate>
-      <description>&lt;p&gt;Article URL: &lt;a href="https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html"&gt;https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51102198"&gt;https://news.ycombinator.com/item?id=51102198&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 729&lt;/p&gt;
-&lt;p&gt;# Comments: 424&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
-    </item>
-    <item>
       <title>[UX Collective] Decoding the future: The evolution of human experience</title>
       <link>https://uxdesign.cc/decoding-the-future-the-evolution-of-human-experience-8f37310356b5?source=rss----138adf9c44c---4</link>
       <guid isPermaLink="true">https://uxdesign.cc/decoding-the-future-the-evolution-of-human-experience-8f37310356b5?source=rss----138adf9c44c---4</guid>
@@ -239,42 +154,6 @@
       <source url="https://www.smashingmagazine.com/feed/">Smashing Magazine</source>
     </item>
     <item>
-      <title>[Hacker News — UX (50+ pontos)] LinkedIn is increasingly being used as a dating site</title>
-      <link>https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site</link>
-      <guid isPermaLink="true">https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site</guid>
-      <pubDate>Tue, 29 Dec 2026 08:28:10 GMT</pubDate>
-      <description>&lt;p&gt;Article URL: &lt;a href="https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site"&gt;https://www.semafor.com/article/12/28/2026/linkedin-is-increasingly-being-used-as-a-dating-site&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51100778"&gt;https://news.ycombinator.com/item?id=51100778&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 70&lt;/p&gt;
-&lt;p&gt;# Comments: 69&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
-    </item>
-    <item>
-      <title>[Hacker News — UX (50+ pontos)] rm -rf /usr (2011)</title>
-      <link>https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123</link>
-      <guid isPermaLink="true">https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123</guid>
-      <pubDate>Tue, 29 Dec 2026 05:28:12 GMT</pubDate>
-      <description>&lt;p&gt;Article URL: &lt;a href="https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123"&gt;https://github.com/MrMEEE/bumblebee-Old-and-abbandoned/issues/123&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51099356"&gt;https://news.ycombinator.com/item?id=51099356&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 144&lt;/p&gt;
-&lt;p&gt;# Comments: 80&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
-    </item>
-    <item>
-      <title>[Hacker News — UX (50+ pontos)] Anthropic under fire for hoovering up metadata on Claude users</title>
-      <link>https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502</link>
-      <guid isPermaLink="true">https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502</guid>
-      <pubDate>Tue, 29 Dec 2026 05:03:20 GMT</pubDate>
-      <description>&lt;p&gt;Article URL: &lt;a href="https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502"&gt;https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51099141"&gt;https://news.ycombinator.com/item?id=51099141&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 81&lt;/p&gt;
-&lt;p&gt;# Comments: 1&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
-    </item>
-    <item>
       <title>[UX Planet] 10 Plugins That Will 10x Your Claude</title>
       <link>https://uxplanet.org/10-plugins-that-will-10x-your-claude-b6003a31b6f6?source=rss----819cc2aaeee0---4</link>
       <guid isPermaLink="true">https://uxplanet.org/10-plugins-that-will-10x-your-claude-b6003a31b6f6?source=rss----819cc2aaeee0---4</guid>
@@ -282,30 +161,6 @@
       <description>&lt;div class="medium-feed-item"&gt;&lt;p class="medium-feed-image"&gt;&lt;a href="https://uxplanet.org/10-plugins-that-will-10x-your-claude-b6003a31b6f6?source=rss----819cc2aaeee0---4"&gt;&lt;img src="https://cdn-images-1.medium.com/max/2566/1*zKUJaxTU5DdeVDXJlCPy2w.png" width="2566" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class="medium-feed-snippet"&gt;Claude AI models and Claude Code are becoming smarter and more powerful with every new release. But even the smartest AI model has&amp;#x2026;&lt;/p&gt;&lt;p class="medium-feed-link"&gt;&lt;a href="https://uxplanet.org/10-plugins-that-will-10x-your-claude-b6003a31b6f6?source=rss----819cc2aaeee0---4"&gt;Continue reading on UX Planet »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
       <category>Publicações internacionais</category>
       <source url="https://uxplanet.org/feed">UX Planet</source>
-    </item>
-    <item>
-      <title>[Hacker News — UX (50+ pontos)] Claude Desktop ran hidden system checks on users' PCs</title>
-      <link>https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs/</link>
-      <guid isPermaLink="true">https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs/</guid>
-      <pubDate>Mon, 28 Dec 2026 18:51:26 GMT</pubDate>
-      <description>&lt;p&gt;Article URL: &lt;a href="https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs/"&gt;https://www.neowin.net/news/claude-desktop-quietly-ran-hidden-system-checks-on-users-pcs/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51092266"&gt;https://news.ycombinator.com/item?id=51092266&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 83&lt;/p&gt;
-&lt;p&gt;# Comments: 14&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
-    </item>
-    <item>
-      <title>[Hacker News — UX (50+ pontos)] Mistral AI discloses breach, asks users to rotate credentials</title>
-      <link>https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/</link>
-      <guid isPermaLink="true">https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/</guid>
-      <pubDate>Mon, 28 Dec 2026 18:06:20 GMT</pubDate>
-      <description>&lt;p&gt;Article URL: &lt;a href="https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"&gt;https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51091536"&gt;https://news.ycombinator.com/item?id=51091536&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 168&lt;/p&gt;
-&lt;p&gt;# Comments: 27&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
     <item>
       <title>[Codrops] Fast Forward: The Extraordinary Story of FFmpeg and the People Behind It</title>
@@ -317,19 +172,6 @@
       <source url="https://tympanus.net/codrops/feed/">Codrops</source>
     </item>
     <item>
-      <title>[Hacker News — UX (50+ pontos)] A SpaceX Odyssey: Hacking the Starlink User Terminal</title>
-      <link>https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/</link>
-      <guid isPermaLink="true">https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/</guid>
-      <pubDate>Mon, 28 Dec 2026 13:07:00 GMT</pubDate>
-      <description>&lt;p&gt;&lt;a href="https://media.ccc.de/v/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal" rel="nofollow"&gt;https://media.ccc.de/v/40c3-3336-a-spacex-odyssey-hacking-th...&lt;/a&gt;&lt;/p&gt;
-&lt;hr /&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51086990"&gt;https://news.ycombinator.com/item?id=51086990&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 322&lt;/p&gt;
-&lt;p&gt;# Comments: 136&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
-    </item>
-    <item>
       <title>[UX Collective] My favorite design in the Japanese New Year</title>
       <link>https://uxdesign.cc/my-favorite-design-in-the-japanese-new-year-07920fe20150?source=rss----138adf9c44c---4</link>
       <guid isPermaLink="true">https://uxdesign.cc/my-favorite-design-in-the-japanese-new-year-07920fe20150?source=rss----138adf9c44c---4</guid>
@@ -337,15 +179,6 @@
       <description>&lt;div class="medium-feed-item"&gt;&lt;p class="medium-feed-image"&gt;&lt;a href="https://uxdesign.cc/my-favorite-design-in-the-japanese-new-year-07920fe20150?source=rss----138adf9c44c---4"&gt;&lt;img src="https://cdn-images-1.medium.com/max/2600/1*6m1d4kJcJ-i-bL6IL6gZQg.png" width="14473" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class="medium-feed-snippet"&gt;On not asking &amp;#x201c;Why?&amp;#x201d; five times&lt;/p&gt;&lt;p class="medium-feed-link"&gt;&lt;a href="https://uxdesign.cc/my-favorite-design-in-the-japanese-new-year-07920fe20150?source=rss----138adf9c44c---4"&gt;Continue reading on UX Collective »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
       <category>Publicações internacionais</category>
       <source url="https://uxdesign.cc/feed">UX Collective</source>
-    </item>
-    <item>
-      <title>[UX Collective 🇧🇷 (newsletter)] Sobre o que significa fazer um bom design, absorver atrito, e a dívida do vibe coding</title>
-      <link>https://brasiluxdesign.substack.com/p/sobre-o-que-significa-fazer-um-bom</link>
-      <guid isPermaLink="true">https://brasiluxdesign.substack.com/p/sobre-o-que-significa-fazer-um-bom</guid>
-      <pubDate>Mon, 28 Dec 2026 09:59:26 GMT</pubDate>
-      <description>Curadoria semanal para designers &amp;#8212; que pensam e criam.</description>
-      <category>Brasil</category>
-      <source url="https://brasiluxdesign.substack.com/feed">UX Collective 🇧🇷 (newsletter)</source>
     </item>
     <item>
       <title>[UX Collective 🇧🇷 (artigos)] Sobre o que significa fazer um bom design, absorver atrito, e a dívida do vibe coding</title>
@@ -366,30 +199,6 @@
       <source url="https://brasil.uxdesign.cc/feed">UX Collective 🇧🇷 (artigos)</source>
     </item>
     <item>
-      <title>[Hacker News — UX (50+ pontos)] Researchers use RH lean formalization to leap frog Qwens's math abilities</title>
-      <link>https://arxiv.org/abs/2612.32252</link>
-      <guid isPermaLink="true">https://arxiv.org/abs/2612.32252</guid>
-      <pubDate>Mon, 28 Dec 2026 01:49:16 GMT</pubDate>
-      <description>&lt;p&gt;Article URL: &lt;a href="https://arxiv.org/abs/2612.32252"&gt;https://arxiv.org/abs/2612.32252&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51080492"&gt;https://news.ycombinator.com/item?id=51080492&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 167&lt;/p&gt;
-&lt;p&gt;# Comments: 65&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
-    </item>
-    <item>
-      <title>[Hacker News — UX (50+ pontos)] Why people don't use RSS readers</title>
-      <link>https://dynomight.net/feed-readers/</link>
-      <guid isPermaLink="true">https://dynomight.net/feed-readers/</guid>
-      <pubDate>Mon, 28 Dec 2026 01:08:01 GMT</pubDate>
-      <description>&lt;p&gt;Article URL: &lt;a href="https://dynomight.net/feed-readers/"&gt;https://dynomight.net/feed-readers/&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51080118"&gt;https://news.ycombinator.com/item?id=51080118&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 231&lt;/p&gt;
-&lt;p&gt;# Comments: 131&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
-    </item>
-    <item>
       <title>[UX Planet] Stop Using Claude Like It’s 2026</title>
       <link>https://uxplanet.org/stop-using-claude-like-its-2026-7b2f0bcd1f5c?source=rss----819cc2aaeee0---4</link>
       <guid isPermaLink="true">https://uxplanet.org/stop-using-claude-like-its-2026-7b2f0bcd1f5c?source=rss----819cc2aaeee0---4</guid>
@@ -397,44 +206,6 @@
       <description>&lt;div class="medium-feed-item"&gt;&lt;p class="medium-feed-image"&gt;&lt;a href="https://uxplanet.org/stop-using-claude-like-its-2026-7b2f0bcd1f5c?source=rss----819cc2aaeee0---4"&gt;&lt;img src="https://cdn-images-1.medium.com/max/2566/1*OGw7JUlSYqJ4-uFClPzjOw.png" width="2566" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class="medium-feed-snippet"&gt;2026 is almost over, and it&amp;#x2019;s a great moment to reflect not only on your goals but also on your interactions with AI.&lt;/p&gt;&lt;p class="medium-feed-link"&gt;&lt;a href="https://uxplanet.org/stop-using-claude-like-its-2026-7b2f0bcd1f5c?source=rss----819cc2aaeee0---4"&gt;Continue reading on UX Planet »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
       <category>Publicações internacionais</category>
       <source url="https://uxplanet.org/feed">UX Planet</source>
-    </item>
-    <item>
-      <title>[Hacker News — UX (50+ pontos)] Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023</title>
-      <link>https://epoch.ai/data-insights/nvidia-euv-capacity-share</link>
-      <guid isPermaLink="true">https://epoch.ai/data-insights/nvidia-euv-capacity-share</guid>
-      <pubDate>Sun, 27 Dec 2026 13:29:24 GMT</pubDate>
-      <description>&lt;p&gt;Article URL: &lt;a href="https://epoch.ai/data-insights/nvidia-euv-capacity-share"&gt;https://epoch.ai/data-insights/nvidia-euv-capacity-share&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51073598"&gt;https://news.ycombinator.com/item?id=51073598&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 438&lt;/p&gt;
-&lt;p&gt;# Comments: 346&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
-    </item>
-    <item>
-      <title>[Hacker News — UX (50+ pontos)] Proxmox VE flaw lets container console users run commands as root on the host</title>
-      <link>https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root</link>
-      <guid isPermaLink="true">https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root</guid>
-      <pubDate>Sat, 26 Dec 2026 17:35:31 GMT</pubDate>
-      <description>&lt;p&gt;Article URL: &lt;a href="https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root"&gt;https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51063954"&gt;https://news.ycombinator.com/item?id=51063954&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 223&lt;/p&gt;
-&lt;p&gt;# Comments: 107&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
-    </item>
-    <item>
-      <title>[Hacker News — UX (50+ pontos)] Ask HN: How to use left over tokens of LLM subscriptions</title>
-      <link>https://news.ycombinator.com/item?id=51053043</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51053043</guid>
-      <pubDate>Fri, 25 Dec 2026 19:42:37 GMT</pubDate>
-      <description>&lt;p&gt;Sometimes I still have larger amounts of tokens left over before the reset of my subscription plan.&lt;p&gt;Sometimes I come up with interesting and explorative projects I then implement.
-But sometimes I do not really have the time or motivation to come up with new projects, so I am looking for a useful way to use my tokens.&lt;p&gt;I thought about running a looped agents which improve my knowledge vault(verification of notes against sources), check my existing projects for bugs; does explorative work in fields I am interested, look for dead code, update documentations.&lt;p&gt;Do you have more interesting ideas?&lt;p&gt;Happy to hear about your strategies (maybe you dont even have this problem) and ideas :)&lt;/p&gt;
-&lt;hr /&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51053043"&gt;https://news.ycombinator.com/item?id=51053043&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 52&lt;/p&gt;
-&lt;p&gt;# Comments: 33&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
     <item>
       <title>[Nielsen Norman Group] Top 10 UX Videos of 2026</title>
@@ -453,34 +224,6 @@ But sometimes I do not really have the time or motivation to come up with new pr
       <description>&lt;div class="medium-feed-item"&gt;&lt;p class="medium-feed-image"&gt;&lt;a href="https://uxplanet.org/i-tested-opus-5-6-at-every-effort-level-for-ui-design-a59e602f76a4?source=rss----819cc2aaeee0---4"&gt;&lt;img src="https://cdn-images-1.medium.com/max/2234/1*fxyR1UnsxVotxb0ngRGi6w.png" width="2234" /&gt;&lt;/a&gt;&lt;/p&gt;&lt;p class="medium-feed-snippet"&gt;I was curious about how different effort levels impact the quality of UI design that Opus 5.6&lt;/p&gt;&lt;p class="medium-feed-link"&gt;&lt;a href="https://uxplanet.org/i-tested-opus-5-6-at-every-effort-level-for-ui-design-a59e602f76a4?source=rss----819cc2aaeee0---4"&gt;Continue reading on UX Planet »&lt;/a&gt;&lt;/p&gt;&lt;/div&gt;</description>
       <category>Publicações internacionais</category>
       <source url="https://uxplanet.org/feed">UX Planet</source>
-    </item>
-    <item>
-      <title>[Hacker News — UX (50+ pontos)] Show HN: Rejigged - New Designs from Technic sets you already own</title>
-      <link>https://rejigged.app/</link>
-      <guid isPermaLink="true">https://rejigged.app/</guid>
-      <pubDate>Fri, 25 Dec 2026 16:49:28 GMT</pubDate>
-      <description>&lt;p&gt;I'm a software engineer and (naturally) a huge LEGO fan. I've 3 Technic sets from years ago that I wanted to try and revive. With the release of Opus 5.6, I thought it's a perfect challenge to get it to generate a new design for me. I started with the Yellow Front Loader set I got when I was a kid. It took about 2 days of prompting to get it reliably generating designs that were checked and verified to work. At that point, I thought, could I combine my other 2 sets: Supercar + Off-roader. That produced an amazing combine harvester. I've made this available now as Rejigged. There a some free designs available there, feedback welcome.&lt;/p&gt;
-&lt;hr /&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51051252"&gt;https://news.ycombinator.com/item?id=51051252&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 96&lt;/p&gt;
-&lt;p&gt;# Comments: 27&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
-    </item>
-    <item>
-      <title>[Hacker News — UX (50+ pontos)] Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?</title>
-      <link>https://news.ycombinator.com/item?id=51050528</link>
-      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51050528</guid>
-      <pubDate>Fri, 25 Dec 2026 15:34:21 GMT</pubDate>
-      <description>&lt;p&gt;Just read through Anthropic’s privacy policy&lt;p&gt;&lt;a href="https://www.anthropic.com/legal/privacy" rel="nofollow"&gt;https://www.anthropic.com/legal/privacy&lt;/a&gt;&lt;p&gt;Section 10 says about my inputs and outputs:
-To improve the Services and conduct research (excluding model training)&lt;p&gt;Section 2 says:
-...to train and improve Anthropic AI models, unless you opt out through your account settings.&lt;p&gt;Q: If I opt out, can they still use my traces to build RL environments to solve problems that are "alike" to mine?&lt;p&gt;That would explain these subsidized $20/$200 subscriptions.&lt;/p&gt;
-&lt;hr /&gt;
-&lt;p&gt;Comments URL: &lt;a href="https://news.ycombinator.com/item?id=51050528"&gt;https://news.ycombinator.com/item?id=51050528&lt;/a&gt;&lt;/p&gt;
-&lt;p&gt;Points: 352&lt;/p&gt;
-&lt;p&gt;# Comments: 249&lt;/p&gt;</description>
-      <category>Fóruns e debates</category>
-      <source url="https://hnrss.org/newest?q=UX+OR+%22user+experience%22+OR+%22UI+design%22&amp;points=50">Hacker News — UX (50+ pontos)</source>
     </item>
     <item>
       <title>[Lobsters — tag design] New "Tokamak" Visual Style Shown For KDE Plasma</title>
@@ -859,15 +602,6 @@ To improve the Services and conduct research (excluding model training)&lt;p&gt;
       <description>O ritmo da vida moderna é tão rápido que as formas tradicionais de conhecer pessoas estão ficando no passado. Com intermináveis tarefas profissionais e afazeres domésticos, muitas pessoas simplesmente não&amp;#8230;</description>
       <category>Brasil</category>
       <source url="https://www.designculture.com.br/feed">Design Culture</source>
-    </item>
-    <item>
-      <title>[UX Collective 🇧🇷 (newsletter)] Sobre liderança e execução, Persona 3: Reload, e testes com DESIGN.md</title>
-      <link>https://brasiluxdesign.substack.com/p/sobre-lideranca-e-execucao-persona</link>
-      <guid isPermaLink="true">https://brasiluxdesign.substack.com/p/sobre-lideranca-e-execucao-persona</guid>
-      <pubDate>Mon, 21 Dec 2026 09:59:29 GMT</pubDate>
-      <description>Curadoria semanal para designers &amp;#8212; que pensam e criam.</description>
-      <category>Brasil</category>
-      <source url="https://brasiluxdesign.substack.com/feed">UX Collective 🇧🇷 (newsletter)</source>
     </item>
     <item>
       <title>[UX Collective 🇧🇷 (artigos)] Sobre liderança e execução, Persona 3: Reload, e testes com DESIGN.md</title>
